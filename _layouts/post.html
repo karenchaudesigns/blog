@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ page.title }} — Karen Chau Designs</title>
+  {% if page.description %}
+    <meta name="description" content="{{ page.description | escape }}" />
+  {% endif %}
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="{{ '/assets/css/blocks.css' | relative_url }}" />
+</head>
+<body class="kcd-site">
+  <header class="kcd-nav">
+    <div class="kcd-container kcd-nav__inner">
+      <a class="kcd-brand" href="{{ '/' | relative_url }}">Karen Chau Designs</a>
+      <nav class="kcd-nav__links">
+        <a href="{{ '/' | relative_url }}">&larr; All Posts</a>
+        <a href="https://models.karenchaudesigns.com">3D Catalog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="kcd-container kcd-article-wrap">
+    <article class="kcd-article">
+      <header class="kcd-article__header">
+        <div class="kcd-post-card__meta">
+          {% if page.categories.first %}
+            <span class="kcd-pill">{{ page.categories.first }}</span>
+          {% endif %}
+          <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+        </div>
+        <h1>{{ page.title }}</h1>
+        {% if page.description %}
+          <p class="kcd-article__lead">{{ page.description }}</p>
+        {% endif %}
+        {% if page.tags.size > 0 %}
+          <div class="kcd-tag-list">
+            {% for tag in page.tags %}
+              <span class="kcd-tag">#{{ tag }}</span>
+            {% endfor %}
+          </div>
+        {% endif %}
+      </header>
+
+      <div class="kcd-prose">
+        {{ content }}
+      </div>
+    </article>
+  </main>
+</body>
+</html>

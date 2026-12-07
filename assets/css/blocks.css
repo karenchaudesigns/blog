@@ -1,0 +1,161 @@
+:root {
+  --bg-page: #FFFBF5;
+  --bg-card: #FFFFFF;
+  --bg-subtle: #F4F6FA;
+  --border-default: #DFE5F0;
+  --border-strong: #C5D0E3;
+  --text-primary: #1B1F2E;
+  --text-body: #363D52;
+  --text-muted: #5A657D;
+  --accent: #FF58A3;
+  --accent-hover: #E0438B;
+  --link-pink: #C2186A;
+  --pink-tint: #FFE3F0;
+  --teal-bg: #E0F2F1;
+  --teal-text: #00736B;
+  --amber-bg: #FFF4DB;
+  --amber-text: #8A5A00;
+  --amber-border: #F3DFB0;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-page: #0E1424;
+    --bg-card: #172036;
+    --bg-subtle: #1E2842;
+    --border-default: #25304D;
+    --border-strong: #33405F;
+    --text-primary: #F6F2EE;
+    --text-body: #CBD3E6;
+    --text-muted: #8E9BB8;
+    --accent: #FF58A3;
+    --accent-hover: #FF7EB8;
+    --link-pink: #FF7EB8;
+    --pink-tint: rgba(255, 88, 163, 0.16);
+    --teal-bg: #103538;
+    --teal-text: #4DD6CC;
+    --amber-bg: #3B2E12;
+    --amber-text: #FFD479;
+    --amber-border: #57441B;
+  }
+}
+
+* { box-sizing: border-box; }
+body.kcd-site {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--bg-page);
+  color: var(--text-body);
+  line-height: 1.7;
+}
+.kcd-container { max-width: 820px; margin: 0 auto; padding: 0 1.25rem; }
+.kcd-nav {
+  background: var(--bg-card);
+  border-bottom: 1px solid var(--border-default);
+}
+.kcd-nav__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+}
+.kcd-brand {
+  font-weight: 800;
+  color: var(--text-primary);
+  text-decoration: none;
+}
+.kcd-nav__links { display: flex; gap: 1.25rem; }
+.kcd-nav__links a {
+  color: var(--text-muted);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+.kcd-nav__links a:hover { color: var(--link-pink); }
+.kcd-hero { padding: 2.5rem 0 1.5rem; }
+.kcd-hero h1 { margin: 0 0 0.5rem; color: var(--text-primary); font-size: 2rem; }
+.kcd-hero p { margin: 0; color: var(--text-muted); }
+.kcd-post-grid { display: grid; gap: 1.25rem; padding-bottom: 4rem; }
+.kcd-post-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-default);
+  border-radius: 16px;
+  padding: 1.5rem;
+}
+.kcd-post-card h2 { margin: 0.5rem 0; font-size: 1.35rem; }
+.kcd-post-card h2 a { color: var(--text-primary); text-decoration: none; }
+.kcd-post-card h2 a:hover { color: var(--link-pink); }
+.kcd-post-card__meta {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+.kcd-pill {
+  background: var(--pink-tint);
+  color: var(--link-pink);
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.72rem;
+}
+.kcd-read-more { color: var(--link-pink); font-weight: 600; text-decoration: none; }
+.kcd-article-wrap { padding: 2.5rem 1.25rem 4rem; }
+.kcd-article__header {
+  border-bottom: 1px solid var(--border-default);
+  padding-bottom: 1.5rem;
+  margin-bottom: 2rem;
+}
+.kcd-article__header h1 {
+  margin: 0.75rem 0 0.5rem;
+  color: var(--text-primary);
+  font-size: 2.1rem;
+  line-height: 1.2;
+}
+.kcd-article__lead { margin: 0 0 1rem; color: var(--text-muted); font-size: 1.05rem; }
+.kcd-tag-list { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.kcd-tag {
+  background: var(--teal-bg);
+  color: var(--teal-text);
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+.kcd-prose h2 { color: var(--text-primary); margin: 2rem 0 0.75rem; border-bottom: 1px solid var(--border-default); padding-bottom: 0.35rem; }
+.kcd-prose a { color: var(--link-pink); font-weight: 600; }
+
+/* Building Blocks */
+.kcd-video { margin: 1.75rem 0; }
+.kcd-video__frame { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden; border: 1px solid var(--border-strong); background: #0E1424; }
+.kcd-video__frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.kcd-video__caption { margin-top: 0.5rem; font-size: 0.875rem; color: var(--text-muted); text-align: center; }
+
+.kcd-model-card { display: grid; grid-template-columns: 160px 1fr; gap: 1.25rem; padding: 1.25rem; margin: 1.75rem 0; background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: 16px; }
+@media (max-width: 640px) { .kcd-model-card { grid-template-columns: 1fr; } }
+.kcd-model-card__img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 12px; border: 1px solid var(--border-default); }
+.kcd-model-card__badge { display: inline-block; padding: 0.2rem 0.65rem; margin-bottom: 0.5rem; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; background: var(--teal-bg); color: var(--teal-text); border-radius: 999px; }
+.kcd-model-card__title { margin: 0 0 0.4rem; font-size: 1.2rem; color: var(--text-primary); }
+.kcd-model-card__desc { margin: 0 0 1rem; font-size: 0.92rem; }
+.kcd-model-card__links { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.kcd-btn { display: inline-flex; align-items: center; padding: 0.45rem 0.9rem; font-size: 0.82rem; font-weight: 600; text-decoration: none; border-radius: 10px; background: var(--pink-tint); color: var(--link-pink); }
+.kcd-btn:hover { background: var(--accent); color: #FFF; }
+.kcd-btn--primary { background: var(--accent); color: #FFF; }
+.kcd-btn--primary:hover { background: var(--accent-hover); }
+
+.kcd-print-settings { margin: 1.75rem 0; border: 1px solid var(--border-strong); border-radius: 14px; overflow: hidden; background: var(--bg-card); }
+.kcd-print-settings__header { padding: 0.75rem 1.1rem; background: var(--bg-subtle); border-bottom: 1px solid var(--border-default); color: var(--text-primary); font-weight: 700; }
+.kcd-print-settings table { width: 100%; border-collapse: collapse; }
+.kcd-print-settings th, .kcd-print-settings td { padding: 0.65rem 1.1rem; border-top: 1px solid var(--border-default); text-align: left; font-size: 0.9rem; }
+.kcd-print-settings th { width: 34%; background: var(--bg-subtle); color: var(--text-primary); }
+
+.kcd-gear-box { margin: 1.75rem 0; padding: 1.25rem; background: var(--bg-card); border: 1px solid var(--border-strong); border-left: 5px solid var(--accent); border-radius: 14px; }
+.kcd-gear-box__title { margin: 0 0 0.35rem; font-weight: 700; color: var(--text-primary); }
+.kcd-gear-box__desc { margin: 0 0 0.9rem; font-size: 0.93rem; }
+.kcd-gear-box__disclosure { margin: 0.8rem 0 0; font-size: 0.76rem; color: var(--text-muted); }
+
+.kcd-tip-box { margin: 1.75rem 0; padding: 1.1rem 1.25rem; background: var(--amber-bg); border: 1px solid var(--amber-border); border-left: 5px solid var(--amber-text); border-radius: 12px; color: var(--amber-text); }
+.kcd-tip-box__title { font-weight: 700; margin: 0 0 0.35rem; }
+.kcd-tip-box__body { margin: 0; font-size: 0.92rem; }

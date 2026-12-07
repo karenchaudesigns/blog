@@ -1,0 +1,14 @@
+<figure class="kcd-video">
+  <div class="kcd-video__frame">
+    <iframe
+      src="https://www.youtube-nocookie.com/embed/{{ include.id }}"
+      title="{{ include.title | default: 'YouTube video player' | escape }}"
+      loading="lazy"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen>
+    </iframe>
+  </div>
+  {% if include.caption %}
+    <figcaption class="kcd-video__caption">{{ include.caption }}</figcaption>
+  {% endif %}
+</figure>

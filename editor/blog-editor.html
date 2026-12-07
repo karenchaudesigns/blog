@@ -1,0 +1,3113 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light"><head><script data-bard-client-injected="true">(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6ImU1MzJlZTE3NDhmMzVlYzA5NDhjNzI4ODgzMWYwYjZmZTU3OThhZWIiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIxODQyNDUzODk3Njc4MzAzNTU4OSIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjXzQ3OTBjOWQzMGI1OTNiYTRfYmxvZy1lZGl0b3IuaHRtbC05NTkifSwiZXhwIjoxNzk2NjA3MzQ5LCJpYXQiOjE3OTY2MDM3NDksImFsZyI6IlJTMjU2In0.lZcTnBSbBTRz-umVDvHOVuAs0lFVJLuR4AmBD6G4Nx6Q2VvMoqLKJg5_eE6NqbpbV0qUrr7hjSAwKXTECERP4IRIKV2AFuKW5ZjCy3HDvzN-BoePJmgPoNdF7T7rmV2q01ftj5-VuR5SiHh8XNoVeHgNtKQwMLnrqopc_YlI0y0o7BBaJAXTdZuNrdcHqigxGhk4box4f5cPZSnTxXN9B3dfd4aKUpjtxtBFKK3UtPKuRFBmi4p9QcaYVKqh0vtx5xQE02A_tJq461ZI7Bf2Q08J4g1368xws-meEdaUMZlasu-01TciWqUmumM5HUJvo1WGeLWHwsob6lcQxMSNTQ","c_4790c9d30b593ba4_blog-editor.html-959")</script><script data-bard-client-injected="true">
+  document.addEventListener('input', (event) => {
+    if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
+      const clonedDoc = document.cloneNode(true);
+      const injectedScripts = clonedDoc.querySelectorAll('[data-bard-client-injected="true"]');
+      injectedScripts.forEach(el => el.remove());
+      window.parent.postMessage({
+        type: 'inlineEdit',
+        html: '<!DOCTYPE html>\n' + clonedDoc.documentElement.outerHTML
+      }, '*');
+    }
+  });
+</script><script data-bard-client-injected="true">(function(){'use strict';window.addEventListener("message",a=>{a.data&&a.data.type==="SUPPLEMENTAL_DATA_UPDATE"&&window.dispatchEvent(new CustomEvent("supplementaldataupdate",{detail:a.data.data}))});}).call(this);
+</script><script data-bard-client-injected="true">(function(){'use strict';var k=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function m(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var q=m(this);
+function r(a,b){if(b)a:{var d=q;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&k(d,a,{configurable:!0,writable:!0,value:b})}}function t(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function u(a){return t(a())}
+r("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});r("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function v(a,b){var d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);var c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var aa=(()=>{var a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){var b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let y=null;function z(a={}){return y?y:a.u?y=a.u:y=w(window.getComputedStyle(document.documentElement))}function A(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function B(a,b={}){var d;if(!(d=b.width)){d=A(a,"border-left-width");var c=A(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=A(a,"border-top-width"),c=A(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function C(a){return new Promise((b,d)=>{var c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function ba(a){return u(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function ca(a,b,d){return u(function*(){var c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return ba(c)})}
+var D=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||D(a,b)};function da(a,b){return z(b).map(d=>{var c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function E(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=aa();try{b.className=`${b.className} ${f}`}catch(h){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=da(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function F(a){return a.search(/^(data:)/)!==-1}function G(a,b,d){return u(function*(){var c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);var e=yield c.blob();return new Promise((f,g)=>{var h=new FileReader;h.onerror=g;h.onloadend=()=>{try{f(d({v:c,result:h.result}))}catch(l){g(l)}};h.readAsDataURL(e)})})}const H={};function ea(a,b,d){var c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function I(a,b,d){return u(function*(){var c=ea(a,b,d.F);if(H[c]!=null)return H[c];d.B&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());try{let f=yield G(a,d.l,({v:g,result:h})=>{b||(b=g.headers.get("Content-Type")||"");return h.split(/,/)[1]});var e=`data:${b};base64,${f}`}catch(f){e=d.o||""}return H[c]=e})};const J={R:"application/font-woff",S:"application/font-woff",O:"application/font-truetype",C:"application/vnd.ms-fontobject",J:"image/png",H:"image/jpeg",G:"image/jpeg",D:"image/gif",N:"image/tiff",M:"image/svg+xml",P:"image/webp"};function K(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function fa(a){return u(function*(){var b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):C(b)})}function ha(a,b){return u(function*(){if(a.currentSrc){var d=document.createElement("canvas");let c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return C(d)}d=a.poster;d=yield I(d,J[K(d).toLowerCase()]||"",b);return C(d)})}
+function ia(a,b){return u(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield L(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ja(a,b){return u(function*(){return D(a,HTMLCanvasElement)?fa(a):D(a,HTMLVideoElement)?ha(a,b):D(a,HTMLIFrameElement)?ia(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function ka(a,b,d){return u(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;var c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(D(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||D(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>L(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function la(a,b,d){var c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):z(d).forEach(f=>{var g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);D(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function ma(a,b){D(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function na(a,b){return u(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){let g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield L(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function L(a,b,d){return u(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ja(c,b)).then(c=>ka(a,c,b)).then(c=>{D(c,Element)&&(la(a,c,b),E(a,c,":before",b),E(a,c,":after",b),D(a,HTMLTextAreaElement)&&(c.textContent=a.value),D(a,HTMLInputElement)&&c.setAttribute("value",a.value),ma(a,c));return c}).then(c=>na(c,b)):null})};const M=/url\((['"]?)([^'"]+?)\1\)/g,oa=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,pa=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function qa(a){var b=[];a.replace(M,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!F(d))}
+function ra(a,b,d,c){return u(function*(){try{let e=d?(new URL(b,d||void 0)).toString():b,f;f=yield I(e,J[K(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function sa(a,{K:b}){return b?a.replace(pa,d=>{for(;;){let [c,,e]=oa.exec(d)||[];if(!e)return"";if(e===b)return`src: ${c};`}}):a}
+function N(a,b,d){return u(function*(){if(a.search(M)===-1)return a;var c=sa(a,d);return qa(c).reduce((e,f)=>e.then(g=>ra(g,f,b,d)),Promise.resolve(c))})};function O(a,b,d){return u(function*(){var c,e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield N(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function ta(a,b){return u(function*(){(yield O("background",a,b))||(yield O("background-image",a,b));(yield O("mask",a,b))||(yield O("-webkit-mask",a,b))||(yield O("mask-image",a,b))||(yield O("-webkit-mask-image",a,b))})}
+function ua(a,b){return u(function*(){var d=D(a,HTMLImageElement);if(d&&!F(a.src)||D(a,SVGImageElement)&&!F(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield I(c,J[K(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.h?(...h)=>{try{f(b.h(...h))}catch(l){g(l)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function va(a,b){return u(function*(){var d=w(a.childNodes).map(c=>P(c,b));yield Promise.all(d).then(()=>a)})}function P(a,b){return u(function*(){D(a,Element)&&(yield ta(a,b),yield ua(a,b),yield va(a,b))})};const Q={};function R(a){return u(function*(){var b=Q[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return Q[a]=b})}function S(a,b){return u(function*(){var d=a.cssText,c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>u(function*(){var g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return G(g,b.l,({result:h})=>{d=d.replace(f,`url(${h})`);return[f,h]})}));return Promise.all(e).then(()=>d)})}
+function T(a){if(a==null)return[];var b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function wa(a,b){return u(function*(){var d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let h=g+1;f=R(f.href).then(l=>S(l,b)).then(l=>T(l).forEach(p=>{try{e.insertRule(p,p.startsWith("@import")?h+=1:e.cssRules.length)}catch(x){}})).catch(()=>{});c.push(f)}})}catch(f){let g=a.find(h=>h.href==null)||document.styleSheets[0];e.href!=null&&c.push(R(e.href).then(h=>S(h,b)).then(h=>T(h).forEach(l=>{g.insertRule(l,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function xa(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(M)!==-1)}function ya(a,b){return u(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=yield wa(w(a.ownerDocument.styleSheets),b);return xa(d)})}
+function za(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}var d=new Set;b(a);return d}function Aa(a,b){return u(function*(){var d=yield ya(a,b),c=za(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>N(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function Ba(a,b){return u(function*(){var d=b.m!=null?b.m:b.A?null:yield Aa(a,b);if(d){let c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function Ca(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield L(a,b,!0);yield Ba(e,b);yield P(e,b);v(e,b);return yield ca(e,d,c)})}
+function Da(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield Ca(a,b);e=yield C(e);var f=document.createElement("canvas"),g=f.getContext("2d"),h=b.I||window.devicePixelRatio||1,l=b.j||d,p=b.i||c;f.width=l*h;f.height=p*h;!b.L&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384));
+f.style.width=`${l}`;f.style.height=`${p}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function Ea(a,b={}){return u(function*(){return(yield Da(a,b)).toDataURL()})};const Fa=["gemini.google.com","corp.google.com","proxy.googlers.com"];function V(a){a=Number(a.replace(/px$/,""));return Number.isFinite(a)?a:0}function W(){return document.body.querySelectorAll('[class*="animate"]').length>0}function X(a,b){var d=document.createElement("canvas");d.width=a;d.height=b;return d.toDataURL("image/png")}const Y=X(1,1);
+function Z(a,b){return u(function*(){var d=Math.max(b?b.width:a.offsetWidth,1),c=Math.max(b?b.height:a.offsetHeight,1),e=HTMLCanvasElement.prototype.toDataURL;b&&(HTMLCanvasElement.prototype.toDataURL=function(f,g){var h;if(h=this.isConnected&&a.contains(this)){{let n=this.getBoundingClientRect();if(n.width===0||n.height===0)h=!1;else if(window.getComputedStyle(this).position==="fixed")h=n.bottom>0&&n.top<b.height&&n.right>0&&n.left<b.width;else{h=a.getBoundingClientRect();var l=n.top-h.top,p=n.left-
+h.left,x=n.right-h.left;h=n.bottom-h.top>b.scrollTop&&l<b.scrollTop+b.height&&x>b.scrollLeft&&p<b.scrollLeft+b.width}}h=!h}return h?"data:,":e.call(this,f,g)});try{let f=window.getComputedStyle(a),g=b?`${V(f.marginTop)-b.scrollTop}px`:void 0,h=b?`${V(f.marginLeft)-b.scrollLeft}px`:void 0,l=`${Math.max(a.offsetWidth,d)}px`,p,x=`${Math.max(a.offsetHeight,c+((p=b==null?void 0:b.scrollTop)!=null?p:0))}px`;return yield Ea(a,Object.assign({},{width:d,height:c,j:d,i:c},b?{style:{width:l,height:x,marginTop:g,
+marginLeft:h,marginBlockStart:g,marginInlineStart:h}}:{},{A:!0,filter:n=>{if(n.tagName==="IMG"){let U=n.getAttribute("src");if(!U||U.trim()===""||n.style.display==="none")return!1}return!0},o:Y,h:()=>Y}))}catch(f){return X(d,c)}finally{HTMLCanvasElement.prototype.toDataURL=e}})}
+function Ga(){return u(function*(){var a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ha(a){return u(function*(){var b={width:window.innerWidth||document.documentElement.clientWidth||document.body.offsetWidth,height:window.innerHeight||document.documentElement.clientHeight||document.body.offsetHeight,scrollTop:window.scrollY||document.documentElement.scrollTop||document.body.scrollTop||0,scrollLeft:window.scrollX||document.documentElement.scrollLeft||document.body.scrollLeft||0},d=document.body;if(W()){let c=yield Ga();d=c;document.body.appendChild(c)}b=yield Z(d,b);W()&&
+document.body.removeChild(d);window.parent.postMessage({type:"SEND_SCREENSHOT",image:b,topOffset:0},a.origin)})}function Ia(a){return u(function*(){var b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}window.addEventListener("message",a=>u(function*(){if(Fa.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ha(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ia(a)))}}));
+})();</script><script data-bard-client-injected="true">(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script data-bard-client-injected="true">
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script ws-interception-config="{&quot;parentOrigin&quot;:&quot;https://gemini.google.com&quot;,&quot;proxiedDomains&quot;:[]}" data-bard-client-injected="true">(function(){'use strict';var u=typeof Object.defineProperties=="function"?Object.defineProperty:function(b,d,e){if(b==Array.prototype||b==Object.prototype)return b;b[d]=e.value;return b};function v(b){b=["object"==typeof globalThis&&globalThis,b,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var d=0;d<b.length;++d){var e=b[d];if(e&&e.Math==Math)return e}throw Error("Cannot find global object");}var w=v(this);
+function y(b,d){if(d)a:{var e=w;b=b.split(".");for(var h=0;h<b.length-1;h++){var k=b[h];if(!(k in e))break a;e=e[k]}b=b[b.length-1];h=e[b];d=d(h);d!=h&&d!=null&&u(e,b,{configurable:!0,writable:!0,value:d})}}function z(b){function d(h){return b.next(h)}function e(h){return b.throw(h)}return new Promise(function(h,k){function m(n){n.done?h(n.value):Promise.resolve(n.value).then(d,e).then(m,k)}m(b.next())})}y("globalThis",function(b){return b||w});/*
+
+ Copyright The Closure Library Authors.
+ SPDX-License-Identifier: Apache-2.0
+*/
+function A(b,d){function e(){}e.prototype=d.prototype;b.i=d.prototype;b.prototype=new e;b.prototype.constructor=b;b.h=function(h,k,m){for(var n=Array(arguments.length-2),p=2;p<arguments.length;p++)n[p-2]=arguments[p];return d.prototype[k].apply(h,n)}};function B(b,d,e="*"){function h(a){if(typeof a==="string")return F.encode(a).buffer;if(a instanceof ArrayBuffer)return a.slice(0);if(ArrayBuffer.isView(a))return a.buffer.slice(a.byteOffset,a.byteOffset+a.byteLength);throw Error("Invalid data type");}function k(a){a=h(a);var f={type:"send",data:new Uint8Array(a)},g;(g=r)==null||g.postMessage(f,[a])}function m(){if(!r)throw Error("Data port not captured yet.");r.onmessage=a=>{if(a.data.type==="message"){a=new MessageEvent("message",{data:G.decode(a.data.data)});
+let f;(f=c.onmessage)==null||f.call(c,a);c.dispatchEvent(a)}}}function n(){if(!t)throw Error("Control port not captured yet.");t.onmessage=a=>{switch(a.data.type){case "open":l=1;var f=new Event("open"),g;(g=c.onopen)==null||g.call(c,f);c.dispatchEvent(f);q.forEach(H=>{k(H)});q=[];break;case "close":g=a.data;l=3;g=new CloseEvent("close",{code:g.code,reason:g.reason,wasClean:g.wasClean});(f=c.onclose)==null||f.call(c,g);c.dispatchEvent(g);break;case "error":l=3;f=new Event("error");let x;(x=c.onerror)==
+null||x.call(c,f);c.dispatchEvent(f)}}}function p(a){return z(function*(){var f=new MessageChannel;t=f.port1;var g=new MessageChannel;r=g.port1;n();m();window.parent.postMessage({type:"websocket_open",portOrdering:["control","data"],url:b,protocols:a||[],connectionId:I},e,[f.port2,g.port2])}())}var c=Reflect.construct(EventTarget,[],new.target);c.CONNECTING=0;c.OPEN=1;c.CLOSING=2;c.CLOSED=3;c.url=b;c.binaryType="arraybuffer";c.protocol="";c.extensions="";var l=0,t=null,r=null,q=[],F=new TextEncoder,
+G=new TextDecoder;c.onopen=null;c.onmessage=null;c.onclose=null;c.onerror=null;Object.defineProperty(c,"readyState",{get:()=>l,enumerable:!0,configurable:!0});Object.defineProperty(c,"bufferedAmount",{get:()=>{var a=0;q.forEach(f=>{a+=typeof f==="string"?f.length:f.byteLength});return a},enumerable:!0,configurable:!0});var I=function(){var a;return((a=globalThis.crypto)==null?0:a.randomUUID)?globalThis.crypto.randomUUID():"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g,f=>{var g=Math.random()*
+16|0;return(f==="x"?g:g&3|8).toString(16)})}();c.send=a=>{if(l===1)a instanceof Blob?a.arrayBuffer().then(f=>{k(f)}):k(a);else if(l===0)if(typeof a==="string")q.push(a);else if(a instanceof ArrayBuffer||ArrayBuffer.isView(a))q.push(h(a));else throw Error("Sending Blob is not supported before the connection is open.");else console.debug("WebSocket send called in CLOSING or CLOSED state; ignored.")};c.close=(a=1E3,f="")=>{if(l!==2&&l!==3){l=2;a={type:"close",code:a,reason:f,wasClean:a===1E3};var g;
+(g=t)==null||g.postMessage(a)}};Promise.resolve().then(()=>p(d));return c}A(B,EventTarget);var C=document.currentScript,D=C==null?void 0:C.getAttribute("ws-interception-config");if(!D)throw Error("WebSocket Interceptor: Missing ws-interception-config attribute in the script tag.");var E=JSON.parse(D);if(!E.parentOrigin||typeof E.parentOrigin!=="string")throw Error("WebSocket Interceptor: Invalid parentOrigin in ws-interception-config");
+(function(b){var d=Object.getOwnPropertyDescriptor(window,"WebSocket");if(!d||d.writable||d.configurable)d=Object.assign(function(e,h){try{let k=(new URL(e)).hostname;if(b.proxiedDomains.some(m=>k===m||k.endsWith(`.${m}`)))return new B(e,h,b.parentOrigin)}catch(k){throw window.parent.postMessage({type:"websocket_blocked",url:e,reason:"blocked_invalid_url"},b.parentOrigin),new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");}window.parent.postMessage({type:"websocket_blocked",
+url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");},{CONNECTING:0,OPEN:1,CLOSING:2,CLOSED:3}),Object.defineProperty(window,"WebSocket",{value:d,writable:!1,configurable:!1})})({proxiedDomains:E.proxiedDomains||[],parentOrigin:E.parentOrigin});}).call(this);
+</script><script data-bard-client-injected="true">((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedGenerateImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedImageTransformModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-3-flash-preview","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-3.1-flash-image","imageTransformModelName":"gemini-3-pro-image","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20","gemini-2.5-flash-preview-09-2025"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"],"deprecatedGenerateImageModelNames":["gemini-2.5-flash-image-preview","gemini-2.5-flash-image","gemini-3.1-flash-image-preview"],"deprecatedImageTransformModelNames":["gemini-3-pro-image-preview-11-2025"]})</script><script data-bard-client-injected="true">(function() {
+  const OVERLAY_SELECTOR =
+    'dialog[open], [role="dialog"], [role="alertdialog"], [role="menu"], [role="listbox"], [role="combobox"]';
+
+  function isVisibleOverlay(element) {
+    if (element.closest('[hidden], [aria-hidden="true"], [inert]')) {
+      return false;
+    }
+    if (window.getComputedStyle(element).visibility === 'hidden') {
+      return false;
+    }
+    for (let cur = element; cur; cur = cur.parentElement) {
+      if (window.getComputedStyle(cur).display === 'none') {
+        return false;
+      }
+    }
+    return true;
+  }
+
+  function hasOpenOverlay() {
+    const candidates = document.querySelectorAll(OVERLAY_SELECTOR);
+    for (let i = 0; i < candidates.length; i++) {
+      if (isVisibleOverlay(candidates[i])) {
+        return true;
+      }
+    }
+    try {
+      if (document.querySelector('[popover]:popover-open')) {
+        return true;
+      }
+    } catch (e) {
+      // Ignore engines that do not support :popover-open.
+    }
+    return false;
+  }
+
+  function isNonEmptySearchInput(target) {
+    return (
+      Boolean(target) &&
+      target.tagName === 'INPUT' &&
+      typeof target.type === 'string' &&
+      target.type.toLowerCase() === 'search' &&
+      typeof target.value === 'string' &&
+      target.value.length > 0
+    );
+  }
+
+  function shouldIgnoreEscape(event) {
+    return (
+      event.key !== 'Escape' ||
+      event.altKey ||
+      event.ctrlKey ||
+      event.metaKey ||
+      event.shiftKey ||
+      event.isComposing ||
+      event.repeat ||
+      event.keyCode === 229 ||
+      isNonEmptySearchInput(event.target)
+    );
+  }
+
+  let shouldIgnoreCaptureState = false;
+
+  window.addEventListener(
+    'keydown',
+    function(event) {
+      if (event.key === 'Escape') {
+        shouldIgnoreCaptureState =
+          hasOpenOverlay() || isNonEmptySearchInput(event.target);
+      }
+    },
+    {capture: true},
+  );
+
+  window.addEventListener('keydown', function(event) {
+    if (
+      shouldIgnoreEscape(event) ||
+      event.defaultPrevented ||
+      shouldIgnoreCaptureState
+    ) {
+      return;
+    }
+    const wasBlockedOnCapture = shouldIgnoreCaptureState;
+    queueMicrotask(function() {
+      if (event.defaultPrevented || wasBlockedOnCapture) {
+        return;
+      }
+      if (window.parent && window.parent !== window) {
+        window.parent.postMessage({'type': 'escapeKey'}, '*');
+      }
+    });
+  });
+})();</script><script data-bard-client-injected="true">(function() {
+  function normalizeSlug(str) {
+    try {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^p{L}p{N}s_-]/gu, '')
+        .replace(/s+/g, '-');
+    } catch (e) {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^a-z0-9s_-]/g, '')
+        .replace(/s+/g, '-');
+    }
+  }
+
+  function findTargetElement(hash) {
+    if (!hash || hash === '#') {
+      return null;
+    }
+    const rawId = hash.startsWith('#') ? hash.slice(1) : hash;
+    let decodedId = rawId;
+    try {
+      decodedId = decodeURIComponent(rawId);
+    } catch (e) {
+      // Ignore URI malformed errors.
+    }
+
+    // 1. Direct ID match (raw and decoded).
+    let target = document.getElementById(rawId) || document.getElementById(decodedId);
+    if (target) {
+      return target;
+    }
+
+    // 2. Name attribute match (<a name="...">).
+    try {
+      if (typeof CSS !== 'undefined' && CSS.escape) {
+        target =
+          document.querySelector('[name="' + CSS.escape(rawId) + '"]') ||
+          document.querySelector('[name="' + CSS.escape(decodedId) + '"]');
+      } else {
+        const namedElements = document.getElementsByName(rawId);
+        if (namedElements && namedElements.length > 0) {
+          return namedElements[0];
+        }
+      }
+    } catch (e) {
+      // Ignore querySelector syntax errors.
+    }
+    if (target) {
+      return target;
+    }
+
+    // 3. Match heading text by slug (for Markdown TOCs where headings lack explicit IDs).
+    const targetSlug = normalizeSlug(decodedId);
+    if (targetSlug) {
+      for (const heading of document.querySelectorAll('h1, h2, h3, h4, h5, h6')) {
+        if (normalizeSlug(heading.textContent || '') === targetSlug) {
+          return heading;
+        }
+      }
+    }
+
+    return null;
+  }
+
+  document.addEventListener('click', function(event) {
+    const target = event.target;
+    const anchor = target && typeof target.closest === 'function' ? target.closest('a') : null;
+    if (!anchor) {
+      return;
+    }
+
+    const href = anchor.getAttribute('href');
+    if (
+      !href ||
+      href.trim().toLowerCase().startsWith('javascript:') ||
+      anchor.hasAttribute('download')
+    ) {
+      return;
+    }
+
+    // Check if the link is an in-page hash / anchor link.
+    if (href.startsWith('#')) {
+      event.preventDefault();
+      const targetElement = findTargetElement(href);
+      if (targetElement) {
+        targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+      }
+      return;
+    }
+
+    // Check if the URL has the same origin/pathname but with a hash.
+    try {
+      const url = new URL(anchor.href, window.location.href);
+      if (
+        url.hash &&
+        url.origin === window.location.origin &&
+        url.pathname === window.location.pathname
+      ) {
+        event.preventDefault();
+        const targetElement = findTargetElement(url.hash);
+        if (targetElement) {
+          targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+        }
+        return;
+      }
+    } catch (e) {
+      // Fall through if URL parsing fails.
+    }
+
+    // For all external or full navigation links, prevent iframe-level navigation
+    // (which breaks in AGSA WebView or sandboxed iframes) and ensure they open
+    // safely in a new tab/window.
+    if (anchor.target !== '_blank') {
+      event.preventDefault();
+      window.open(anchor.href, '_blank', 'noopener,noreferrer');
+    }
+  }, {capture: true});
+})();</script><script data-bard-client-injected="true">(function(){'use strict';function a(){window.parent.postMessage({type:"interaction"},"*")}window.addEventListener("click",a,{capture:!0,passive:!0});window.addEventListener("touchstart",a,{capture:!0,passive:!0});window.addEventListener("keydown",a,{capture:!0,passive:!0});}).call(this);
+</script><script data-bard-client-injected="true">(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Karen Chau Designs — Local Jekyll Blog Studio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+
+  <style>
+    /* =========================================================================
+       THEME DESIGN TOKENS (Exact Light & Dark Palette)
+       ========================================================================= */
+    :root,
+    [data-theme="light"] {
+      --bg-page: #FFFBF5;
+      --bg-card: #FFFFFF;
+      --bg-subtle: #F4F6FA;
+      --border-default: #DFE5F0;
+      --border-strong: #C5D0E3;
+      --text-primary: #1B1F2E;
+      --text-body: #363D52;
+      --text-muted: #5A657D;
+      --accent: #FF58A3;
+      --accent-hover: #E0438B;
+      --link-pink: #C2186A;
+      --pink-tint: #FFE3F0;
+      --teal-bg: #E0F2F1;
+      --teal-text: #00736B;
+      --amber-bg: #FFF4DB;
+      --amber-text: #8A5A00;
+      --amber-border: #F3DFB0;
+
+      /* Sidebar stays deep navy for crisp studio contrast */
+      --sidebar-bg: #0E1424;
+      --sidebar-surface: #172036;
+      --sidebar-hover: #1E2842;
+      --sidebar-border: #25304D;
+      --sidebar-text: #F6F2EE;
+      --sidebar-muted: #8E9BB8;
+    }
+
+    [data-theme="dark"] {
+      --bg-page: #0E1424;
+      --bg-card: #172036;
+      --bg-subtle: #1E2842;
+      --border-default: #25304D;
+      --border-strong: #33405F;
+      --text-primary: #F6F2EE;
+      --text-body: #CBD3E6;
+      --text-muted: #8E9BB8;
+      --accent: #FF58A3;
+      --accent-hover: #FF7EB8;
+      --link-pink: #FF7EB8;
+      --pink-tint: rgba(255, 88, 163, 0.16);
+      --teal-bg: #103538;
+      --teal-text: #4DD6CC;
+      --amber-bg: #3B2E12;
+      --amber-text: #FFD479;
+      --amber-border: #57441B;
+
+      --sidebar-bg: #0B101D;
+      --sidebar-surface: #141C30;
+      --sidebar-hover: #1E2842;
+      --sidebar-border: #25304D;
+      --sidebar-text: #F6F2EE;
+      --sidebar-muted: #8E9BB8;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-body);
+      margin: 0;
+      overflow-x: hidden;
+    }
+
+    .font-mono-code {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+
+    /* Subtle custom scrollbars */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: var(--border-strong);
+      border-radius: 999px;
+    }
+    .sidebar-scroll::-webkit-scrollbar-thumb {
+      background: #25304D;
+    }
+
+    /* =========================================================================
+       LIVE PREVIEW PROSE & JEKYLL BUILDING BLOCK STYLES
+       ========================================================================= */
+    .preview-prose h1 {
+      color: var(--text-primary);
+      font-size: 2rem;
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      margin: 0 0 0.75rem;
+    }
+    .preview-prose h2 {
+      color: var(--text-primary);
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin: 2rem 0 0.75rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 1px solid var(--border-default);
+    }
+    .preview-prose h3 {
+      color: var(--text-primary);
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin: 1.5rem 0 0.5rem;
+    }
+    .preview-prose p {
+      color: var(--text-body);
+      font-size: 1rem;
+      line-height: 1.72;
+      margin: 0 0 1.1rem;
+    }
+    .preview-prose a {
+      color: var(--link-pink);
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .preview-prose a:hover {
+      color: var(--accent-hover);
+    }
+    .preview-prose ul,
+    .preview-prose ol {
+      margin: 0 0 1.2rem 1.4rem;
+      color: var(--text-body);
+      line-height: 1.7;
+    }
+    .preview-prose ul {
+      list-style-type: disc;
+    }
+    .preview-prose ol {
+      list-style-type: decimal;
+    }
+    .preview-prose li {
+      margin-bottom: 0.35rem;
+    }
+    .preview-prose blockquote {
+      margin: 1.5rem 0;
+      padding: 1rem 1.25rem;
+      background: var(--bg-subtle);
+      border-left: 4px solid var(--accent);
+      border-radius: 0 12px 12px 0;
+      color: var(--text-body);
+      font-style: italic;
+    }
+    .preview-prose blockquote p:last-child {
+      margin-bottom: 0;
+    }
+    .preview-prose code {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.875em;
+      background: var(--bg-subtle);
+      color: var(--link-pink);
+      padding: 0.15rem 0.4rem;
+      border-radius: 6px;
+      border: 1px solid var(--border-default);
+    }
+    .preview-prose pre {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-default);
+      border-radius: 12px;
+      padding: 1rem 1.15rem;
+      overflow-x: auto;
+      margin: 1.25rem 0;
+    }
+    .preview-prose pre code {
+      background: transparent;
+      border: none;
+      padding: 0;
+      color: var(--text-primary);
+      font-size: 0.85rem;
+    }
+    .preview-prose hr {
+      border: 0;
+      border-top: 1px solid var(--border-default);
+      margin: 2rem 0;
+    }
+    .preview-prose img.inline-img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 12px;
+      border: 1px solid var(--border-default);
+      margin: 1.25rem 0;
+    }
+
+    /* Block 1: YouTube Embed */
+    .kcd-video {
+      margin: 1.75rem 0;
+    }
+    .kcd-video__frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--border-strong);
+      background: #0E1424;
+    }
+    .kcd-video__frame iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .kcd-video__caption {
+      margin-top: 0.55rem;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      text-align: center;
+    }
+
+    /* Block 2: 3D Model Card */
+    .kcd-model-card {
+      display: grid;
+      grid-template-columns: 160px 1fr;
+      gap: 1.25rem;
+      padding: 1.25rem;
+      margin: 1.75rem 0;
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      border-radius: 16px;
+      box-shadow: 0 4px 16px rgba(14, 20, 36, 0.05);
+    }
+    @media (max-width: 640px) {
+      .kcd-model-card {
+        grid-template-columns: 1fr;
+      }
+    }
+    .kcd-model-card__img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border-radius: 12px;
+      border: 1px solid var(--border-default);
+      background: var(--bg-subtle);
+    }
+    .kcd-model-card__badge {
+      display: inline-block;
+      padding: 0.2rem 0.65rem;
+      margin-bottom: 0.5rem;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      background: var(--teal-bg);
+      color: var(--teal-text);
+      border-radius: 999px;
+    }
+    .kcd-model-card__title {
+      margin: 0 0 0.4rem !important;
+      font-size: 1.2rem !important;
+      color: var(--text-primary);
+    }
+    .kcd-model-card__desc {
+      margin: 0 0 1rem !important;
+      font-size: 0.92rem !important;
+      line-height: 1.55 !important;
+      color: var(--text-body);
+    }
+    .kcd-model-card__links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .kcd-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.45rem 0.9rem;
+      font-size: 0.82rem;
+      font-weight: 600;
+      text-decoration: none !important;
+      border-radius: 10px;
+      background: var(--pink-tint);
+      color: var(--link-pink) !important;
+      transition: all 0.15s ease;
+    }
+    .kcd-btn:hover {
+      background: var(--accent);
+      color: #FFFFFF !important;
+    }
+    .kcd-btn--primary {
+      background: var(--accent);
+      color: #FFFFFF !important;
+    }
+    .kcd-btn--primary:hover {
+      background: var(--accent-hover);
+      color: #FFFFFF !important;
+    }
+
+    /* Block 3: Print Settings Table */
+    .kcd-print-settings {
+      margin: 1.75rem 0;
+      border: 1px solid var(--border-strong);
+      border-radius: 14px;
+      overflow: hidden;
+      background: var(--bg-card);
+    }
+    .kcd-print-settings__header {
+      padding: 0.75rem 1.1rem;
+      background: var(--bg-subtle);
+      border-bottom: 1px solid var(--border-default);
+      color: var(--text-primary);
+      font-weight: 700;
+      font-size: 0.95rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .kcd-print-settings table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    .kcd-print-settings th,
+    .kcd-print-settings td {
+      padding: 0.65rem 1.1rem;
+      border-top: 1px solid var(--border-default);
+      text-align: left;
+      font-size: 0.9rem;
+    }
+    .kcd-print-settings tr:first-child th,
+    .kcd-print-settings tr:first-child td {
+      border-top: none;
+    }
+    .kcd-print-settings th {
+      width: 34%;
+      background: var(--bg-subtle);
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+    .kcd-print-settings td {
+      color: var(--text-body);
+    }
+
+    /* Block 4: Affiliate / Gear Callout */
+    .kcd-gear-box {
+      margin: 1.75rem 0;
+      padding: 1.25rem;
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      border-left: 5px solid var(--accent);
+      border-radius: 14px;
+    }
+    .kcd-gear-box__title {
+      margin: 0 0 0.35rem !important;
+      font-size: 1.05rem !important;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+    .kcd-gear-box__desc {
+      margin: 0 0 0.9rem !important;
+      font-size: 0.93rem !important;
+      color: var(--text-body);
+    }
+    .kcd-gear-box__disclosure {
+      margin: 0.8rem 0 0 !important;
+      font-size: 0.76rem !important;
+      color: var(--text-muted) !important;
+    }
+
+    /* Block 5: Tip / Note Callout (Warm Amber) */
+    .kcd-tip-box {
+      margin: 1.75rem 0;
+      padding: 1.1rem 1.25rem;
+      background: var(--amber-bg);
+      border: 1px solid var(--amber-border);
+      border-left: 5px solid var(--amber-text);
+      border-radius: 12px;
+      color: var(--amber-text);
+    }
+    .kcd-tip-box__title {
+      font-weight: 700;
+      font-size: 0.95rem;
+      margin: 0 0 0.35rem !important;
+      color: var(--amber-text);
+    }
+    .kcd-tip-box__body {
+      margin: 0 !important;
+      font-size: 0.92rem !important;
+      line-height: 1.6 !important;
+      color: var(--amber-text);
+    }
+  </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.relative{position:relative}.inset-0{inset:0px}.inset-y-0{top:0px;bottom:0px}.bottom-5{bottom:1.25rem}.left-0{left:0px}.right-5{right:1.25rem}.z-30{z-index:30}.z-40{z-index:40}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mb-5{margin-bottom:1.25rem}.mb-6{margin-bottom:1.5rem}.mr-1{margin-right:0.25rem}.mt-0\.5{margin-top:0.125rem}.mt-2{margin-top:0.5rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-1\.5{height:0.375rem}.h-14{height:3.5rem}.h-2{height:0.5rem}.h-3\.5{height:0.875rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-9{height:2.25rem}.h-screen{height:100vh}.max-h-\[88vh\]{max-height:88vh}.max-h-\[90vh\]{max-height:90vh}.min-h-0{min-height:0px}.w-1\.5{width:0.375rem}.w-2{width:0.5rem}.w-3\.5{width:0.875rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-72{width:18rem}.w-9{width:2.25rem}.w-full{width:100%}.w-screen{width:100vw}.min-w-0{min-width:0px}.max-w-2xl{max-width:42rem}.max-w-lg{max-width:32rem}.max-w-sm{max-width:24rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.-translate-x-full{--tw-translate-x:-100%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.transform{transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.resize-none{resize:none}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-3\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.875rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.875rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-r{border-right-width:1px}.border-t{border-top-width:1px}.bg-black\/50{background-color:rgb(0 0 0 / 0.5)}.bg-black\/60{background-color:rgb(0 0 0 / 0.6)}.bg-rose-600{--tw-bg-opacity:1;background-color:rgb(225 29 72 / var(--tw-bg-opacity, 1))}.bg-teal-300{--tw-bg-opacity:1;background-color:rgb(94 234 212 / var(--tw-bg-opacity, 1))}.p-1{padding:0.25rem}.p-1\.5{padding:0.375rem}.p-2{padding:0.5rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.py-4{padding-top:1rem;padding-bottom:1rem}.pb-16{padding-bottom:4rem}.pb-3{padding-bottom:0.75rem}.pb-4{padding-bottom:1rem}.pb-5{padding-bottom:1.25rem}.pr-2{padding-right:0.5rem}.pt-3{padding-top:0.75rem}.text-left{text-align:left}.text-center{text-align:center}.font-serif{font-family:ui-serif, Georgia, Cambria, "Times New Roman", Times, serif}.text-2xl{font-size:1.5rem;line-height:2rem}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.italic{font-style:italic}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.tracking-tight{letter-spacing:-0.025em}.tracking-wide{letter-spacing:0.025em}.tracking-wider{letter-spacing:0.05em}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-150{transition-duration:150ms}.duration-200{transition-duration:200ms}.hover\:bg-rose-700:hover{--tw-bg-opacity:1;background-color:rgb(190 18 60 / var(--tw-bg-opacity, 1))}.hover\:bg-white\/10:hover{background-color:rgb(255 255 255 / 0.1)}.hover\:bg-white\/5:hover{background-color:rgb(255 255 255 / 0.05)}.hover\:opacity-75:hover{opacity:0.75}.hover\:opacity-80:hover{opacity:0.8}.hover\:opacity-85:hover{opacity:0.85}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}@media (min-width: 640px){.sm\:col-span-2{grid-column:span 2 / span 2}.sm\:inline-flex{display:inline-flex}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:p-4{padding:1rem}.sm\:p-8{padding:2rem}.sm\:px-4{padding-left:1rem;padding-right:1rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}}@media (min-width: 768px){.md\:inline-block{display:inline-block}}@media (min-width: 1024px){.lg\:static{position:static}.lg\:hidden{display:none}.lg\:translate-x-0{--tw-translate-x:0px;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}}</style></head>
+<body class="h-screen w-screen overflow-hidden flex flex-col">
+
+  <!-- =========================================================================
+       MOBILE SIDEBAR BACKDROP
+       ========================================================================= -->
+  <div id="sidebarBackdrop" class="fixed inset-0 bg-black/50 z-30 hidden lg:hidden" onclick="toggleMobileSidebar(false)"></div>
+
+  <div class="flex flex-1 min-h-0 w-full relative">
+
+    <!-- =======================================================================
+         LEFT SIDEBAR (Deep Navy Studio Navigation)
+         ======================================================================= -->
+    <aside id="studioSidebar" class="fixed lg:static inset-y-0 left-0 z-40 w-72 shrink-0 flex flex-col transform -translate-x-full lg:translate-x-0 transition-transform duration-200 border-r" style="background-color: var(--sidebar-bg); border-color: var(--sidebar-border); color: var(--sidebar-text);">
+
+      <!-- Brand Header -->
+      <div class="p-4 border-b flex items-center justify-between" style="border-color: var(--sidebar-border);">
+        <div class="flex items-center gap-3 min-w-0">
+          <div class="w-9 h-9 rounded-xl flex items-center justify-center font-extrabold text-white text-sm shrink-0 shadow-sm" style="background: linear-gradient(135deg, #FF58A3 0%, #C2186A 100%);">
+            KC
+          </div>
+          <div class="min-w-0">
+            <div class="font-bold text-sm truncate" style="color: var(--sidebar-text);">Karen Chau Designs</div>
+            <div class="text-[11px] truncate" style="color: var(--sidebar-muted);">blog.karenchaudesigns.com</div>
+          </div>
+        </div>
+        <button onclick="toggleMobileSidebar(false)" class="lg:hidden p-1.5 rounded-lg hover:bg-white/10" style="color: var(--sidebar-muted);" aria-label="Close menu">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+        </button>
+      </div>
+
+      <!-- New Post Button & Local Repo Folder Sync -->
+      <div class="p-3 space-y-2">
+        <button onclick="createBlankPost()" class="w-full py-2.5 px-4 rounded-xl font-semibold text-sm text-white flex items-center justify-center gap-2 transition-colors shadow-sm" style="background-color: var(--accent);" onmouseover="this.style.backgroundColor='var(--accent-hover)'" onmouseout="this.style.backgroundColor='var(--accent)'">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M12 4v16m8-8H4"></path></svg>
+          New Blog Post
+        </button>
+
+        <button id="connectFolderBtn" onclick="connectLocalPostsFolder()" class="w-full py-2 px-3 rounded-xl font-semibold text-xs flex items-center justify-center gap-2 transition-colors border" style="background-color: var(--sidebar-surface); border-color: var(--sidebar-border); color: var(--sidebar-text);" onmouseover="this.style.backgroundColor='var(--sidebar-hover)'" onmouseout="this.style.backgroundColor='var(--sidebar-surface)'">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7a2 2 0 012-2h4l2 2h8a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2V7z"></path></svg>
+          <span id="connectFolderLabel">Connect Local _posts/ Folder</span>
+        </button>
+        <div id="localFolderStatus" class="hidden px-2 py-1 rounded-lg text-[11px] font-medium flex items-center gap-1.5" style="background-color: rgba(77, 214, 204, 0.14); color: #4DD6CC;">
+          <span class="w-1.5 h-1.5 rounded-full bg-teal-300 shrink-0"></span>
+          <span id="localFolderName" class="truncate">Synced to _posts/</span>
+        </div>
+      </div>
+
+      <!-- Scrollable Sidebar Content -->
+      <div class="flex-1 overflow-y-auto sidebar-scroll px-3 pb-4 space-y-6">
+
+        <!-- Posts List -->
+        <div>
+          <div class="flex items-center justify-between px-2 mb-2">
+            <span class="text-xs font-semibold uppercase tracking-wider" style="color: var(--sidebar-muted);">Blog Posts</span>
+            <span id="postCountBadge" class="text-[11px] px-2 py-0.5 rounded-full font-semibold" style="background-color: var(--sidebar-surface); color: var(--sidebar-muted);">1</span>
+          </div>
+          <div id="postsList" class="space-y-1"><div class="group flex items-center justify-between gap-2 px-3 py-2 rounded-xl cursor-pointer transition-colors" style="background-color: var(--sidebar-hover); border-left: 3px solid var(--accent);">
+          <div class="min-w-0 flex-1" onclick="selectPost('post_1796603749455')">
+            <div class="text-xs font-semibold truncate" style="color: var(--sidebar-text);">Behind the Sculpt: Tommy the Turkey Duck</div>
+            <div class="text-[11px] truncate" style="color: var(--sidebar-muted);">2026-12-07 · devlog</div>
+          </div>
+          
+        </div></div>
+        </div>
+
+        <!-- Templates -->
+        <div>
+          <div class="px-2 mb-2 text-xs font-semibold uppercase tracking-wider" style="color: var(--sidebar-muted);">Start From Template</div>
+          <div class="space-y-1">
+            <button onclick="createFromTemplate('tutorial')" class="w-full text-left px-3 py-2 rounded-xl text-sm flex items-center gap-2.5 transition-colors hover:bg-white/5" style="color: var(--sidebar-text);">
+              <span class="text-base">📘</span>
+              <div>
+                <div class="font-medium leading-tight">Tutorial Guide</div>
+                <div class="text-[11px]" style="color: var(--sidebar-muted);">Video + steps + settings</div>
+              </div>
+            </button>
+            <button onclick="createFromTemplate('devlog')" class="w-full text-left px-3 py-2 rounded-xl text-sm flex items-center gap-2.5 transition-colors hover:bg-white/5" style="color: var(--sidebar-text);">
+              <span class="text-base">🦆</span>
+              <div>
+                <div class="font-medium leading-tight">Project Devlog</div>
+                <div class="text-[11px]" style="color: var(--sidebar-muted);">Model card + print notes</div>
+              </div>
+            </button>
+            <button onclick="createFromTemplate('roundup')" class="w-full text-left px-3 py-2 rounded-xl text-sm flex items-center gap-2.5 transition-colors hover:bg-white/5" style="color: var(--sidebar-text);">
+              <span class="text-base">✨</span>
+              <div>
+                <div class="font-medium leading-tight">Craft Roundup</div>
+                <div class="text-[11px]" style="color: var(--sidebar-muted);">Multi-model listicle</div>
+              </div>
+            </button>
+          </div>
+        </div>
+
+        <!-- Custom Building Blocks -->
+        <div>
+          <div class="px-2 mb-2 text-xs font-semibold uppercase tracking-wider" style="color: var(--sidebar-muted);">Building Blocks (_includes)</div>
+          <div class="space-y-1">
+            <button onclick="openBlockModal('youtube')" class="w-full text-left px-3 py-2 rounded-xl text-xs font-mono-code flex items-center gap-2.5 transition-colors hover:bg-white/5" style="color: var(--sidebar-text);">
+              <span>🎬</span> youtube-embed.html
+            </button>
+            <button onclick="openBlockModal('model')" class="w-full text-left px-3 py-2 rounded-xl text-xs font-mono-code flex items-center gap-2.5 transition-colors hover:bg-white/5" style="color: var(--sidebar-text);">
+              <span>🦆</span> model-card.html
+            </button>
+            <button onclick="openBlockModal('settings')" class="w-full text-left px-3 py-2 rounded-xl text-xs font-mono-code flex items-center gap-2.5 transition-colors hover:bg-white/5" style="color: var(--sidebar-text);">
+              <span>⚙️</span> print-settings.html
+            </button>
+            <button onclick="openBlockModal('gear')" class="w-full text-left px-3 py-2 rounded-xl text-xs font-mono-code flex items-center gap-2.5 transition-colors hover:bg-white/5" style="color: var(--sidebar-text);">
+              <span>🛒</span> gear-callout.html
+            </button>
+            <button onclick="openBlockModal('tip')" class="w-full text-left px-3 py-2 rounded-xl text-xs font-mono-code flex items-center gap-2.5 transition-colors hover:bg-white/5" style="color: var(--sidebar-text);">
+              <span>💡</span> tip-callout.html
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer: Repo .zip Download & Jekyll Starter Kit Modal Trigger -->
+      <div class="p-3 border-t space-y-2" style="border-color: var(--sidebar-border);">
+        <button onclick="downloadRepoZip()" class="w-full py-2.5 px-3 rounded-xl text-xs font-semibold text-white flex items-center justify-center gap-2 transition-colors shadow-sm" style="background-color: var(--accent-hover);" onmouseover="this.style.backgroundColor='var(--accent-hover)'" onmouseout="this.style.backgroundColor='var(--accent)'">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+          Download Repo .zip
+        </button>
+        <button onclick="openStarterKitModal()" class="w-full py-2 px-3 rounded-xl text-xs font-semibold flex items-center justify-center gap-2 transition-colors border" style="background-color: var(--sidebar-surface); border-color: var(--sidebar-border); color: var(--sidebar-text);" onmouseover="this.style.backgroundColor='var(--sidebar-hover)'" onmouseout="this.style.backgroundColor='var(--sidebar-surface)'">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+          Repo Setup &amp; Jekyll Files
+        </button>
+        <div class="text-[10px] text-center" style="color: var(--sidebar-muted);">
+          Local-only editor · Public-repo safe (no secrets)
+        </div>
+      </div>
+    </aside>
+
+    <!-- =======================================================================
+         MAIN WORKSPACE (Top Bar + Split Editor / Preview)
+         ======================================================================= -->
+    <div class="flex-1 flex flex-col min-w-0 min-h-0" style="background-color: var(--bg-page);">
+
+      <!-- Top Studio Toolbar -->
+      <header class="h-14 shrink-0 px-3 sm:px-4 border-b flex items-center justify-between gap-2" style="background-color: var(--bg-card); border-color: var(--border-default);">
+
+        <!-- Left: Menu + Filename -->
+        <div class="flex items-center gap-2.5 min-w-0">
+          <button onclick="toggleMobileSidebar(true)" class="lg:hidden p-2 rounded-xl border" style="background-color: var(--bg-subtle); border-color: var(--border-default); color: var(--text-primary);" aria-label="Open menu">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+          </button>
+          <div class="min-w-0">
+            <div id="activeFilename" class="font-mono-code text-xs sm:text-sm font-semibold truncate" style="color: var(--text-primary);">_posts/2026-12-07-behind-the-sculpt-tommy-the-turkey-duck.md</div>
+            <div id="autosaveStatus" class="text-[11px] flex items-center gap-1.5" style="color: var(--text-muted);"><span class="w-1.5 h-1.5 rounded-full" style="background-color: var(--teal-text);"></span> Saved locally</div>
+          </div>
+        </div>
+
+        <!-- Center: View Mode Switcher -->
+        <div class="flex items-center p-1 rounded-xl border shrink-0" style="background-color: var(--bg-subtle); border-color: var(--border-default);">
+          <button id="btnViewEditor" onclick="setViewMode('editor')" class="px-2.5 py-1 rounded-lg text-xs font-semibold transition-all" style="background-color: transparent; color: var(--text-muted); box-shadow: none;">Editor</button>
+          <button id="btnViewSplit" onclick="setViewMode('split')" class="hidden md:inline-block px-2.5 py-1 rounded-lg text-xs font-semibold transition-all" style="background-color: var(--bg-card); color: var(--text-primary); box-shadow: rgba(0, 0, 0, 0.08) 0px 1px 3px;">Split</button>
+          <button id="btnViewPreview" onclick="setViewMode('preview')" class="px-2.5 py-1 rounded-lg text-xs font-semibold transition-all" style="background-color: transparent; color: var(--text-muted); box-shadow: none;">Preview</button>
+        </div>
+
+        <!-- Right: Theme Toggle + Copy + Export -->
+        <div class="flex items-center gap-2 shrink-0">
+          <button id="themeToggleBtn" onclick="toggleTheme()" title="Toggle Light / Dark Mode" class="p-2 rounded-xl border transition-colors" style="background-color: var(--bg-subtle); border-color: var(--border-default); color: var(--text-primary);"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path></svg></button>
+
+          <button onclick="copyFullMarkdown()" title="Copy full Jekyll Markdown" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold border transition-colors" style="background-color: var(--bg-subtle); border-color: var(--border-strong); color: var(--text-primary);">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+            Copy .md
+          </button>
+
+          <button id="saveDiskBtn" onclick="saveActivePostToDisk()" title="Write directly to connected local _posts/ folder" class="hidden inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold text-white transition-colors shadow-sm" style="background-color: var(--teal-text);">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+            <span>Save to _posts/</span>
+          </button>
+
+          <button onclick="exportMarkdownFile()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold text-white transition-colors shadow-sm" style="background-color: var(--accent);" onmouseover="this.style.backgroundColor='var(--accent-hover)'" onmouseout="this.style.backgroundColor='var(--accent)'">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+            <span>Export .md</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Editor & Preview Split Container -->
+      <main class="flex-1 flex min-h-0 overflow-hidden">
+
+        <!-- ===================================================================
+             CENTER PANE: MARKDOWN & FRONT MATTER EDITOR
+             =================================================================== -->
+        <section id="editorPane" class="flex-1 flex flex-col min-w-0 min-h-0 border-r" style="border-color: var(--border-default); background-color: var(--bg-page);">
+
+          <!-- Collapsible Jekyll Front Matter Drawer -->
+          <div class="border-b" style="background-color: var(--bg-card); border-color: var(--border-default);">
+            <button onclick="toggleFrontMatter()" class="w-full px-4 py-2.5 flex items-center justify-between text-xs font-semibold" style="color: var(--text-muted);">
+              <span class="flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full" style="background-color: var(--accent);"></span>
+                Jekyll Front Matter (Title, Date, Tags, SEO)
+              </span>
+              <svg id="fmChevron" class="w-4 h-4 transition-transform duration-150" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+            </button>
+
+            <div id="frontMatterBody" class="px-4 pb-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div class="sm:col-span-2">
+                <label class="block text-[11px] font-semibold uppercase tracking-wide mb-1" style="color: var(--text-muted);">Post Title</label>
+                <input id="fmTitle" type="text" oninput="handleMetadataChange()" class="w-full px-3 py-2 rounded-xl text-sm font-medium border focus:outline-none" style="background-color: var(--bg-subtle); border-color: var(--border-default); color: var(--text-primary);">
+              </div>
+
+              <div>
+                <label class="block text-[11px] font-semibold uppercase tracking-wide mb-1" style="color: var(--text-muted);">Publish Date</label>
+                <input id="fmDate" type="date" oninput="handleMetadataChange()" class="w-full px-3 py-2 rounded-xl text-sm border focus:outline-none" style="background-color: var(--bg-subtle); border-color: var(--border-default); color: var(--text-primary);">
+              </div>
+
+              <div>
+                <label class="block text-[11px] font-semibold uppercase tracking-wide mb-1" style="color: var(--text-muted);">Category</label>
+                <select id="fmCategory" onchange="handleMetadataChange()" class="w-full px-3 py-2 rounded-xl text-sm border focus:outline-none" style="background-color: var(--bg-subtle); border-color: var(--border-default); color: var(--text-primary);">
+                  <option value="devlog">devlog</option>
+                  <option value="tutorials">tutorials</option>
+                  <option value="roundups">roundups</option>
+                  <option value="studio">studio</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="block text-[11px] font-semibold uppercase tracking-wide mb-1" style="color: var(--text-muted);">Tags (comma-separated)</label>
+                <input id="fmTags" type="text" placeholder="ducks, 3d-printing, bambu-studio" oninput="handleMetadataChange()" class="w-full px-3 py-2 rounded-xl text-sm border focus:outline-none" style="background-color: var(--bg-subtle); border-color: var(--border-default); color: var(--text-primary);">
+              </div>
+
+              <div>
+                <label class="block text-[11px] font-semibold uppercase tracking-wide mb-1" style="color: var(--text-muted);">Cover Image URL / Path</label>
+                <input id="fmImage" type="text" placeholder="/assets/images/cover.webp" oninput="handleMetadataChange()" class="w-full px-3 py-2 rounded-xl text-sm border focus:outline-none" style="background-color: var(--bg-subtle); border-color: var(--border-default); color: var(--text-primary);">
+              </div>
+
+              <div class="sm:col-span-2">
+                <label class="block text-[11px] font-semibold uppercase tracking-wide mb-1" style="color: var(--text-muted);">Meta Description</label>
+                <input id="fmDescription" type="text" placeholder="1-2 sentence summary for search &amp; social cards" oninput="handleMetadataChange()" class="w-full px-3 py-2 rounded-xl text-sm border focus:outline-none" style="background-color: var(--bg-subtle); border-color: var(--border-default); color: var(--text-primary);">
+              </div>
+            </div>
+          </div>
+
+          <!-- Formatting & Building Blocks Toolbar -->
+          <div class="px-3 py-2 border-b flex flex-wrap items-center gap-1.5" style="background-color: var(--bg-card); border-color: var(--border-default);">
+
+            <!-- Standard Markdown Tools -->
+            <div class="flex items-center gap-1 pr-2 mr-1 border-r" style="border-color: var(--border-default);">
+              <button onclick="wrapSelection('**', '**')" title="Bold" class="px-2 py-1.5 rounded-lg text-xs font-bold hover:opacity-80" style="background-color: var(--bg-subtle); color: var(--text-primary);">B</button>
+              <button onclick="wrapSelection('*', '*')" title="Italic" class="px-2 py-1.5 rounded-lg text-xs italic font-serif hover:opacity-80" style="background-color: var(--bg-subtle); color: var(--text-primary);">I</button>
+              <button onclick="insertAtLineStart('## ')" title="Heading 2" class="px-2 py-1.5 rounded-lg text-xs font-semibold hover:opacity-80" style="background-color: var(--bg-subtle); color: var(--text-primary);">H2</button>
+              <button onclick="insertAtLineStart('### ')" title="Heading 3" class="px-2 py-1.5 rounded-lg text-xs font-semibold hover:opacity-80" style="background-color: var(--bg-subtle); color: var(--text-primary);">H3</button>
+              <button onclick="wrapSelection('[', '](https://karenchaudesigns.com)')" title="Link" class="px-2 py-1.5 rounded-lg text-xs font-semibold hover:opacity-80" style="background-color: var(--bg-subtle); color: var(--link-pink);">Link</button>
+              <button onclick="insertAtLineStart('* ')" title="Bullet List" class="px-2 py-1.5 rounded-lg text-xs font-semibold hover:opacity-80" style="background-color: var(--bg-subtle); color: var(--text-primary);">List</button>
+              <button onclick="wrapSelection('`', '`')" title="Inline Code" class="px-2 py-1.5 rounded-lg text-xs font-mono-code hover:opacity-80" style="background-color: var(--bg-subtle); color: var(--text-primary);">&lt;/&gt;</button>
+            </div>
+
+            <!-- Building Block Pills -->
+            <button onclick="openBlockModal('youtube')" class="px-2.5 py-1.5 rounded-xl text-xs font-semibold flex items-center gap-1.5 transition-opacity hover:opacity-85" style="background-color: var(--pink-tint); color: var(--link-pink);">
+              <span>🎬</span> Video Embed
+            </button>
+            <button onclick="openBlockModal('model')" class="px-2.5 py-1.5 rounded-xl text-xs font-semibold flex items-center gap-1.5 transition-opacity hover:opacity-85" style="background-color: var(--teal-bg); color: var(--teal-text);">
+              <span>🦆</span> 3D Model Card
+            </button>
+            <button onclick="openBlockModal('settings')" class="px-2.5 py-1.5 rounded-xl text-xs font-semibold flex items-center gap-1.5 transition-opacity hover:opacity-85" style="background-color: var(--bg-subtle); color: var(--text-primary); border: 1px solid var(--border-default);">
+              <span>⚙️</span> Print Settings
+            </button>
+            <button onclick="openBlockModal('gear')" class="px-2.5 py-1.5 rounded-xl text-xs font-semibold flex items-center gap-1.5 transition-opacity hover:opacity-85" style="background-color: var(--pink-tint); color: var(--link-pink);">
+              <span>🛒</span> Affiliate Gear
+            </button>
+            <button onclick="openBlockModal('tip')" class="px-2.5 py-1.5 rounded-xl text-xs font-semibold flex items-center gap-1.5 transition-opacity hover:opacity-85" style="background-color: var(--amber-bg); color: var(--amber-text); border: 1px solid var(--amber-border);">
+              <span>💡</span> Tip Callout
+            </button>
+          </div>
+
+          <!-- Markdown Textarea -->
+          <div class="flex-1 flex flex-col min-h-0 p-3 sm:p-4">
+            <textarea id="markdownEditor" oninput="handleContentChange()" placeholder="Write your blog post in Markdown, or click any Building Block pill above to insert a Jekyll {% include %} snippet..." class="flex-1 w-full resize-none font-mono-code text-sm leading-relaxed p-4 rounded-2xl border focus:outline-none" style="background-color: var(--bg-card); border-color: var(--border-default); color: var(--text-primary);"></textarea>
+            <div class="mt-2 flex items-center justify-between text-[11px]" style="color: var(--text-muted);">
+              <span id="wordCountDisplay">76 words · 1 min read</span>
+              <span>Jekyll Liquid syntax supported in live preview</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===================================================================
+             RIGHT PANE: LIVE BLOG PREVIEW
+             =================================================================== -->
+        <section id="previewPane" class="flex-1 overflow-y-auto min-w-0 min-h-0 p-5 sm:p-8" style="background-color: var(--bg-page);">
+          <div class="max-w-2xl mx-auto">
+            <!-- Simulated Blog Header Meta -->
+            <div class="mb-6 pb-5 border-b" style="border-color: var(--border-default);">
+              <div class="flex flex-wrap items-center gap-2 mb-3">
+                <span id="previewCategory" class="px-2.5 py-1 rounded-full text-xs font-bold uppercase tracking-wide" style="background-color: var(--pink-tint); color: var(--link-pink);">devlog</span>
+                <span id="previewDate" class="text-xs font-medium" style="color: var(--text-muted);">December 7, 2026</span>
+                <span class="text-xs" style="color: var(--text-muted);">·</span>
+                <span id="previewReadTime" class="text-xs font-medium" style="color: var(--text-muted);">1 min read</span>
+              </div>
+
+              <h1 id="previewTitle" class="text-2xl sm:text-3xl font-extrabold tracking-tight leading-tight mb-3" style="color: var(--text-primary);">Behind the Sculpt: Tommy the Turkey Duck</h1>
+
+              <p id="previewDesc" class="text-sm sm:text-base leading-relaxed mb-4" style="color: var(--text-muted);">How I sculpted, test-printed, and finalized Tommy the Turkey Duck for clean multi-color prints.</p>
+
+              <div id="previewTags" class="flex flex-wrap gap-1.5"><span class="px-2.5 py-0.5 rounded-full text-xs font-semibold" style="background-color: var(--teal-bg); color: var(--teal-text);">#ducks</span><span class="px-2.5 py-0.5 rounded-full text-xs font-semibold" style="background-color: var(--teal-bg); color: var(--teal-text);">#3d-modeling</span><span class="px-2.5 py-0.5 rounded-full text-xs font-semibold" style="background-color: var(--teal-bg); color: var(--teal-text);">#release</span></div>
+            </div>
+
+            <!-- Rendered Markdown & Building Blocks -->
+            <article id="previewContent" class="preview-prose pb-16"><p>Tommy started as a quick seasonal doodle during a cozy Sunday stream and quickly turned into one of my favorite multi-color ducks to print.</p><aside class="kcd-model-card"><img class="kcd-model-card__img" src="https://placehold.co/400x400/FFE3F0/C2186A?text=Tommy+Duck" alt="Tommy the Turkey Duck" onerror="this.src='https://placehold.co/400x400/FFE3F0/C2186A?text=3D+Model'"><div><span class="kcd-model-card__badge">Print &amp; Profit Eligible</span><h3 class="kcd-model-card__title">Tommy the Turkey Duck</h3><p class="kcd-model-card__desc">Multi-color friendly Thanksgiving rubber duck designed for clean overhangs and crisp feather layers.</p><div class="kcd-model-card__links"><a class="kcd-btn" href="https://makerworld.com/" target="_blank" rel="noopener">MakerWorld</a><a class="kcd-btn" href="https://www.printables.com/" target="_blank" rel="noopener">Printables</a><a class="kcd-btn" href="https://thangs.com/" target="_blank" rel="noopener">Thangs</a><a class="kcd-btn kcd-btn--primary" href="https://models.karenchaudesigns.com/" target="_blank" rel="noopener">View in Catalog</a></div></div></aside><h2>Concept &amp; Sculpting Notes</h2><p>I blocked out the tail fan in Nomad Sculpt using radial symmetry so every feather prints cleanly without needing dense supports underneath.</p><aside class="kcd-tip-box"><p class="kcd-tip-box__title">💡 Color Swap Optimization</p><p class="kcd-tip-box__body">Printing 3–4 ducks on the same plate spreads out filament purge waste across multiple models.</p></aside><h2>Recommended Print Settings</h2><div class="kcd-print-settings"><div class="kcd-print-settings__header">⚙️ Recommended Print Settings</div><table><tbody><tr><th>Printer</th><td>Snapmaker U1</td></tr><tr><th>Filament</th><td>Matte PLA (Brown, Orange, Cream, Red)</td></tr><tr><th>Nozzle</th><td>0.4 mm</td></tr><tr><th>Layer Height</th><td>0.16 mm</td></tr><tr><th>Infill</th><td>15% Gyroid</td></tr><tr><th>Supports</th><td>Tree (Auto), build plate only</td></tr><tr><th>Extra Notes</th><td>Enable flush into infill to save filament.</td></tr></tbody></table></div><h2>Commercial Licensing</h2><p>Want to sell physical prints of this model? Grab a commercial license through my <a href="https://patreon.com/karenchaudesigns" target="_blank" rel="noopener">Print &amp; Profit membership</a>.</p></article>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       MODAL: BUILDING BLOCK INSERTION FORM
+       ========================================================================= -->
+  <div id="blockModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/60 backdrop-blur-xs">
+    <div class="w-full max-w-lg rounded-2xl border shadow-2xl overflow-hidden flex flex-col max-h-[90vh]" style="background-color: var(--bg-card); border-color: var(--border-strong);">
+      <div class="px-5 py-4 border-b flex items-center justify-between" style="border-color: var(--border-default);">
+        <div>
+          <h3 id="blockModalTitle" class="font-bold text-base" style="color: var(--text-primary);">Insert Building Block</h3>
+          <p id="blockModalSubtitle" class="text-xs mt-0.5 font-mono-code" style="color: var(--text-muted);">{% include ... %}</p>
+        </div>
+        <button onclick="closeBlockModal()" class="p-1.5 rounded-lg hover:opacity-75" style="color: var(--text-muted);">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+        </button>
+      </div>
+
+      <form id="blockModalForm" onsubmit="submitBlockModal(event)" class="p-5 space-y-3.5 overflow-y-auto">
+        <!-- Dynamic form fields injected here -->
+      </form>
+
+      <div class="px-5 py-3.5 border-t flex items-center justify-end gap-2" style="background-color: var(--bg-subtle); border-color: var(--border-default);">
+        <button type="button" onclick="closeBlockModal()" class="px-4 py-2 rounded-xl text-xs font-semibold border" style="border-color: var(--border-strong); color: var(--text-primary);">Cancel</button>
+        <button type="submit" form="blockModalForm" class="px-4 py-2 rounded-xl text-xs font-semibold text-white" style="background-color: var(--accent);">Insert Liquid Block</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       MODAL: JEKYLL STARTER KIT (_includes & CSS for GitHub Pages)
+       ========================================================================= -->
+  <div id="starterKitModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/60">
+    <div class="w-full max-w-2xl rounded-2xl border shadow-2xl overflow-hidden flex flex-col max-h-[88vh]" style="background-color: var(--bg-card); border-color: var(--border-strong);">
+      <div class="px-5 py-4 border-b flex items-center justify-between gap-2" style="border-color: var(--border-default);">
+        <div>
+          <h3 class="font-bold text-base" style="color: var(--text-primary);">GitHub Pages Jekyll Starter Kit</h3>
+          <p class="text-xs mt-0.5" style="color: var(--text-muted);">Download everything as a single .zip or copy individual files below.</p>
+        </div>
+        <div class="flex items-center gap-2">
+          <button onclick="downloadRepoZip()" class="px-3 py-1.5 rounded-xl text-xs font-semibold text-white flex items-center gap-1.5" style="background-color: var(--accent);">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+            Download All (.zip)
+          </button>
+          <button onclick="closeStarterKitModal()" class="p-1.5 rounded-lg" style="color: var(--text-muted);">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="px-5 pt-3 flex flex-wrap gap-1.5 border-b pb-3" style="border-color: var(--border-default);">
+        <button onclick="selectKitTab('structure')" id="kitTab-structure" class="kit-tab px-3 py-1.5 rounded-xl text-xs font-semibold">Repo Layout</button>
+        <button onclick="selectKitTab('config')" id="kitTab-config" class="kit-tab px-3 py-1.5 rounded-xl text-xs font-semibold">_config.yml</button>
+        <button onclick="selectKitTab('cname')" id="kitTab-cname" class="kit-tab px-3 py-1.5 rounded-xl text-xs font-semibold">CNAME</button>
+        <button onclick="selectKitTab('index')" id="kitTab-index" class="kit-tab px-3 py-1.5 rounded-xl text-xs font-semibold">index.html</button>
+        <button onclick="selectKitTab('postLayout')" id="kitTab-postLayout" class="kit-tab px-3 py-1.5 rounded-xl text-xs font-semibold">_layouts/post.html</button>
+        <button onclick="selectKitTab('css')" id="kitTab-css" class="kit-tab px-3 py-1.5 rounded-xl text-xs font-semibold">blocks.css</button>
+        <button onclick="selectKitTab('youtube')" id="kitTab-youtube" class="kit-tab px-3 py-1.5 rounded-xl text-xs font-semibold">youtube-embed.html</button>
+        <button onclick="selectKitTab('model')" id="kitTab-model" class="kit-tab px-3 py-1.5 rounded-xl text-xs font-semibold">model-card.html</button>
+        <button onclick="selectKitTab('settings')" id="kitTab-settings" class="kit-tab px-3 py-1.5 rounded-xl text-xs font-semibold">print-settings.html</button>
+        <button onclick="selectKitTab('gear')" id="kitTab-gear" class="kit-tab px-3 py-1.5 rounded-xl text-xs font-semibold">gear-callout.html</button>
+        <button onclick="selectKitTab('tip')" id="kitTab-tip" class="kit-tab px-3 py-1.5 rounded-xl text-xs font-semibold">tip-callout.html</button>
+      </div>
+
+      <div class="p-5 overflow-y-auto flex-1">
+        <div class="flex items-center justify-between mb-2">
+          <span id="kitFilePath" class="font-mono-code text-xs font-semibold" style="color: var(--link-pink);">assets/css/blocks.css</span>
+          <button onclick="copyStarterKitCode()" class="px-3 py-1.5 rounded-lg text-xs font-semibold text-white" style="background-color: var(--accent);">Copy Snippet</button>
+        </div>
+        <pre id="kitCodeBlock" class="font-mono-code text-xs p-4 rounded-xl border overflow-x-auto leading-relaxed" style="background-color: var(--bg-subtle); border-color: var(--border-default); color: var(--text-primary);"></pre>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       MODAL: DELETE CONFIRMATION (No native confirm())
+       ========================================================================= -->
+  <div id="deleteModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/60">
+    <div class="w-full max-w-sm rounded-2xl border p-5 shadow-2xl" style="background-color: var(--bg-card); border-color: var(--border-strong);">
+      <h3 class="font-bold text-base mb-2" style="color: var(--text-primary);">Delete this draft?</h3>
+      <p class="text-sm mb-5" style="color: var(--text-body);">This removes the post from your local browser storage. Export the <code class="font-mono-code text-xs">.md</code> file first if you want a backup.</p>
+      <div class="flex justify-end gap-2">
+        <button onclick="closeDeleteModal()" class="px-4 py-2 rounded-xl text-xs font-semibold border" style="border-color: var(--border-strong); color: var(--text-primary);">Cancel</button>
+        <button onclick="confirmDeletePost()" class="px-4 py-2 rounded-xl text-xs font-semibold text-white bg-rose-600 hover:bg-rose-700">Delete Post</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       TOAST NOTIFICATION CONTAINER
+       ========================================================================= -->
+  <div id="toastContainer" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+  <script>
+    /* =========================================================================
+       STATE, STORAGE & STARTER DATA
+       ========================================================================= */
+    const STORAGE_KEY = 'kcd_blog_studio_posts_v1';
+    const THEME_KEY = 'kcd_blog_studio_theme_v1';
+
+    let posts = [];
+    let activePostId = null;
+    let activeBlockType = null;
+    let pendingDeleteId = null;
+    let currentViewMode = window.innerWidth >= 768 ? 'split' : 'editor';
+    let frontMatterOpen = true;
+    let localPostsDirHandle = null;
+
+    const TEMPLATES = {
+      tutorial: {
+        title: 'How to Align Negative Parts Cleanly in Bambu Studio',
+        category: 'tutorials',
+        tags: '3d-printing, bambu-studio, tutorial',
+        description: 'A quick, reliable workflow for positioning negative parts without fighting camera angles.',
+        body: `Aligning negative parts in Bambu Studio can feel tricky when you only need a clean cutout for magnets or drainage holes. Here is the exact workflow I use for my duck models.
+
+{% include youtube-embed.html
+  id="dQw4w9WgXcQ"
+  title="Bambu Studio Negative Part Alignment Workaround"
+  caption="Watch the quick walkthrough above, or follow the written steps below."
+%}
+
+## What You Need
+* **Software:** Bambu Studio (latest release)
+* **Files:** Your base STL/3MF model
+
+## Step 1: Center Both Objects First
+Before converting your shape into a negative part, select both meshes and center them on the build plate so you start from a known reference coordinate.
+
+{% include tip-callout.html
+  title="Pro Tip: Use Assemble Before Subtracting"
+  body="Right-click both objects and choose Assemble so you can move the cutout using exact X/Y/Z offsets relative to the parent model."
+%}
+
+## Recommended Test Print Settings
+{% include print-settings.html
+  printer="Snapmaker U1"
+  filament="PLA (Matte Yellow, Orange, Teal)"
+  nozzle="0.4 mm"
+  layer_height="0.16 mm"
+  infill="15% Gyroid"
+  supports="None"
+  notes="Test a quick 20-minute slice of the cutout area before printing the full model."
+%}
+
+{% include gear-callout.html
+  title="Tools Used in This Tutorial"
+  description="Find my go-to flush cutters, deburring tool, and favorite matte filaments in my curated storefront."
+  url="https://www.amazon.com/shop/karenchaudesi"
+  button_text="Visit My Amazon Storefront"
+%}`
+      },
+      devlog: {
+        title: 'Behind the Sculpt: Tommy the Turkey Duck',
+        category: 'devlog',
+        tags: 'ducks, 3d-modeling, release',
+        description: 'How I sculpted, test-printed, and finalized Tommy the Turkey Duck for clean multi-color prints.',
+        body: `Tommy started as a quick seasonal doodle during a cozy Sunday stream and quickly turned into one of my favorite multi-color ducks to print.
+
+{% include model-card.html
+  title="Tommy the Turkey Duck"
+  badge="Print & Profit Eligible"
+  image="https://placehold.co/400x400/FFE3F0/C2186A?text=Tommy+Duck"
+  description="Multi-color friendly Thanksgiving rubber duck designed for clean overhangs and crisp feather layers."
+  makerworld="https://makerworld.com/"
+  printables="https://www.printables.com/"
+  thangs="https://thangs.com/"
+  catalog="https://models.karenchaudesigns.com/"
+%}
+
+## Concept & Sculpting Notes
+I blocked out the tail fan in Nomad Sculpt using radial symmetry so every feather prints cleanly without needing dense supports underneath.
+
+{% include tip-callout.html
+  title="Color Swap Optimization"
+  body="Printing 3–4 ducks on the same plate spreads out filament purge waste across multiple models."
+%}
+
+## Recommended Print Settings
+{% include print-settings.html
+  printer="Snapmaker U1"
+  filament="Matte PLA (Brown, Orange, Cream, Red)"
+  nozzle="0.4 mm"
+  layer_height="0.16 mm"
+  infill="15% Gyroid"
+  supports="Tree (Auto), build plate only"
+  notes="Enable flush into infill to save filament."
+%}
+
+## Commercial Licensing
+Want to sell physical prints of this model? Grab a commercial license through my [Print & Profit membership](https://patreon.com/karenchaudesigns).`
+      },
+      roundup: {
+        title: '3 Cozy Weekend 3D Prints to Brighten Your Desk',
+        category: 'roundups',
+        tags: '3d-printing, crafts, desk-setup',
+        description: 'A curated roundup of fast, beginner-friendly 3D models and favorite craft supplies.',
+        body: `Looking for a quick weekend print that uses up leftover spools? Here are three fun models you can print in an afternoon.
+
+## 1. Desk Organizer Duck
+Great for holding paperclips, SD cards, or small hex keys right beside your printer.
+
+{% include model-card.html
+  title="Desk Organizer Duck"
+  badge="Fast Print"
+  image="https://placehold.co/400x400/E0F2F1/00736B?text=Desk+Duck"
+  description="Compact desk tray with a cheerful rubber duck perched on the rim."
+  makerworld="https://makerworld.com/"
+  printables="https://www.printables.com/"
+%}
+
+## Favorite Supplies for Finishing
+{% include gear-callout.html
+  title="Shop My Favorite Craft & Print Supplies"
+  description="All the filaments, acrylic paint markers, and finishing tools featured in this roundup."
+  url="https://www.amazon.com/shop/karenchaudesi"
+  button_text="Shop Amazon Storefront"
+%}`
+      }
+    };
+
+    const KIT_FILES = {
+      structure: {
+        path: 'Repository Structure',
+        code: `karenchaudesigns-blog/
+├── _config.yml              # Jekyll config (excludes editor/ & _templates/)
+├── CNAME                    # blog.karenchaudesigns.com
+├── index.html               # Live blog homepage listing all posts
+├── _layouts/
+│   └── post.html            # Live individual blog post template
+├── _includes/
+│   ├── youtube-embed.html   # Responsive YouTube block
+│   ├── model-card.html      # 3D Model showcase card
+│   ├── print-settings.html  # Standardized print settings table
+│   ├── gear-callout.html    # Affiliate / gear callout with FTC disclosure
+│   └── tip-callout.html     # Warm Amber tip/note callout
+├── _posts/
+│   └── YYYY-MM-DD-slug.md   # Published Markdown blog posts
+├── _templates/              # Starter templates (excluded from live build)
+├── assets/
+│   ├── css/blocks.css       # Full Light & Dark Mode blog styles
+│   └── images/              # Optimized WebP/JPG post images
+└── editor/
+    └── blog-editor.html     # Local-only browser editor (excluded from live build)`
+      },
+      config: {
+        path: '_config.yml',
+        code: `title: Karen Chau Designs Blog
+description: 3D printing tutorials, sculpting devlogs, and cozy craft guides.
+url: "https://blog.karenchaudesigns.com"
+baseurl: ""
+markdown: kramdown
+permalink: /:year/:month/:day/:title/
+
+# Keep local editor and starter templates in your public repo,
+# but exclude them from the live GitHub Pages build:
+exclude:
+  - editor/
+  - _templates/
+  - README.md`
+      },
+      cname: {
+        path: 'CNAME',
+        code: `blog.karenchaudesigns.com`
+      },
+      index: {
+        path: 'index.html',
+        code: `---
+layout: none
+title: Blog — Karen Chau Designs
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ page.title }}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="{{ '/assets/css/blocks.css' | relative_url }}" />
+</head>
+<body class="kcd-site">
+  <header class="kcd-nav">
+    <div class="kcd-container kcd-nav__inner">
+      <a class="kcd-brand" href="{{ '/' | relative_url }}">Karen Chau Designs</a>
+      <nav class="kcd-nav__links">
+        <a href="https://models.karenchaudesigns.com">3D Catalog</a>
+        <a href="{{ '/' | relative_url }}" aria-current="page">Blog</a>
+        <a href="https://karenchaudesigns.com">Main Site</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="kcd-container kcd-main">
+    <section class="kcd-hero">
+      <h1>Blog &amp; Studio Notes</h1>
+      <p>3D printing tutorials, behind-the-scenes duck sculpting devlogs, and crafting guides.</p>
+    </section>
+
+    <section class="kcd-post-grid">
+      {% for post in site.posts %}
+        <article class="kcd-post-card">
+          <div class="kcd-post-card__meta">
+            {% if post.categories.first %}
+              <span class="kcd-pill">{{ post.categories.first }}</span>
+            {% endif %}
+            <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
+          </div>
+          <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+          {% if post.description %}
+            <p>{{ post.description }}</p>
+          {% endif %}
+          <a class="kcd-read-more" href="{{ post.url | relative_url }}">Read article &rarr;</a>
+        </article>
+      {% endfor %}
+    </section>
+  </main>
+</body>
+</html>`
+      },
+      postLayout: {
+        path: '_layouts/post.html',
+        code: `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ page.title }} — Karen Chau Designs</title>
+  {% if page.description %}
+    <meta name="description" content="{{ page.description | escape }}" />
+  {% endif %}
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="{{ '/assets/css/blocks.css' | relative_url }}" />
+</head>
+<body class="kcd-site">
+  <header class="kcd-nav">
+    <div class="kcd-container kcd-nav__inner">
+      <a class="kcd-brand" href="{{ '/' | relative_url }}">Karen Chau Designs</a>
+      <nav class="kcd-nav__links">
+        <a href="{{ '/' | relative_url }}">&larr; All Posts</a>
+        <a href="https://models.karenchaudesigns.com">3D Catalog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="kcd-container kcd-article-wrap">
+    <article class="kcd-article">
+      <header class="kcd-article__header">
+        <div class="kcd-post-card__meta">
+          {% if page.categories.first %}
+            <span class="kcd-pill">{{ page.categories.first }}</span>
+          {% endif %}
+          <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+        </div>
+        <h1>{{ page.title }}</h1>
+        {% if page.description %}
+          <p class="kcd-article__lead">{{ page.description }}</p>
+        {% endif %}
+        {% if page.tags.size > 0 %}
+          <div class="kcd-tag-list">
+            {% for tag in page.tags %}
+              <span class="kcd-tag">#{{ tag }}</span>
+            {% endfor %}
+          </div>
+        {% endif %}
+      </header>
+
+      <div class="kcd-prose">
+        {{ content }}
+      </div>
+    </article>
+  </main>
+</body>
+</html>`
+      },
+      css: {
+        path: 'assets/css/blocks.css',
+        code: `:root {
+  --bg-page: #FFFBF5;
+  --bg-card: #FFFFFF;
+  --bg-subtle: #F4F6FA;
+  --border-default: #DFE5F0;
+  --border-strong: #C5D0E3;
+  --text-primary: #1B1F2E;
+  --text-body: #363D52;
+  --text-muted: #5A657D;
+  --accent: #FF58A3;
+  --accent-hover: #E0438B;
+  --link-pink: #C2186A;
+  --pink-tint: #FFE3F0;
+  --teal-bg: #E0F2F1;
+  --teal-text: #00736B;
+  --amber-bg: #FFF4DB;
+  --amber-text: #8A5A00;
+  --amber-border: #F3DFB0;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-page: #0E1424;
+    --bg-card: #172036;
+    --bg-subtle: #1E2842;
+    --border-default: #25304D;
+    --border-strong: #33405F;
+    --text-primary: #F6F2EE;
+    --text-body: #CBD3E6;
+    --text-muted: #8E9BB8;
+    --accent: #FF58A3;
+    --accent-hover: #FF7EB8;
+    --link-pink: #FF7EB8;
+    --pink-tint: rgba(255, 88, 163, 0.16);
+    --teal-bg: #103538;
+    --teal-text: #4DD6CC;
+    --amber-bg: #3B2E12;
+    --amber-text: #FFD479;
+    --amber-border: #57441B;
+  }
+}
+
+* { box-sizing: border-box; }
+body.kcd-site {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--bg-page);
+  color: var(--text-body);
+  line-height: 1.7;
+}
+.kcd-container { max-width: 820px; margin: 0 auto; padding: 0 1.25rem; }
+.kcd-nav {
+  background: var(--bg-card);
+  border-bottom: 1px solid var(--border-default);
+}
+.kcd-nav__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+}
+.kcd-brand {
+  font-weight: 800;
+  color: var(--text-primary);
+  text-decoration: none;
+}
+.kcd-nav__links { display: flex; gap: 1.25rem; }
+.kcd-nav__links a {
+  color: var(--text-muted);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+.kcd-nav__links a:hover { color: var(--link-pink); }
+.kcd-hero { padding: 2.5rem 0 1.5rem; }
+.kcd-hero h1 { margin: 0 0 0.5rem; color: var(--text-primary); font-size: 2rem; }
+.kcd-hero p { margin: 0; color: var(--text-muted); }
+.kcd-post-grid { display: grid; gap: 1.25rem; padding-bottom: 4rem; }
+.kcd-post-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-default);
+  border-radius: 16px;
+  padding: 1.5rem;
+}
+.kcd-post-card h2 { margin: 0.5rem 0; font-size: 1.35rem; }
+.kcd-post-card h2 a { color: var(--text-primary); text-decoration: none; }
+.kcd-post-card h2 a:hover { color: var(--link-pink); }
+.kcd-post-card__meta {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+.kcd-pill {
+  background: var(--pink-tint);
+  color: var(--link-pink);
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.72rem;
+}
+.kcd-read-more { color: var(--link-pink); font-weight: 600; text-decoration: none; }
+.kcd-article-wrap { padding: 2.5rem 1.25rem 4rem; }
+.kcd-article__header {
+  border-bottom: 1px solid var(--border-default);
+  padding-bottom: 1.5rem;
+  margin-bottom: 2rem;
+}
+.kcd-article__header h1 {
+  margin: 0.75rem 0 0.5rem;
+  color: var(--text-primary);
+  font-size: 2.1rem;
+  line-height: 1.2;
+}
+.kcd-article__lead { margin: 0 0 1rem; color: var(--text-muted); font-size: 1.05rem; }
+.kcd-tag-list { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.kcd-tag {
+  background: var(--teal-bg);
+  color: var(--teal-text);
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+.kcd-prose h2 { color: var(--text-primary); margin: 2rem 0 0.75rem; border-bottom: 1px solid var(--border-default); padding-bottom: 0.35rem; }
+.kcd-prose a { color: var(--link-pink); font-weight: 600; }
+
+/* Building Blocks */
+.kcd-video { margin: 1.75rem 0; }
+.kcd-video__frame { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden; border: 1px solid var(--border-strong); background: #0E1424; }
+.kcd-video__frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.kcd-video__caption { margin-top: 0.5rem; font-size: 0.875rem; color: var(--text-muted); text-align: center; }
+
+.kcd-model-card { display: grid; grid-template-columns: 160px 1fr; gap: 1.25rem; padding: 1.25rem; margin: 1.75rem 0; background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: 16px; }
+@media (max-width: 640px) { .kcd-model-card { grid-template-columns: 1fr; } }
+.kcd-model-card__img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 12px; border: 1px solid var(--border-default); }
+.kcd-model-card__badge { display: inline-block; padding: 0.2rem 0.65rem; margin-bottom: 0.5rem; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; background: var(--teal-bg); color: var(--teal-text); border-radius: 999px; }
+.kcd-model-card__title { margin: 0 0 0.4rem; font-size: 1.2rem; color: var(--text-primary); }
+.kcd-model-card__desc { margin: 0 0 1rem; font-size: 0.92rem; }
+.kcd-model-card__links { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.kcd-btn { display: inline-flex; align-items: center; padding: 0.45rem 0.9rem; font-size: 0.82rem; font-weight: 600; text-decoration: none; border-radius: 10px; background: var(--pink-tint); color: var(--link-pink); }
+.kcd-btn:hover { background: var(--accent); color: #FFF; }
+.kcd-btn--primary { background: var(--accent); color: #FFF; }
+.kcd-btn--primary:hover { background: var(--accent-hover); }
+
+.kcd-print-settings { margin: 1.75rem 0; border: 1px solid var(--border-strong); border-radius: 14px; overflow: hidden; background: var(--bg-card); }
+.kcd-print-settings__header { padding: 0.75rem 1.1rem; background: var(--bg-subtle); border-bottom: 1px solid var(--border-default); color: var(--text-primary); font-weight: 700; }
+.kcd-print-settings table { width: 100%; border-collapse: collapse; }
+.kcd-print-settings th, .kcd-print-settings td { padding: 0.65rem 1.1rem; border-top: 1px solid var(--border-default); text-align: left; font-size: 0.9rem; }
+.kcd-print-settings th { width: 34%; background: var(--bg-subtle); color: var(--text-primary); }
+
+.kcd-gear-box { margin: 1.75rem 0; padding: 1.25rem; background: var(--bg-card); border: 1px solid var(--border-strong); border-left: 5px solid var(--accent); border-radius: 14px; }
+.kcd-gear-box__title { margin: 0 0 0.35rem; font-weight: 700; color: var(--text-primary); }
+.kcd-gear-box__desc { margin: 0 0 0.9rem; font-size: 0.93rem; }
+.kcd-gear-box__disclosure { margin: 0.8rem 0 0; font-size: 0.76rem; color: var(--text-muted); }
+
+.kcd-tip-box { margin: 1.75rem 0; padding: 1.1rem 1.25rem; background: var(--amber-bg); border: 1px solid var(--amber-border); border-left: 5px solid var(--amber-text); border-radius: 12px; color: var(--amber-text); }
+.kcd-tip-box__title { font-weight: 700; margin: 0 0 0.35rem; }
+.kcd-tip-box__body { margin: 0; font-size: 0.92rem; }`
+      },
+      youtube: {
+        path: '_includes/youtube-embed.html',
+        code: `<figure class="kcd-video">
+  <div class="kcd-video__frame">
+    <iframe
+      src="https://www.youtube-nocookie.com/embed/{{ include.id }}"
+      title="{{ include.title | default: 'YouTube video player' | escape }}"
+      loading="lazy"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen>
+    </iframe>
+  </div>
+  {% if include.caption %}
+    <figcaption class="kcd-video__caption">{{ include.caption }}</figcaption>
+  {% endif %}
+</figure>`
+      },
+      model: {
+        path: '_includes/model-card.html',
+        code: `<aside class="kcd-model-card">
+  {% if include.image %}
+    <img class="kcd-model-card__img" src="{{ include.image | relative_url }}" alt="{{ include.title | escape }}" loading="lazy">
+  {% endif %}
+  <div class="kcd-model-card__body">
+    {% if include.badge %}
+      <span class="kcd-model-card__badge">{{ include.badge }}</span>
+    {% endif %}
+    <h3 class="kcd-model-card__title">{{ include.title }}</h3>
+    {% if include.description %}
+      <p class="kcd-model-card__desc">{{ include.description }}</p>
+    {% endif %}
+    <div class="kcd-model-card__links">
+      {% if include.makerworld %}<a class="kcd-btn" href="{{ include.makerworld }}" target="_blank" rel="noopener">MakerWorld</a>{% endif %}
+      {% if include.printables %}<a class="kcd-btn" href="{{ include.printables }}" target="_blank" rel="noopener">Printables</a>{% endif %}
+      {% if include.thangs %}<a class="kcd-btn" href="{{ include.thangs }}" target="_blank" rel="noopener">Thangs</a>{% endif %}
+      {% if include.cults3d %}<a class="kcd-btn" href="{{ include.cults3d }}" target="_blank" rel="noopener">Cults3D</a>{% endif %}
+      {% if include.catalog %}<a class="kcd-btn kcd-btn--primary" href="{{ include.catalog }}">View in Catalog</a>{% endif %}
+    </div>
+  </div>
+</aside>`
+      },
+      settings: {
+        path: '_includes/print-settings.html',
+        code: `<div class="kcd-print-settings">
+  <div class="kcd-print-settings__header">⚙️ {{ include.title | default: "Recommended Print Settings" }}</div>
+  <table>
+    <tbody>
+      {% if include.printer %}<tr><th>Printer</th><td>{{ include.printer }}</td></tr>{% endif %}
+      {% if include.filament %}<tr><th>Filament</th><td>{{ include.filament }}</td></tr>{% endif %}
+      {% if include.nozzle %}<tr><th>Nozzle</th><td>{{ include.nozzle }}</td></tr>{% endif %}
+      {% if include.layer_height %}<tr><th>Layer Height</th><td>{{ include.layer_height }}</td></tr>{% endif %}
+      {% if include.infill %}<tr><th>Infill</th><td>{{ include.infill }}</td></tr>{% endif %}
+      {% if include.supports %}<tr><th>Supports</th><td>{{ include.supports }}</td></tr>{% endif %}
+      {% if include.notes %}<tr><th>Extra Notes</th><td>{{ include.notes }}</td></tr>{% endif %}
+    </tbody>
+  </table>
+</div>`
+      },
+      gear: {
+        path: '_includes/gear-callout.html',
+        code: `<aside class="kcd-gear-box">
+  <p class="kcd-gear-box__title">{{ include.title }}</p>
+  {% if include.description %}<p class="kcd-gear-box__desc">{{ include.description }}</p>{% endif %}
+  <a class="kcd-btn kcd-btn--primary" href="{{ include.url }}" target="_blank" rel="noopener sponsored">
+    {{ include.button_text | default: "Shop on Amazon" }}
+  </a>
+  <p class="kcd-gear-box__disclosure">
+    {{ include.disclosure | default: "Disclosure: As an Amazon Associate, I earn from qualifying purchases at no extra cost to you." }}
+  </p>
+</aside>`
+      },
+      tip: {
+        path: '_includes/tip-callout.html',
+        code: `<aside class="kcd-tip-box">
+  <p class="kcd-tip-box__title">💡 {{ include.title | default: "Studio Tip" }}</p>
+  <p class="kcd-tip-box__body">{{ include.body }}</p>
+</aside>`
+      }
+    };
+
+    /* =========================================================================
+       INITIALIZATION & STATE PERSISTENCE
+       ========================================================================= */
+    function initApp() {
+      // Load saved theme
+      const savedTheme = localStorage.getItem(THEME_KEY) || 'light';
+      applyTheme(savedTheme);
+
+      // Load saved posts or seed starter post
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          posts = JSON.parse(raw);
+        }
+      } catch (e) {
+        posts = [];
+      }
+
+      if (!Array.isArray(posts) || posts.length === 0) {
+        const today = new Date().toISOString().slice(0, 10);
+        posts = [
+          {
+            id: 'post_' + Date.now(),
+            title: TEMPLATES.devlog.title,
+            date: today,
+            category: TEMPLATES.devlog.category,
+            tags: TEMPLATES.devlog.tags,
+            image: '/assets/images/tommy-duck.webp',
+            description: TEMPLATES.devlog.description,
+            body: TEMPLATES.devlog.body
+          }
+        ];
+        savePostsToLocalStorage();
+      }
+
+      activePostId = posts[0].id;
+      renderPostsList();
+      loadActivePostIntoEditor();
+      setViewMode(currentViewMode);
+    }
+
+    function savePostsToLocalStorage() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(posts));
+        const statusEl = document.getElementById('autosaveStatus');
+        if (statusEl) {
+          statusEl.innerHTML = `<span class="w-1.5 h-1.5 rounded-full" style="background-color: var(--teal-text);"></span> Saved locally`;
+        }
+      } catch (err) {
+        // Ignore storage quota errors in sandboxed iframes
+      }
+    }
+
+    function getActivePost() {
+      return posts.find(p => p.id === activePostId) || posts[0];
+    }
+
+    function slugify(text) {
+      return (text || 'untitled-post')
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, '-')
+        .replace(/^-+|-+$/g, '') || 'untitled-post';
+    }
+
+    function getPostFilename(post) {
+      const dateStr = (post.date && /^\d{4}-\d{2}-\d{2}$/.test(post.date))
+        ? post.date
+        : new Date().toISOString().slice(0, 10);
+      return `${dateStr}-${slugify(post.title)}.md`;
+    }
+
+    function buildFullJekyllFile(post) {
+      const tagsList = (post.tags || '')
+        .split(',')
+        .map(t => t.trim())
+        .filter(Boolean)
+        .join(', ');
+      const safeTitle = (post.title || 'Untitled Post').replace(/"/g, '\\"');
+      const safeDesc = (post.description || '').replace(/"/g, '\\"');
+      return `---
+layout: post
+title: "${safeTitle}"
+date: ${post.date || new Date().toISOString().slice(0, 10)}
+categories: [${post.category || 'devlog'}]
+tags: [${tagsList}]
+image: ${post.image || '/assets/images/placeholder-cover.webp'}
+description: "${safeDesc}"
+---
+
+${post.body || ''}
+`;
+    }
+
+    /* =========================================================================
+       POST LIST & CRUD OPERATIONS
+       ========================================================================= */
+    function renderPostsList() {
+      const listEl = document.getElementById('postsList');
+      const countEl = document.getElementById('postCountBadge');
+      if (!listEl) return;
+
+      countEl.textContent = posts.length;
+      listEl.innerHTML = '';
+
+      posts.forEach(post => {
+        const isActive = post.id === activePostId;
+        const row = document.createElement('div');
+        row.className = 'group flex items-center justify-between gap-2 px-3 py-2 rounded-xl cursor-pointer transition-colors';
+        row.style.backgroundColor = isActive ? 'var(--sidebar-hover)' : 'transparent';
+        row.style.borderLeft = isActive ? '3px solid var(--accent)' : '3px solid transparent';
+
+        row.innerHTML = `
+          <div class="min-w-0 flex-1" onclick="selectPost('${post.id}')">
+            <div class="text-xs font-semibold truncate" style="color: var(--sidebar-text);">${escapeHtml(post.title || 'Untitled Post')}</div>
+            <div class="text-[11px] truncate" style="color: var(--sidebar-muted);">${escapeHtml(post.date || '')} · ${escapeHtml(post.category || 'devlog')}</div>
+          </div>
+          ${posts.length > 1 ? `
+          <button onclick="openDeleteModal('${post.id}')" title="Delete draft"
+            class="opacity-0 group-hover:opacity-100 p-1 rounded-lg hover:bg-rose-500/20 text-rose-300 transition-opacity">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
+          </button>` : ''}
+        `;
+        listEl.appendChild(row);
+      });
+    }
+
+    function selectPost(id) {
+      activePostId = id;
+      renderPostsList();
+      loadActivePostIntoEditor();
+      toggleMobileSidebar(false);
+    }
+
+    function createBlankPost() {
+      const today = new Date().toISOString().slice(0, 10);
+      const newPost = {
+        id: 'post_' + Date.now(),
+        title: 'Untitled Blog Post',
+        date: today,
+        category: 'devlog',
+        tags: '3d-printing',
+        image: '/assets/images/placeholder-cover.webp',
+        description: '',
+        body: 'Start writing your post here...'
+      };
+      posts.unshift(newPost);
+      activePostId = newPost.id;
+      savePostsToLocalStorage();
+      renderPostsList();
+      loadActivePostIntoEditor();
+      toggleMobileSidebar(false);
+      showToast('Created new blank post');
+    }
+
+    function createFromTemplate(key) {
+      const tpl = TEMPLATES[key];
+      if (!tpl) return;
+      const today = new Date().toISOString().slice(0, 10);
+      const newPost = {
+        id: 'post_' + Date.now(),
+        title: tpl.title,
+        date: today,
+        category: tpl.category,
+        tags: tpl.tags,
+        image: '/assets/images/placeholder-cover.webp',
+        description: tpl.description,
+        body: tpl.body
+      };
+      posts.unshift(newPost);
+      activePostId = newPost.id;
+      savePostsToLocalStorage();
+      renderPostsList();
+      loadActivePostIntoEditor();
+      toggleMobileSidebar(false);
+      showToast(`Started new ${key} post`);
+    }
+
+    function openDeleteModal(id) {
+      pendingDeleteId = id;
+      const modal = document.getElementById('deleteModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeDeleteModal() {
+      pendingDeleteId = null;
+      const modal = document.getElementById('deleteModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function confirmDeletePost() {
+      if (!pendingDeleteId || posts.length <= 1) {
+        closeDeleteModal();
+        return;
+      }
+      posts = posts.filter(p => p.id !== pendingDeleteId);
+      if (activePostId === pendingDeleteId) {
+        activePostId = posts[0].id;
+      }
+      savePostsToLocalStorage();
+      renderPostsList();
+      loadActivePostIntoEditor();
+      closeDeleteModal();
+      showToast('Draft deleted');
+    }
+
+    /* =========================================================================
+       EDITOR & LIVE PREVIEW RENDERING
+       ========================================================================= */
+    function loadActivePostIntoEditor() {
+      const post = getActivePost();
+      if (!post) return;
+      document.getElementById('fmTitle').value = post.title || '';
+      document.getElementById('fmDate').value = post.date || new Date().toISOString().slice(0, 10);
+      document.getElementById('fmCategory').value = post.category || 'devlog';
+      document.getElementById('fmTags').value = post.tags || '';
+      document.getElementById('fmImage').value = post.image || '';
+      document.getElementById('fmDescription').value = post.description || '';
+      document.getElementById('markdownEditor').value = post.body || '';
+      updatePreview();
+    }
+
+    function handleMetadataChange() {
+      const post = getActivePost();
+      if (!post) return;
+      post.title = document.getElementById('fmTitle').value;
+      post.date = document.getElementById('fmDate').value;
+      post.category = document.getElementById('fmCategory').value;
+      post.tags = document.getElementById('fmTags').value;
+      post.image = document.getElementById('fmImage').value;
+      post.description = document.getElementById('fmDescription').value;
+      savePostsToLocalStorage();
+      renderPostsList();
+      updatePreview();
+    }
+
+    function handleContentChange() {
+      const post = getActivePost();
+      if (!post) return;
+      post.body = document.getElementById('markdownEditor').value;
+      savePostsToLocalStorage();
+      updatePreview();
+    }
+
+    function updatePreview() {
+      const post = getActivePost();
+      if (!post) return;
+
+      document.getElementById('activeFilename').textContent = `_posts/${getPostFilename(post)}`;
+      document.getElementById('previewCategory').textContent = post.category || 'devlog';
+      document.getElementById('previewTitle').textContent = post.title || 'Untitled Post';
+      document.getElementById('previewDesc').textContent = post.description || '';
+
+      // Format readable date
+      if (post.date) {
+        const dt = new Date(post.date + 'T12:00:00');
+        document.getElementById('previewDate').textContent = isNaN(dt.getTime())
+          ? post.date
+          : dt.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
+      }
+
+      // Word count & read time
+      const plainWords = (post.body || '').replace(/\{%[\s\S]*?%\}/g, '').trim().split(/\s+/).filter(Boolean).length;
+      const readMins = Math.max(1, Math.ceil(plainWords / 200));
+      document.getElementById('wordCountDisplay').textContent = `${plainWords} words · ${readMins} min read`;
+      document.getElementById('previewReadTime').textContent = `${readMins} min read`;
+
+      // Tags
+      const tagsContainer = document.getElementById('previewTags');
+      tagsContainer.innerHTML = '';
+      (post.tags || '').split(',').map(t => t.trim()).filter(Boolean).forEach(tag => {
+        const span = document.createElement('span');
+        span.className = 'px-2.5 py-0.5 rounded-full text-xs font-semibold';
+        span.style.backgroundColor = 'var(--teal-bg)';
+        span.style.color = 'var(--teal-text)';
+        span.textContent = '#' + tag;
+        tagsContainer.appendChild(span);
+      });
+
+      // Render Markdown + Jekyll Liquid includes
+      document.getElementById('previewContent').innerHTML = renderMarkdownWithIncludes(post.body || '');
+    }
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function parseLiquidParams(rawParams) {
+      const params = {};
+      const regex = /(\w+)\s*=\s*"([^"]*)"/g;
+      let m;
+      while ((m = regex.exec(rawParams)) !== null) {
+        params[m[1]] = m[2];
+      }
+      return params;
+    }
+
+    function renderLiquidBlock(file, rawParams) {
+      const p = parseLiquidParams(rawParams);
+
+      if (file === 'youtube-embed.html') {
+        const id = escapeHtml(p.id || 'dQw4w9WgXcQ');
+        const title = escapeHtml(p.title || 'YouTube video');
+        const cap = p.caption ? `<figcaption class="kcd-video__caption">${escapeHtml(p.caption)}</figcaption>` : '';
+        return `<figure class="kcd-video"><div class="kcd-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/${id}" title="${title}" loading="lazy" allowfullscreen></iframe></div>${cap}</figure>`;
+      }
+
+      if (file === 'model-card.html') {
+        const imgSrc = escapeHtml(p.image || 'https://placehold.co/400x400/FFE3F0/C2186A?text=3D+Model');
+        const badge = p.badge ? `<span class="kcd-model-card__badge">${escapeHtml(p.badge)}</span>` : '';
+        const desc = p.description ? `<p class="kcd-model-card__desc">${escapeHtml(p.description)}</p>` : '';
+        let links = '';
+        if (p.makerworld) links += `<a class="kcd-btn" href="${escapeHtml(p.makerworld)}" target="_blank" rel="noopener">MakerWorld</a>`;
+        if (p.printables) links += `<a class="kcd-btn" href="${escapeHtml(p.printables)}" target="_blank" rel="noopener">Printables</a>`;
+        if (p.thangs) links += `<a class="kcd-btn" href="${escapeHtml(p.thangs)}" target="_blank" rel="noopener">Thangs</a>`;
+        if (p.cults3d) links += `<a class="kcd-btn" href="${escapeHtml(p.cults3d)}" target="_blank" rel="noopener">Cults3D</a>`;
+        if (p.catalog) links += `<a class="kcd-btn kcd-btn--primary" href="${escapeHtml(p.catalog)}" target="_blank" rel="noopener">View in Catalog</a>`;
+        return `<aside class="kcd-model-card"><img class="kcd-model-card__img" src="${imgSrc}" alt="${escapeHtml(p.title || '3D Model')}" onerror="this.src='https://placehold.co/400x400/FFE3F0/C2186A?text=3D+Model'"/><div>${badge}<h3 class="kcd-model-card__title">${escapeHtml(p.title || '3D Model')}</h3>${desc}<div class="kcd-model-card__links">${links}</div></div></aside>`;
+      }
+
+      if (file === 'print-settings.html') {
+        const fields = [
+          ['printer', 'Printer'],
+          ['filament', 'Filament'],
+          ['nozzle', 'Nozzle'],
+          ['layer_height', 'Layer Height'],
+          ['infill', 'Infill'],
+          ['supports', 'Supports'],
+          ['notes', 'Extra Notes']
+        ];
+        const rows = fields
+          .filter(([k]) => p[k])
+          .map(([k, label]) => `<tr><th>${label}</th><td>${escapeHtml(p[k])}</td></tr>`)
+          .join('');
+        return `<div class="kcd-print-settings"><div class="kcd-print-settings__header">⚙️ ${escapeHtml(p.title || 'Recommended Print Settings')}</div><table><tbody>${rows}</tbody></table></div>`;
+      }
+
+      if (file === 'gear-callout.html') {
+        const desc = p.description ? `<p class="kcd-gear-box__desc">${escapeHtml(p.description)}</p>` : '';
+        const btn = escapeHtml(p.button_text || 'Shop on Amazon');
+        const disc = escapeHtml(p.disclosure || 'Disclosure: As an Amazon Associate, I earn from qualifying purchases at no extra cost to you.');
+        return `<aside class="kcd-gear-box"><p class="kcd-gear-box__title">${escapeHtml(p.title || 'Recommended Gear')}</p>${desc}<a class="kcd-btn kcd-btn--primary" href="${escapeHtml(p.url || '#')}" target="_blank" rel="noopener sponsored">${btn}</a><p class="kcd-gear-box__disclosure">${disc}</p></aside>`;
+      }
+
+      if (file === 'tip-callout.html') {
+        return `<aside class="kcd-tip-box"><p class="kcd-tip-box__title">💡 ${escapeHtml(p.title || 'Studio Tip')}</p><p class="kcd-tip-box__body">${escapeHtml(p.body || '')}</p></aside>`;
+      }
+
+      return `<pre><code>{% include ${escapeHtml(file)} %}</code></pre>`;
+    }
+
+    function renderMarkdownWithIncludes(md) {
+      const blocks = [];
+      let working = md.replace(/\{%\s*include\s+([\w.-]+)\s*([\s\S]*?)%\}/g, (_, file, params) => {
+        const idx = blocks.length;
+        blocks.push(renderLiquidBlock(file, params));
+        return `\n@@KCD_BLOCK_${idx}@@\n`;
+      });
+
+      // Escape raw HTML in regular markdown text
+      working = escapeHtml(working);
+
+      // Process line by line
+      const lines = working.split('\n');
+      let html = '';
+      let inList = false;
+
+      for (let i = 0; i < lines.length; i++) {
+        const line = lines[i].trim();
+
+        if (!line) {
+          if (inList) { html += '</ul>'; inList = false; }
+          continue;
+        }
+
+        const blockMatch = line.match(/^@@KCD_BLOCK_(\d+)@@$/);
+        if (blockMatch) {
+          if (inList) { html += '</ul>'; inList = false; }
+          html += blocks[Number(blockMatch[1])];
+          continue;
+        }
+
+        if (line.startsWith('### ')) {
+          if (inList) { html += '</ul>'; inList = false; }
+          html += `<h3>${formatInline(line.slice(4))}</h3>`;
+        } else if (line.startsWith('## ')) {
+          if (inList) { html += '</ul>'; inList = false; }
+          html += `<h2>${formatInline(line.slice(3))}</h2>`;
+        } else if (line.startsWith('# ')) {
+          if (inList) { html += '</ul>'; inList = false; }
+          html += `<h1>${formatInline(line.slice(2))}</h1>`;
+        } else if (line.startsWith('&gt; ')) {
+          if (inList) { html += '</ul>'; inList = false; }
+          html += `<blockquote><p>${formatInline(line.slice(5))}</p></blockquote>`;
+        } else if (line.startsWith('* ') || line.startsWith('- ')) {
+          if (!inList) { html += '<ul>'; inList = true; }
+          html += `<li>${formatInline(line.slice(2))}</li>`;
+        } else if (line === '---') {
+          if (inList) { html += '</ul>'; inList = false; }
+          html += '<hr />';
+        } else {
+          if (inList) { html += '</ul>'; inList = false; }
+          html += `<p>${formatInline(line)}</p>`;
+        }
+      }
+
+      if (inList) html += '</ul>';
+      return html;
+    }
+
+    function formatInline(text) {
+      return text
+        .replace(/!\[([^\]]*)\]\(([^)]+)\)/g, '<img class="inline-img" src="$2" alt="$1" />')
+        .replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>')
+        .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+        .replace(/\*([^*]+)\*/g, '<em>$1</em>')
+        .replace(/`([^`]+)`/g, '<code>$1</code>');
+    }
+
+    /* =========================================================================
+       TOOLBAR FORMATTING & BUILDING BLOCK MODAL
+       ========================================================================= */
+    function wrapSelection(before, after) {
+      const ta = document.getElementById('markdownEditor');
+      const start = ta.selectionStart;
+      const end = ta.selectionEnd;
+      const selected = ta.value.slice(start, end) || 'text';
+      ta.setRangeText(before + selected + after, start, end, 'select');
+      ta.focus();
+      handleContentChange();
+    }
+
+    function insertAtLineStart(prefix) {
+      const ta = document.getElementById('markdownEditor');
+      const start = ta.selectionStart;
+      const lineStart = ta.value.lastIndexOf('\n', start - 1) + 1;
+      ta.setRangeText(prefix, lineStart, lineStart, 'end');
+      ta.focus();
+      handleContentChange();
+    }
+
+    function insertSnippetAtCursor(snippet) {
+      const ta = document.getElementById('markdownEditor');
+      const pos = ta.selectionStart || ta.value.length;
+      const prefix = pos > 0 && ta.value[pos - 1] !== '\n' ? '\n\n' : '';
+      ta.setRangeText(prefix + snippet + '\n\n', pos, pos, 'end');
+      ta.focus();
+      handleContentChange();
+    }
+
+    const BLOCK_CONFIGS = {
+      youtube: {
+        title: 'Insert YouTube Video Embed',
+        file: 'youtube-embed.html',
+        fields: [
+          { name: 'id', label: 'YouTube Video ID', placeholder: 'dQw4w9WgXcQ', required: true },
+          { name: 'title', label: 'Video Title (Accessibility)', placeholder: 'Tutorial Walkthrough' },
+          { name: 'caption', label: 'Caption (Optional)', placeholder: 'Watch the full step-by-step video above.' }
+        ]
+      },
+      model: {
+        title: 'Insert 3D Model Card',
+        file: 'model-card.html',
+        fields: [
+          { name: 'title', label: 'Model Name', placeholder: 'Tommy the Turkey Duck', required: true },
+          { name: 'badge', label: 'Badge (Optional)', placeholder: 'Print & Profit Eligible' },
+          { name: 'image', label: 'Thumbnail URL / Path', placeholder: '/assets/images/model.webp' },
+          { name: 'description', label: 'Short Description', placeholder: 'Multi-color friendly rubber duck.' },
+          { name: 'makerworld', label: 'MakerWorld URL', placeholder: 'https://makerworld.com/...' },
+          { name: 'printables', label: 'Printables URL', placeholder: 'https://www.printables.com/...' },
+          { name: 'thangs', label: 'Thangs URL', placeholder: 'https://thangs.com/...' },
+          { name: 'catalog', label: 'Catalog Page URL', placeholder: 'https://models.karenchaudesigns.com/...' }
+        ]
+      },
+      settings: {
+        title: 'Insert Print Settings Table',
+        file: 'print-settings.html',
+        fields: [
+          { name: 'title', label: 'Table Header', placeholder: 'Recommended Print Settings' },
+          { name: 'printer', label: 'Printer', placeholder: 'Snapmaker U1' },
+          { name: 'filament', label: 'Filament', placeholder: 'Matte PLA' },
+          { name: 'nozzle', label: 'Nozzle', placeholder: '0.4 mm' },
+          { name: 'layer_height', label: 'Layer Height', placeholder: '0.16 mm' },
+          { name: 'infill', label: 'Infill', placeholder: '15% Gyroid' },
+          { name: 'supports', label: 'Supports', placeholder: 'None' },
+          { name: 'notes', label: 'Extra Notes', placeholder: 'Enable flush into infill.' }
+        ]
+      },
+      gear: {
+        title: 'Insert Affiliate / Gear Callout',
+        file: 'gear-callout.html',
+        fields: [
+          { name: 'title', label: 'Heading', placeholder: 'Tools Used in This Project', required: true },
+          { name: 'description', label: 'Description', placeholder: 'Find my favorite cutters and matte filaments.' },
+          { name: 'url', label: 'Affiliate / Storefront URL', placeholder: 'https://www.amazon.com/shop/karenchaudesi', required: true },
+          { name: 'button_text', label: 'Button Label', placeholder: 'Shop on Amazon' }
+        ]
+      },
+      tip: {
+        title: 'Insert Warm Amber Tip Callout',
+        file: 'tip-callout.html',
+        fields: [
+          { name: 'title', label: 'Tip Heading', placeholder: 'Studio Tip', required: true },
+          { name: 'body', label: 'Tip Message', placeholder: 'Print multiple models at once to reduce purge waste.', required: true }
+        ]
+      }
+    };
+
+    function openBlockModal(type) {
+      const cfg = BLOCK_CONFIGS[type];
+      if (!cfg) return;
+      activeBlockType = type;
+      document.getElementById('blockModalTitle').textContent = cfg.title;
+      document.getElementById('blockModalSubtitle').textContent = `{% include ${cfg.file} %}`;
+
+      const form = document.getElementById('blockModalForm');
+      form.innerHTML = cfg.fields.map(f => `
+        <div>
+          <label class="block text-[11px] font-semibold uppercase tracking-wide mb-1" style="color: var(--text-muted);">${f.label}</label>
+          <input name="${f.name}" type="text" placeholder="${f.placeholder}" ${f.required ? 'required' : ''}
+            class="w-full px-3 py-2 rounded-xl text-sm border focus:outline-none"
+            style="background-color: var(--bg-subtle); border-color: var(--border-default); color: var(--text-primary);" />
+        </div>
+      `).join('');
+
+      const modal = document.getElementById('blockModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      toggleMobileSidebar(false);
+    }
+
+    function closeBlockModal() {
+      const modal = document.getElementById('blockModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      activeBlockType = null;
+    }
+
+    function submitBlockModal(event) {
+      event.preventDefault();
+      const cfg = BLOCK_CONFIGS[activeBlockType];
+      if (!cfg) return;
+
+      const formData = new FormData(event.target);
+      const lines = [];
+      for (const [k, v] of formData.entries()) {
+        const cleanVal = String(v).trim().replace(/"/g, "'");
+        if (cleanVal) lines.push(`  ${k}="${cleanVal}"`);
+      }
+      const snippet = `{% include ${cfg.file}\n${lines.join('\n')}\n%}`;
+      insertSnippetAtCursor(snippet);
+      closeBlockModal();
+      showToast(`Inserted ${cfg.file}`);
+    }
+
+    /* =========================================================================
+       STARTER KIT MODAL & CLIPBOARD HELPERS
+       ========================================================================= */
+    function openStarterKitModal() {
+      const modal = document.getElementById('starterKitModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      selectKitTab('structure');
+      toggleMobileSidebar(false);
+    }
+
+    function closeStarterKitModal() {
+      const modal = document.getElementById('starterKitModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function selectKitTab(tabKey) {
+      const item = KIT_FILES[tabKey];
+      if (!item) return;
+      document.querySelectorAll('.kit-tab').forEach(btn => {
+        btn.style.backgroundColor = 'var(--bg-subtle)';
+        btn.style.color = 'var(--text-primary)';
+      });
+      const activeBtn = document.getElementById('kitTab-' + tabKey);
+      if (activeBtn) {
+        activeBtn.style.backgroundColor = 'var(--accent)';
+        activeBtn.style.color = '#FFFFFF';
+      }
+      document.getElementById('kitFilePath').textContent = item.path;
+      document.getElementById('kitCodeBlock').textContent = item.code;
+    }
+
+    function copyTextToClipboard(text, successMsg) {
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        showToast(successMsg);
+      } catch (err) {
+        showToast('Could not copy to clipboard', 'error');
+      }
+    }
+
+    function copyStarterKitCode() {
+      const code = document.getElementById('kitCodeBlock').textContent;
+      copyTextToClipboard(code, 'Snippet copied to clipboard!');
+    }
+
+    function copyFullMarkdown() {
+      const post = getActivePost();
+      if (!post) return;
+      copyTextToClipboard(buildFullJekyllFile(post), 'Full Jekyll .md copied!');
+    }
+
+    function exportMarkdownFile() {
+      const post = getActivePost();
+      if (!post) return;
+      const content = buildFullJekyllFile(post);
+      const blob = new Blob([content], { type: 'text/markdown;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = getPostFilename(post);
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(() => URL.revokeObjectURL(url), 3000);
+      showToast(`Exported ${getPostFilename(post)}`);
+    }
+
+    /* =========================================================================
+       LOCAL _POSTS/ FOLDER SYNC (File System Access API — Zero Secrets)
+       ========================================================================= */
+    async function connectLocalPostsFolder() {
+      if (!window.showDirectoryPicker) {
+        showToast('Open blog-editor.html directly in Chrome or Edge to sync a local folder.', 'error');
+        return;
+      }
+      try {
+        localPostsDirHandle = await window.showDirectoryPicker({ mode: 'readwrite' });
+        const loadedPosts = [];
+        for await (const entry of localPostsDirHandle.values()) {
+          if (entry.kind === 'file' && entry.name.endsWith('.md')) {
+            const file = await entry.getFile();
+            const text = await file.text();
+            loadedPosts.push(parseJekyllMarkdown(text, entry.name));
+          }
+        }
+        if (loadedPosts.length > 0) {
+          posts = loadedPosts.sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+          activePostId = posts[0].id;
+          savePostsToLocalStorage();
+          renderPostsList();
+          loadActivePostIntoEditor();
+        }
+        document.getElementById('localFolderStatus').classList.remove('hidden');
+        document.getElementById('localFolderName').textContent = `Synced: ${localPostsDirHandle.name}/`;
+        document.getElementById('connectFolderLabel').textContent = 'Switch Local Folder';
+        document.getElementById('saveDiskBtn').classList.remove('hidden');
+        showToast(`Connected to ${localPostsDirHandle.name}/ (${loadedPosts.length} posts)`);
+      } catch (err) {
+        if (err && err.name !== 'AbortError') {
+          showToast('Could not access local folder.', 'error');
+        }
+      }
+    }
+
+    function parseJekyllMarkdown(raw, filename) {
+      const match = raw.match(/^---\s*\n([\s\S]*?)\n---\s*\n?([\s\S]*)$/);
+      const meta = {};
+      let body = raw;
+      if (match) {
+        body = match[2].trim();
+        match[1].split('\n').forEach(line => {
+          const idx = line.indexOf(':');
+          if (idx > -1) {
+            const k = line.slice(0, idx).trim();
+            const v = line.slice(idx + 1).trim().replace(/^["'\[]|["'\]]$/g, '');
+            meta[k] = v;
+          }
+        });
+      }
+      const dateMatch = filename.match(/^(\d{4}-\d{2}-\d{2})-/);
+      return {
+        id: 'disk_' + filename + '_' + Math.random().toString(36).slice(2, 6),
+        title: meta.title || filename.replace(/\.md$/, ''),
+        date: meta.date || (dateMatch ? dateMatch[1] : new Date().toISOString().slice(0, 10)),
+        category: (meta.categories || 'devlog').split(',')[0].trim(),
+        tags: meta.tags || '',
+        image: meta.image || '/assets/images/placeholder-cover.webp',
+        description: meta.description || '',
+        body
+      };
+    }
+
+    async function saveActivePostToDisk() {
+      if (!localPostsDirHandle) {
+        showToast('Connect your local _posts/ folder first.', 'error');
+        return;
+      }
+      try {
+        const post = getActivePost();
+        const filename = getPostFilename(post);
+        const fileHandle = await localPostsDirHandle.getFileHandle(filename, { create: true });
+        const writable = await fileHandle.createWritable();
+        await writable.write(buildFullJekyllFile(post));
+        await writable.close();
+        showToast(`Saved ${filename} to ${localPostsDirHandle.name}/`);
+      } catch (err) {
+        showToast('Failed to write file to disk.', 'error');
+      }
+    }
+
+    /* =========================================================================
+       UI LAYOUT, THEME & RESPONSIVE HELPERS
+       ========================================================================= */
+    function applyTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      localStorage.setItem(THEME_KEY, theme);
+      const btn = document.getElementById('themeToggleBtn');
+      if (btn) {
+        btn.innerHTML = theme === 'dark'
+          ? '<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>'
+          : '<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg>';
+      }
+    }
+
+    function toggleTheme() {
+      const current = document.documentElement.getAttribute('data-theme') || 'light';
+      applyTheme(current === 'dark' ? 'light' : 'dark');
+    }
+
+    function setViewMode(mode) {
+      currentViewMode = mode;
+      const editorPane = document.getElementById('editorPane');
+      const previewPane = document.getElementById('previewPane');
+
+      editorPane.classList.toggle('hidden', mode === 'preview');
+      previewPane.classList.toggle('hidden', mode === 'editor');
+
+      ['editor', 'split', 'preview'].forEach(m => {
+        const btn = document.getElementById('btnView' + m.charAt(0).toUpperCase() + m.slice(1));
+        if (!btn) return;
+        const active = m === mode;
+        btn.style.backgroundColor = active ? 'var(--bg-card)' : 'transparent';
+        btn.style.color = active ? 'var(--text-primary)' : 'var(--text-muted)';
+        btn.style.boxShadow = active ? '0 1px 3px rgba(0,0,0,0.08)' : 'none';
+      });
+    }
+
+    function toggleFrontMatter() {
+      frontMatterOpen = !frontMatterOpen;
+      document.getElementById('frontMatterBody').classList.toggle('hidden', !frontMatterOpen);
+      document.getElementById('fmChevron').style.transform = frontMatterOpen ? 'rotate(0deg)' : 'rotate(-90deg)';
+    }
+
+    function toggleMobileSidebar(show) {
+      const sidebar = document.getElementById('studioSidebar');
+      const backdrop = document.getElementById('sidebarBackdrop');
+      if (show) {
+        sidebar.classList.remove('-translate-x-full');
+        backdrop.classList.remove('hidden');
+      } else {
+        sidebar.classList.add('-translate-x-full');
+        backdrop.classList.add('hidden');
+      }
+    }
+
+    /* =========================================================================
+       BUILT-IN ZERO-DEPENDENCY .ZIP GENERATOR (Standard PKZIP Store + CRC-32)
+       ========================================================================= */
+    const CRC32_TABLE = (() => {
+      const table = new Uint32Array(256);
+      for (let i = 0; i < 256; i++) {
+        let c = i;
+        for (let k = 0; k < 8; k++) {
+          c = (c & 1) ? (0xEDB88320 ^ (c >>> 1)) : (c >>> 1);
+        }
+        table[i] = c >>> 0;
+      }
+      return table;
+    })();
+
+    function computeCrc32(bytes) {
+      let crc = 0xFFFFFFFF;
+      for (let i = 0; i < bytes.length; i++) {
+        crc = CRC32_TABLE[(crc ^ bytes[i]) & 0xFF] ^ (crc >>> 8);
+      }
+      return (crc ^ 0xFFFFFFFF) >>> 0;
+    }
+
+    function createZipBlob(filesMap) {
+      const encoder = new TextEncoder();
+      const localChunks = [];
+      const centralChunks = [];
+      let offset = 0;
+      let fileCount = 0;
+
+      for (const [rawPath, content] of Object.entries(filesMap)) {
+        const nameBytes = encoder.encode(rawPath);
+        const dataBytes = typeof content === 'string' ? encoder.encode(content) : content;
+        const crc = computeCrc32(dataBytes);
+
+        // Local File Header (30 bytes + filename)
+        const localHeader = new ArrayBuffer(30 + nameBytes.length);
+        const lv = new DataView(localHeader);
+        lv.setUint32(0, 0x04034b50, true);
+        lv.setUint16(4, 20, true);
+        lv.setUint16(6, 0x0800, true); // UTF-8 flag
+        lv.setUint16(8, 0, true);      // Store (no compression)
+        lv.setUint16(10, 0, true);
+        lv.setUint16(12, 0x5421, true);
+        lv.setUint32(14, crc, true);
+        lv.setUint32(18, dataBytes.length, true);
+        lv.setUint32(22, dataBytes.length, true);
+        lv.setUint16(26, nameBytes.length, true);
+        lv.setUint16(28, 0, true);
+        new Uint8Array(localHeader, 30).set(nameBytes);
+
+        localChunks.push(new Uint8Array(localHeader), dataBytes);
+
+        // Central Directory Header (46 bytes + filename)
+        const centralHeader = new ArrayBuffer(46 + nameBytes.length);
+        const cv = new DataView(centralHeader);
+        cv.setUint32(0, 0x02014b50, true);
+        cv.setUint16(4, 20, true);
+        cv.setUint16(6, 20, true);
+        cv.setUint16(8, 0x0800, true);
+        cv.setUint16(10, 0, true);
+        cv.setUint16(12, 0, true);
+        cv.setUint16(14, 0x5421, true);
+        cv.setUint32(16, crc, true);
+        cv.setUint32(20, dataBytes.length, true);
+        cv.setUint32(24, dataBytes.length, true);
+        cv.setUint16(28, nameBytes.length, true);
+        cv.setUint16(30, 0, true);
+        cv.setUint16(32, 0, true);
+        cv.setUint16(34, 0, true);
+        cv.setUint16(36, 0, true);
+        cv.setUint32(38, 0, true);
+        cv.setUint32(42, offset, true);
+        new Uint8Array(centralHeader, 46).set(nameBytes);
+
+        centralChunks.push(new Uint8Array(centralHeader));
+        offset += 30 + nameBytes.length + dataBytes.length;
+        fileCount++;
+      }
+
+      const centralSize = centralChunks.reduce((sum, arr) => sum + arr.length, 0);
+
+      // End of Central Directory Record (22 bytes)
+      const eocd = new ArrayBuffer(22);
+      const ev = new DataView(eocd);
+      ev.setUint32(0, 0x06054b50, true);
+      ev.setUint16(4, 0, true);
+      ev.setUint16(6, 0, true);
+      ev.setUint16(8, fileCount, true);
+      ev.setUint16(10, fileCount, true);
+      ev.setUint32(12, centralSize, true);
+      ev.setUint32(16, offset, true);
+      ev.setUint16(20, 0, true);
+
+      return new Blob([...localChunks, ...centralChunks, new Uint8Array(eocd)], {
+        type: 'application/zip'
+      });
+    }
+
+    function getPristineEditorHtml() {
+      const clone = document.documentElement.cloneNode(true);
+      clone.setAttribute('data-theme', 'light');
+      ['blockModal', 'starterKitModal', 'deleteModal'].forEach(id => {
+        const el = clone.querySelector('#' + id);
+        if (el) {
+          el.classList.add('hidden');
+          el.classList.remove('flex');
+        }
+      });
+      const toastEl = clone.querySelector('#toastContainer');
+      if (toastEl) toastEl.innerHTML = '';
+      const folderStatus = clone.querySelector('#localFolderStatus');
+      if (folderStatus) folderStatus.classList.add('hidden');
+      const saveDisk = clone.querySelector('#saveDiskBtn');
+      if (saveDisk) saveDisk.classList.add('hidden');
+      const connectLabel = clone.querySelector('#connectFolderLabel');
+      if (connectLabel) connectLabel.textContent = 'Connect Local _posts/ Folder';
+      return '<!DOCTYPE html>\n' + clone.outerHTML;
+    }
+
+    function downloadRepoZip() {
+      try {
+        const files = {
+          '_config.yml': KIT_FILES.config.code,
+          'CNAME': KIT_FILES.cname.code,
+          'index.html': KIT_FILES.index.code,
+          '.gitignore': '_site/\n.sass-cache/\n.jekyll-cache/\n.jekyll-metadata\n.DS_Store\n',
+          'README.md': `# Karen Chau Designs Blog (\`blog.karenchaudesigns.com\`)\n\nStatic Jekyll blog hosted on GitHub Pages with a local-only browser editor.\n\n## Local Editor Workflow\n1. Open \`editor/blog-editor.html\` in Chrome or Edge.\n2. Click **Connect Local _posts/ Folder** and choose this repo's \`_posts/\` folder.\n3. Write or edit posts using the live preview and building blocks, then click **Save to _posts/**.\n4. Commit and push to GitHub (\`git add . && git commit -m "New post" && git push\`) to publish live.\n\n> \`editor/\` and \`_templates/\` are listed under \`exclude:\` in \`_config.yml\`, so they remain in the public repo without being published to the live site.\n`,
+          '_layouts/post.html': KIT_FILES.postLayout.code,
+          'assets/css/blocks.css': KIT_FILES.css.code,
+          'assets/images/.gitkeep': '',
+          '_includes/youtube-embed.html': KIT_FILES.youtube.code,
+          '_includes/model-card.html': KIT_FILES.model.code,
+          '_includes/print-settings.html': KIT_FILES.settings.code,
+          '_includes/gear-callout.html': KIT_FILES.gear.code,
+          '_includes/tip-callout.html': KIT_FILES.tip.code,
+          'editor/blog-editor.html': getPristineEditorHtml()
+        };
+
+        // Starter Post Templates (_templates)
+        Object.entries(TEMPLATES).forEach(([key, tpl]) => {
+          const samplePost = {
+            title: tpl.title,
+            date: new Date().toISOString().slice(0, 10),
+            category: tpl.category,
+            tags: tpl.tags,
+            image: '/assets/images/placeholder-cover.webp',
+            description: tpl.description,
+            body: tpl.body
+          };
+          files[`_templates/${key}.md`] = buildFullJekyllFile(samplePost);
+        });
+
+        // All current blog posts (_posts)
+        posts.forEach(post => {
+          files[`_posts/${getPostFilename(post)}`] = buildFullJekyllFile(post);
+        });
+
+        const blob = createZipBlob(files);
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'karenchaudesigns-blog-repo.zip';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        setTimeout(() => URL.revokeObjectURL(url), 5000);
+
+        showToast('Downloaded karenchaudesigns-blog-repo.zip!');
+      } catch (err) {
+        showToast('Could not generate .zip file.', 'error');
+      }
+    }
+
+    /* =========================================================================
+       TOAST NOTIFICATIONS
+       ========================================================================= */
+    function showToast(message, type = 'success') {
+      const container = document.getElementById('toastContainer');
+      const toast = document.createElement('div');
+      toast.className = 'px-4 py-2.5 rounded-xl text-xs font-semibold shadow-lg border transition-all duration-200 pointer-events-auto';
+      toast.style.backgroundColor = type === 'error' ? '#FEE2E2' : 'var(--bg-card)';
+      toast.style.borderColor = type === 'error' ? '#FCA5A5' : 'var(--accent)';
+      toast.style.color = type === 'error' ? '#991B1B' : 'var(--text-primary)';
+      toast.textContent = message;
+      container.appendChild(toast);
+
+      setTimeout(() => {
+        toast.style.opacity = '0';
+        toast.style.transform = 'translateY(6px)';
+        setTimeout(() => toast.remove(), 220);
+      }, 2400);
+    }
+
+    // Boot application
+    window.addEventListener('DOMContentLoaded', initApp);
+  </script>
+
+</body></html>

@@ -1,0 +1,10 @@
+<aside class="kcd-gear-box">
+  <p class="kcd-gear-box__title">{{ include.title }}</p>
+  {% if include.description %}<p class="kcd-gear-box__desc">{{ include.description }}</p>{% endif %}
+  <a class="kcd-btn kcd-btn--primary" href="{{ include.url }}" target="_blank" rel="noopener sponsored">
+    {{ include.button_text | default: "Shop on Amazon" }}
+  </a>
+  <p class="kcd-gear-box__disclosure">
+    {{ include.disclosure | default: "Disclosure: As an Amazon Associate, I earn from qualifying purchases at no extra cost to you." }}
+  </p>
+</aside>

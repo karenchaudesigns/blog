@@ -1,0 +1,14 @@
+<div class="kcd-print-settings">
+  <div class="kcd-print-settings__header">⚙️ {{ include.title | default: "Recommended Print Settings" }}</div>
+  <table>
+    <tbody>
+      {% if include.printer %}<tr><th>Printer</th><td>{{ include.printer }}</td></tr>{% endif %}
+      {% if include.filament %}<tr><th>Filament</th><td>{{ include.filament }}</td></tr>{% endif %}
+      {% if include.nozzle %}<tr><th>Nozzle</th><td>{{ include.nozzle }}</td></tr>{% endif %}
+      {% if include.layer_height %}<tr><th>Layer Height</th><td>{{ include.layer_height }}</td></tr>{% endif %}
+      {% if include.infill %}<tr><th>Infill</th><td>{{ include.infill }}</td></tr>{% endif %}
+      {% if include.supports %}<tr><th>Supports</th><td>{{ include.supports }}</td></tr>{% endif %}
+      {% if include.notes %}<tr><th>Extra Notes</th><td>{{ include.notes }}</td></tr>{% endif %}
+    </tbody>
+  </table>
+</div>

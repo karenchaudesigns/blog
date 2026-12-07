@@ -1,0 +1,21 @@
+<aside class="kcd-model-card">
+  {% if include.image %}
+    <img class="kcd-model-card__img" src="{{ include.image | relative_url }}" alt="{{ include.title | escape }}" loading="lazy">
+  {% endif %}
+  <div class="kcd-model-card__body">
+    {% if include.badge %}
+      <span class="kcd-model-card__badge">{{ include.badge }}</span>
+    {% endif %}
+    <h3 class="kcd-model-card__title">{{ include.title }}</h3>
+    {% if include.description %}
+      <p class="kcd-model-card__desc">{{ include.description }}</p>
+    {% endif %}
+    <div class="kcd-model-card__links">
+      {% if include.makerworld %}<a class="kcd-btn" href="{{ include.makerworld }}" target="_blank" rel="noopener">MakerWorld</a>{% endif %}
+      {% if include.printables %}<a class="kcd-btn" href="{{ include.printables }}" target="_blank" rel="noopener">Printables</a>{% endif %}
+      {% if include.thangs %}<a class="kcd-btn" href="{{ include.thangs }}" target="_blank" rel="noopener">Thangs</a>{% endif %}
+      {% if include.cults3d %}<a class="kcd-btn" href="{{ include.cults3d }}" target="_blank" rel="noopener">Cults3D</a>{% endif %}
+      {% if include.catalog %}<a class="kcd-btn kcd-btn--primary" href="{{ include.catalog }}">View in Catalog</a>{% endif %}
+    </div>
+  </div>
+</aside>
