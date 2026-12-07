@@ -6,6 +6,7 @@ categories: [devlog]
 tags: [ducks, 3d-modeling, release]
 image: /assets/images/tommy-duck.webp
 description: "How I sculpted, test-printed, and finalized Tommy the Turkey Duck for clean multi-color prints."
+published: false
 ---
 
 Tommy started as a quick seasonal doodle during a cozy Sunday stream and quickly turned into one of my favorite multi-color ducks to print.
