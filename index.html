@@ -1,0 +1,53 @@
+---
+layout: none
+title: Blog — Karen Chau Designs
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ page.title }}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="{{ '/assets/css/blocks.css' | relative_url }}" />
+</head>
+<body class="kcd-site">
+  <header class="kcd-nav">
+    <div class="kcd-container kcd-nav__inner">
+      <a class="kcd-brand" href="{{ '/' | relative_url }}">Karen Chau Designs</a>
+      <nav class="kcd-nav__links">
+        <a href="https://models.karenchaudesigns.com">3D Catalog</a>
+        <a href="{{ '/' | relative_url }}" aria-current="page">Blog</a>
+        <a href="https://karenchaudesigns.com">Main Site</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="kcd-container kcd-main">
+    <section class="kcd-hero">
+      <h1>Blog &amp; Studio Notes</h1>
+      <p>3D printing tutorials, behind-the-scenes duck sculpting devlogs, and crafting guides.</p>
+    </section>
+
+    <section class="kcd-post-grid">
+      {% for post in site.posts %}
+        <article class="kcd-post-card">
+          <div class="kcd-post-card__meta">
+            {% if post.categories.first %}
+              <span class="kcd-pill">{{ post.categories.first }}</span>
+            {% endif %}
+            <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
+          </div>
+          <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+          {% if post.description %}
+            <p>{{ post.description }}</p>
+          {% endif %}
+          <a class="kcd-read-more" href="{{ post.url | relative_url }}">Read article &rarr;</a>
+        </article>
+      {% endfor %}
+    </section>
+  </main>
+</body>
+</html>

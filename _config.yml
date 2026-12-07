@@ -1,0 +1,13 @@
+title: Karen Chau Designs Blog
+description: 3D printing tutorials, sculpting devlogs, and cozy craft guides.
+url: "https://blog.karenchaudesigns.com"
+baseurl: ""
+markdown: kramdown
+permalink: /:year/:month/:day/:title/
+
+# Keep local editor and starter templates in your public repo,
+# but exclude them from the live GitHub Pages build:
+exclude:
+  - editor/
+  - _templates/
+  - README.md
