@@ -1249,13 +1249,9 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
           New Blog Post
         </button>
 
-        <button id="connectFolderBtn" onclick="connectLocalPostsFolder()" class="w-full py-2 px-3 rounded-xl font-semibold text-xs flex items-center justify-center gap-2 transition-colors border" style="background-color: var(--sidebar-surface); border-color: var(--sidebar-border); color: var(--sidebar-text);" onmouseover="this.style.backgroundColor='var(--sidebar-hover)'" onmouseout="this.style.backgroundColor='var(--sidebar-surface)'">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7a2 2 0 012-2h4l2 2h8a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2V7z"></path></svg>
-          <span id="connectFolderLabel">Connect Local _posts/ Folder</span>
-        </button>
         <div id="localFolderStatus" class="hidden px-2 py-1 rounded-lg text-[11px] font-medium flex items-center gap-1.5" style="background-color: rgba(77, 214, 204, 0.14); color: #4DD6CC;">
           <span class="w-1.5 h-1.5 rounded-full bg-teal-300 shrink-0"></span>
-          <span id="localFolderName" class="truncate">Synced to _posts/</span>
+          <span id="localFolderName" class="truncate">Local Server · Git Auto-Push Ready</span>
         </div>
       </div>
 
@@ -1379,9 +1375,14 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             Copy .md
           </button>
 
-          <button id="saveDiskBtn" onclick="saveActivePostToDisk()" title="Write directly to connected local _posts/ folder" class="hidden inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold text-white transition-colors shadow-sm" style="background-color: var(--teal-text);">
+          <button id="saveDiskBtn" onclick="saveActivePostToDisk()" title="Write directly to local _posts/ folder" class="hidden inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold text-white transition-colors shadow-sm" style="background-color: var(--teal-text);">
             <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
             <span>Save to _posts/</span>
+          </button>
+
+          <button id="savePushBtn" onclick="saveActivePostToServer(true)" title="Save to _posts/ and push commit to GitHub" class="hidden inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold text-white transition-colors shadow-sm" style="background-color: #0F766E;">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12"></path></svg>
+            <span id="savePushBtnLabel">Save &amp; Push</span>
           </button>
 
           <button onclick="exportMarkdownFile()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold text-white transition-colors shadow-sm" style="background-color: var(--accent);" onmouseover="this.style.backgroundColor='var(--accent-hover)'" onmouseout="this.style.backgroundColor='var(--accent)'">
@@ -1622,7 +1623,6 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
     let pendingDeleteId = null;
     let currentViewMode = window.innerWidth >= 768 ? 'split' : 'editor';
     let frontMatterOpen = true;
-    let localPostsDirHandle = null;
 
     const TEMPLATES = {
       tutorial: {
@@ -2177,6 +2177,7 @@ body.kcd-site {
       renderPostsList();
       loadActivePostIntoEditor();
       setViewMode(currentViewMode);
+      detectLocalServer();
     }
 
     function savePostsToLocalStorage() {
@@ -2775,38 +2776,102 @@ ${post.body || ''}
     }
 
     /* =========================================================================
-       LOCAL _POSTS/ FOLDER SYNC (File System Access API — Zero Secrets)
+       LOCAL SERVER & _POSTS/ FOLDER SYNC (Zero Secrets)
        ========================================================================= */
-    async function connectLocalPostsFolder() {
-      if (!window.showDirectoryPicker) {
-        showToast('Open blog-editor.html directly in Chrome or Edge to sync a local folder.', 'error');
+    let localServerConnected = false;
+
+    async function detectLocalServer() {
+      if (window.location.protocol !== 'http:' && window.location.protocol !== 'https:') {
         return;
       }
       try {
-        localPostsDirHandle = await window.showDirectoryPicker({ mode: 'readwrite' });
-        const loadedPosts = [];
-        for await (const entry of localPostsDirHandle.values()) {
-          if (entry.kind === 'file' && entry.name.endsWith('.md')) {
-            const file = await entry.getFile();
-            const text = await file.text();
-            loadedPosts.push(parseJekyllMarkdown(text, entry.name));
-          }
-        }
-        if (loadedPosts.length > 0) {
-          posts = loadedPosts.sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+        const res = await fetch('/api/health');
+        if (!res.ok) return;
+        const data = await res.json();
+        if (!data || !data.ok) return;
+
+        localServerConnected = true;
+        document.getElementById('localFolderStatus').classList.remove('hidden');
+        document.getElementById('localFolderName').textContent = 'Local Server · Git Auto-Push Ready';
+        document.getElementById('saveDiskBtn').classList.remove('hidden');
+        document.getElementById('savePushBtn').classList.remove('hidden');
+
+        await loadPostsFromLocalServer();
+      } catch (_) {
+        // Local server not running
+      }
+    }
+
+    async function loadPostsFromLocalServer() {
+      try {
+        const res = await fetch('/api/posts');
+        if (!res.ok) return;
+        const data = await res.json();
+        if (data && Array.isArray(data.posts) && data.posts.length > 0) {
+          posts = data.posts
+            .map(item => parseJekyllMarkdown(item.content, item.filename))
+            .sort((a, b) => (b.date || '').localeCompare(a.date || ''));
           activePostId = posts[0].id;
           savePostsToLocalStorage();
           renderPostsList();
           loadActivePostIntoEditor();
+          showToast(`Loaded ${posts.length} posts from _posts/`);
         }
-        document.getElementById('localFolderStatus').classList.remove('hidden');
-        document.getElementById('localFolderName').textContent = `Synced: ${localPostsDirHandle.name}/`;
-        document.getElementById('connectFolderLabel').textContent = 'Switch Local Folder';
-        document.getElementById('saveDiskBtn').classList.remove('hidden');
-        showToast(`Connected to ${localPostsDirHandle.name}/ (${loadedPosts.length} posts)`);
       } catch (err) {
-        if (err && err.name !== 'AbortError') {
-          showToast('Could not access local folder.', 'error');
+        showToast('Could not load posts from local server.', 'error');
+      }
+    }
+
+    async function saveActivePostToServer(autoDeploy = true) {
+      if (!localServerConnected) {
+        showToast('Start node editor/server.js to save and push to GitHub.', 'error');
+        return;
+      }
+      const btn = document.getElementById('savePushBtn');
+      const label = document.getElementById('savePushBtnLabel');
+      if (autoDeploy && btn && label) {
+        btn.disabled = true;
+        label.textContent = 'Pushing...';
+      }
+      try {
+        const post = getActivePost();
+        const filename = getPostFilename(post);
+        const res = await fetch('/api/posts', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            filename,
+            previousFilename: post.sourceFilename || null,
+            content: buildFullJekyllFile(post),
+            title: post.title,
+            autoDeploy
+          })
+        });
+        const data = await res.json();
+        if (!res.ok || !data.ok) {
+          showToast(data.error || 'Failed to save post.', 'error');
+          return;
+        }
+        post.sourceFilename = filename;
+        savePostsToLocalStorage();
+
+        if (!autoDeploy) {
+          showToast(`Saved ${filename} to _posts/`);
+        } else if (data.deployed) {
+          showToast(`Saved & pushed ${filename} to GitHub!`);
+        } else if (data.noChanges) {
+          showToast(`Saved ${filename} (already up to date on GitHub)`);
+        } else if (data.gitError) {
+          showToast(`Saved locally, but git push failed: ${data.gitError}`, 'error');
+        } else {
+          showToast(`Saved ${filename} to _posts/`);
+        }
+      } catch (err) {
+        showToast('Failed to reach local server.', 'error');
+      } finally {
+        if (autoDeploy && btn && label) {
+          btn.disabled = false;
+          label.textContent = 'Save & Push';
         }
       }
     }
@@ -2829,6 +2894,7 @@ ${post.body || ''}
       const dateMatch = filename.match(/^(\d{4}-\d{2}-\d{2})-/);
       return {
         id: 'disk_' + filename + '_' + Math.random().toString(36).slice(2, 6),
+        sourceFilename: filename,
         title: meta.title || filename.replace(/\.md$/, ''),
         date: meta.date || (dateMatch ? dateMatch[1] : new Date().toISOString().slice(0, 10)),
         category: (meta.categories || 'devlog').split(',')[0].trim(),
@@ -2840,21 +2906,7 @@ ${post.body || ''}
     }
 
     async function saveActivePostToDisk() {
-      if (!localPostsDirHandle) {
-        showToast('Connect your local _posts/ folder first.', 'error');
-        return;
-      }
-      try {
-        const post = getActivePost();
-        const filename = getPostFilename(post);
-        const fileHandle = await localPostsDirHandle.getFileHandle(filename, { create: true });
-        const writable = await fileHandle.createWritable();
-        await writable.write(buildFullJekyllFile(post));
-        await writable.close();
-        showToast(`Saved ${filename} to ${localPostsDirHandle.name}/`);
-      } catch (err) {
-        showToast('Failed to write file to disk.', 'error');
-      }
+      return saveActivePostToServer(false);
     }
 
     /* =========================================================================
