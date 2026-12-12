@@ -2,8 +2,13 @@ title: Karen Chau Designs Blog
 description: 3D printing tutorials, sculpting devlogs, and cozy craft guides.
 url: "https://blog.karenchaudesigns.com"
 baseurl: ""
+google_analytics: "G-8TLLF9DCXE"
 markdown: kramdown
 permalink: /:year/:month/:day/:title/
+
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
 
 # Keep local editor and starter templates in your public repo,
 # but exclude them from the live GitHub Pages build:

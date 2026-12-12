@@ -21,6 +21,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="{{ '/assets/css/blocks.css' | relative_url }}" />
+  {% include head-extras.html %}
 </head>
 <body class="kcd-site">
   <header class="kcd-nav">
@@ -43,6 +44,9 @@
           {% unless page.show_date == false %}
             <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
           {% endunless %}
+          {% assign words = content | number_of_words %}
+          {% assign mins = words | divided_by: 200 | plus: 1 %}
+          <span class="kcd-read-time">&middot; {{ mins }} min read</span>
         </div>
         <h1>{{ page.title }}</h1>
         {% if page.description %}
@@ -84,5 +88,44 @@
       </nav>
     {% endif %}
   </main>
+
+  {% include footer.html %}
+
+  <div id="kcd-lightbox" class="kcd-lightbox" hidden aria-hidden="true" role="dialog" aria-label="Full size image preview">
+    <button id="kcd-lightbox-close" class="kcd-lightbox__close" type="button" aria-label="Close image preview">&times;</button>
+    <img id="kcd-lightbox-img" class="kcd-lightbox__img" src="" alt="" />
+  </div>
+
+  <script>
+    (function () {
+      var proseImgs = document.querySelectorAll('.kcd-prose img, .kcd-article__cover');
+      var lb = document.getElementById('kcd-lightbox');
+      var lbImg = document.getElementById('kcd-lightbox-img');
+      var lbClose = document.getElementById('kcd-lightbox-close');
+
+      proseImgs.forEach(function (img) {
+        if (!img.hasAttribute('loading') && !img.classList.contains('kcd-article__cover')) {
+          img.setAttribute('loading', 'lazy');
+        }
+        img.style.cursor = 'zoom-in';
+        img.addEventListener('click', function () {
+          lbImg.src = img.src;
+          lbImg.alt = img.alt || '';
+          lb.hidden = false;
+          lb.setAttribute('aria-hidden', 'false');
+        });
+      });
+
+      function closeLb() {
+        lb.hidden = true;
+        lb.setAttribute('aria-hidden', 'true');
+        lbImg.src = '';
+      }
+
+      if (lbClose) lbClose.addEventListener('click', closeLb);
+      if (lb) lb.addEventListener('click', function (e) { if (e.target === lb) closeLb(); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && lb && !lb.hidden) closeLb(); });
+    })();
+  </script>
 </body>
 </html>

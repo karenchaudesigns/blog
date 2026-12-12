@@ -12,6 +12,7 @@ title: Blog — Karen Chau Designs
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="{{ '/assets/css/blocks.css' | relative_url }}" />
+  {% include head-extras.html %}
 </head>
 <body class="kcd-site">
   <header class="kcd-nav">
@@ -29,20 +30,25 @@ title: Blog — Karen Chau Designs
     <section class="kcd-hero">
       <h1>Blog &amp; Studio Notes</h1>
       <p>3D printing tutorials, behind-the-scenes duck sculpting devlogs, and crafting guides.</p>
-      <div class="kcd-filter-bar" role="tablist" aria-label="Filter posts by category">
-        <button class="kcd-filter-btn is-active" data-filter="all" type="button">All</button>
-        <button class="kcd-filter-btn" data-filter="recap" type="button">Recap</button>
-        <button class="kcd-filter-btn" data-filter="roundup" type="button">Roundup</button>
-        <button class="kcd-filter-btn" data-filter="tutorial" type="button">Tutorial</button>
-        <button class="kcd-filter-btn" data-filter="devlog" type="button">Devlog</button>
-        <button class="kcd-filter-btn" data-filter="personal" type="button">Personal</button>
-        <button class="kcd-filter-btn" data-filter="community" type="button">Community</button>
+      <div class="kcd-controls">
+        <div class="kcd-filter-bar" role="tablist" aria-label="Filter posts by category">
+          <button class="kcd-filter-btn is-active" data-filter="all" type="button">All</button>
+          <button class="kcd-filter-btn" data-filter="recap" type="button">Recap</button>
+          <button class="kcd-filter-btn" data-filter="roundup" type="button">Roundup</button>
+          <button class="kcd-filter-btn" data-filter="tutorial" type="button">Tutorial</button>
+          <button class="kcd-filter-btn" data-filter="devlog" type="button">Devlog</button>
+          <button class="kcd-filter-btn" data-filter="personal" type="button">Personal</button>
+          <button class="kcd-filter-btn" data-filter="community" type="button">Community</button>
+        </div>
+        <div class="kcd-search-wrap">
+          <input id="kcd-search" class="kcd-search" type="search" placeholder="Search posts..." aria-label="Search blog posts" />
+        </div>
       </div>
     </section>
 
     <section class="kcd-post-grid">
       {% for post in site.posts %}
-        <article class="kcd-post-card{% if post.image %} kcd-post-card--with-cover{% endif %}" data-category="{{ post.categories.first | downcase }}">
+        <article class="kcd-post-card{% if post.image %} kcd-post-card--with-cover{% endif %}" data-category="{{ post.categories.first | downcase }}" data-search="{{ post.title | downcase | escape }} {{ post.description | downcase | escape }} {{ post.tags | join: ' ' | downcase | escape }}">
           {% if post.image %}
             <a class="kcd-post-card__cover-link" href="{{ post.url | relative_url }}">
               <img class="kcd-post-card__cover" src="{{ post.image | relative_url }}" alt="{{ post.title | escape }}" loading="lazy" />
@@ -66,22 +72,46 @@ title: Blog — Karen Chau Designs
         </article>
       {% endfor %}
     </section>
+    <p id="kcd-empty" class="kcd-empty-state" hidden>No posts match your filter or search.</p>
   </main>
+
+  {% include footer.html %}
+
   <script>
     (function () {
       var btns = document.querySelectorAll('.kcd-filter-btn');
       var cards = document.querySelectorAll('.kcd-post-card');
+      var searchInput = document.getElementById('kcd-search');
+      var emptyMsg = document.getElementById('kcd-empty');
+      var activeCat = 'all';
+
+      function applyFilters() {
+        var q = (searchInput.value || '').trim().toLowerCase();
+        var visible = 0;
+        cards.forEach(function (card) {
+          var cat = card.getAttribute('data-category');
+          var text = card.getAttribute('data-search') || '';
+          var matchCat = (activeCat === 'all' || cat === activeCat);
+          var matchSearch = (!q || text.indexOf(q) !== -1);
+          var show = matchCat && matchSearch;
+          card.style.display = show ? '' : 'none';
+          if (show) visible++;
+        });
+        if (emptyMsg) emptyMsg.hidden = visible > 0;
+      }
+
       btns.forEach(function (btn) {
         btn.addEventListener('click', function () {
-          var filter = btn.getAttribute('data-filter');
+          activeCat = btn.getAttribute('data-filter');
           btns.forEach(function (b) { b.classList.remove('is-active'); });
           btn.classList.add('is-active');
-          cards.forEach(function (card) {
-            var cat = card.getAttribute('data-category');
-            card.style.display = (filter === 'all' || cat === filter) ? '' : 'none';
-          });
+          applyFilters();
         });
       });
+
+      if (searchInput) {
+        searchInput.addEventListener('input', applyFilters);
+      }
     })();
   </script>
 </body>

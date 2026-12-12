@@ -1,0 +1,42 @@
+---
+layout: none
+title: Page Not Found — Karen Chau Designs Blog
+permalink: /404.html
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ page.title }}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="{{ '/assets/css/blocks.css' | relative_url }}" />
+  {% include head-extras.html %}
+</head>
+<body class="kcd-site">
+  <header class="kcd-nav">
+    <div class="kcd-container kcd-nav__inner">
+      <a class="kcd-brand" href="{{ '/' | relative_url }}">Karen Chau Designs</a>
+      <nav class="kcd-nav__links">
+        <a href="https://models.karenchaudesigns.com">3D Catalog</a>
+        <a href="{{ '/' | relative_url }}">Blog</a>
+        <a href="https://www.karenchaudesigns.com">Main Site</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="kcd-container kcd-404">
+    <span class="kcd-pill">404</span>
+    <h1>Oops — this page waddled away!</h1>
+    <p>We couldn't find the blog post or page you were looking for.</p>
+    <div class="kcd-404__actions">
+      <a class="kcd-btn kcd-btn--primary" href="{{ '/' | relative_url }}">Browse All Posts</a>
+      <a class="kcd-btn" href="https://models.karenchaudesigns.com">Visit 3D Catalog</a>
+    </div>
+  </main>
+
+  {% include footer.html %}
+</body>
+</html>
