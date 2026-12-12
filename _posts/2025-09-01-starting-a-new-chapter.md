@@ -38,7 +38,3 @@ It could use some more pictures, but I think it's an improvement from before -- 
 Thanks for all the love & support,
 
 💖Karen
-
-[⬅️ Busy, busy, busy](/2025/05/13/busy-busy-busy/)
-
-[12 Days of Christmas ➡️](/2025/12/03/12-days-of-christmas/)

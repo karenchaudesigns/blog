@@ -94,5 +94,3 @@ I appreciate the excitement for these models to keep me motivated to do this -- 
 Thanks for all the love & support,
 
 💖Karen
-
-[⬅️ Starting a new chapter](/2025/09/01/starting-a-new-chapter/)

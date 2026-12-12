@@ -115,5 +115,3 @@ Stay tuned for more blog posts!
 Thanks for reading and for all your support,
 
 Karen
-
-[Monthly Recap: February 2026](/2026/03/06/monthly-recap-february-2026/)

@@ -107,7 +107,3 @@ See my other TPU squeaky toy models on the [squeaky](https://www.karenchaudesign
 ![3D Printed TPU Rubber Duck Squeaky Toy](/assets/images/3d-printed-tpu-rubber-duck-squeaky-toy/img-08.jpg)
 
 [Baby ducks | Free to a good home](https://www.karenchaudesigns.com/3d/baby-ducks-free-to-a-good-home)
-
-[⬅️ Baby ducks, bubbly cauldrons and gummy bears -- oh my!](/2024/09/25/baby-ducks-bubbly-cauldrons-and-gummy-bears-oh-my/)
-
-[GRWM for Halloween ➡️](/2024/10/25/grwm-for-halloween/)

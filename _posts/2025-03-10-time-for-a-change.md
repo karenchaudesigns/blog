@@ -50,7 +50,3 @@ Here are two new GIF cover images I've created using existing footage from my YT
 I have a handful of models that need to be "packaged up" to publish on MakerWorld -- stay tuned!
 
 More fun updates to share in the next blog post (including new filament I received)!
-
-[⬅️ Break](/2025/01/15/break/)
-
-[Busy, busy, busy ➡️](/2025/05/13/busy-busy-busy/)

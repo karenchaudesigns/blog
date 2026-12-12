@@ -65,7 +65,3 @@ I had a line of fun and easy-to-make gravestones too!
 Check out these 3D models and other fun Halloween decor and accessories I designed for spooky season!
 
 [Search Halloween 3D models](https://thangs.com/search/halloween%20creator%3A%22karenchaudesigns%22?scope=thangs&view=compact-grid&affiliateCode=kcd)
-
-[⬅️ How to build a website with Google Sites](/2024/09/10/how-to-build-a-website-with-google-sites/)
-
-[3D printed TPU Rubber Duck Squeaky Toy ➡️](/2024/10/10/3d-printed-tpu-rubber-duck-squeaky-toy/)

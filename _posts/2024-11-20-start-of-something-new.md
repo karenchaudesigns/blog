@@ -68,7 +68,3 @@ DESIGNERS: [DM me on MakerWorld](https://makerworld.com/@KCD3D) with a link to t
 ### I hope this helps all designers and their work be discovered on the platform by their current and future fans.
 
 ### 💚
-
-[⬅️ Karen Chau Designs x Jerrari3D collab!](/2024/11/01/karen-chau-designs-x-jerrari3d-collab/)
-
-[Break ➡️](/2025/01/15/break/)

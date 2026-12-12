@@ -29,7 +29,3 @@ Check out this 3D printable modular storage system at [www.jerrari3d.com](http:/
 ### Kawaii Halloween Friends Faceplates for GEN2 Decor Drawers
 
 [→ Go to model page](https://www.karenchaudesigns.com/3d/kawaii-halloween-friends-faceplates-for-jerrari3d-gen2-decor-drawers)
-
-[⬅️ GRWM for Halloween](/2024/10/25/grwm-for-halloween/)
-
-[Start of something new ➡️](/2024/11/20/start-of-something-new/)

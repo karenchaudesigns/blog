@@ -84,7 +84,3 @@ I still have a number of never-been-published models and older models I'd like t
 Next big milestone to work towards: 100 models on MakerWorld -- when do you think that will be and should I do something special for the 100th model?
 
 Comments? Let's chat on Patreon! [Join my Patreon for free](https://www.patreon.com/KarenChauDesigns) for more project updates.
-
-[⬅️ Time (for a) change](/2025/03/10/time-for-a-change/)
-
-[Starting a new chapter ➡️](/2025/09/01/starting-a-new-chapter/)

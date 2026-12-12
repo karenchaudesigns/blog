@@ -39,7 +39,3 @@ TIP: Use the 3MF file.
 Hope you enjoyed this project and #grwm video! 🤣
 
 Happy Halloween!
-
-[⬅️ 3D printed TPU Rubber Duck Squeaky Toy](/2024/10/10/3d-printed-tpu-rubber-duck-squeaky-toy/)
-
-[Karen Chau Designs x Jerrari3D collab! ➡️](/2024/11/01/karen-chau-designs-x-jerrari3d-collab/)

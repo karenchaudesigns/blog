@@ -140,5 +140,3 @@ Stay tuned for more blog posts!
 Thanks for reading and for all your support,
 
 💖Karen
-
-[Monthly Recap: September 2026](/2026/09/30/monthly-recap-september-2026/)

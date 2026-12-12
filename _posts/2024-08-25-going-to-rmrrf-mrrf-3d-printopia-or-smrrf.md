@@ -25,7 +25,3 @@ Download:
 Enjoy!
 
 💖Karen
-
-[⬅️ KarenChauDesigns YouTube channel](/2024/08/10/karenchaudesigns-youtube-channel/)
-
-[How to build a website with Google Sites ➡️](/2024/09/10/how-to-build-a-website-with-google-sites/)

@@ -22,7 +22,3 @@ Let me know in the comments section of the YouTube video if there are more topic
 Enjoy!
 
 Karen
-
-[⬅️ Going to RMRRF, MRRF, 3D Printopia, or SMRRF?](/2024/08/25/going-to-rmrrf-mrrf-3d-printopia-or-smrrf/)
-
-[Baby ducks, bubbly cauldrons and gummy bears -- oh my! ➡️](/2024/09/25/baby-ducks-bubbly-cauldrons-and-gummy-bears-oh-my/)
