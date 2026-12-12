@@ -4,7 +4,7 @@ title: "Monthly Recap: October 2026"
 date: 2026-11-02
 categories: [recap]
 tags: [monthly-recap, 3d-printing, updates]
-image: /assets/images/monthly-recap-october-2026/img-03.jpg
+image: /assets/images/monthly-recap-october-2026/cover.jpg
 description: "A snapshot of October and a look into November"
 ---
 ### A snapshot of October and a look into November
@@ -110,8 +110,6 @@ Collabs featured:
 My Halloween Kawaii friends on faceplates for @jerrari3D 's MODULITH Decor storage drawers
 
 [Watch on YouTube](https://youtu.be/4XcHzY97t9o)
-
-![Monthly Recap: October 2026](/assets/images/monthly-recap-october-2026/img-05.jpg)
 
 ⭐ New Collection
 

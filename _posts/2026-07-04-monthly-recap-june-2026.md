@@ -4,7 +4,7 @@ title: "Monthly Recap: June 2026"
 date: 2026-07-04
 categories: [recap]
 tags: [monthly-recap, 3d-printing, updates]
-image: /assets/images/monthly-recap-june-2026/img-02.jpg
+image: /assets/images/monthly-recap-june-2026/cover.jpg
 description: "In the Monthly Recap: May 2026 post, these were my plans for June:"
 ---
 ### A snapshot of June and a look into July.

@@ -4,7 +4,7 @@ title: "Monthly Recap: May 2026"
 date: 2026-06-01
 categories: [recap]
 tags: [monthly-recap, 3d-printing, updates]
-image: /assets/images/monthly-recap-may-2026/img-01.jpg
+image: /assets/images/monthly-recap-may-2026/cover.jpg
 description: "A snapshot of May and a look into June."
 ---
 ![Monthly Recap: May 2026](/assets/images/monthly-recap-may-2026/img-01.jpg)
@@ -33,15 +33,11 @@ Designer collab
 
 May plans
 
-![Monthly Recap: May 2026](/assets/images/monthly-recap-may-2026/img-03.jpg)
-
 ### Started a Welcome Pack for $9.99+/mo members
 
 I'm building out a Welcome Pack! The first bonus premium file is a [Rubber Duck Business Card Holder](https://www.karenchaudesigns.com/3d/rubber-duck-business-card-holder) and is available on [Discord](https://discord.gg/pZBnvghgUk) to the Print & Profit and YouTube Tutorials Supporter members -- people with those roles will have access to download Welcome Pack files in the ⁠#welcome-pack-for-vip channel.
 
 For everyone else, this first Welcome Pack model is available for [purchase on Printables](https://www.printables.com/model/1731757-rubber-duck-business-card-holder).
-
-![Monthly Recap: May 2026](/assets/images/monthly-recap-may-2026/img-04.jpg)
 
 ### Designed & published a free 3D model
 

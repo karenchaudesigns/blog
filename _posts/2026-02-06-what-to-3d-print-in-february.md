@@ -4,7 +4,7 @@ title: "What to 3D Print in February"
 date: 2026-02-06
 categories: [roundup]
 tags: [3d-printing, seasonal, ideas]
-image: /assets/images/what-to-3d-print-in-february/img-02.png
+image: /assets/images/what-to-3d-print-in-february/cover.jpg
 description: "Celebrate Valentine's Day and Lunar New Year with these 3D printable designs!"
 ---
 ### Need some inspiration and 3D models to 3D print for February?
@@ -35,8 +35,6 @@ Be its valentine! 😍
 
 [View details](https://www.karenchaudesigns.com/3d/baby-ducks-free-to-a-good-home/cute-little-duck-with-heart-eyes)
 
-![What to 3D Print in February](/assets/images/what-to-3d-print-in-february/img-05.png)
-
 ## 3D Print Your Own Personalized Valentine's Day Coupons & Gift Box!
 
 Boxes: [MAKERWORLD](https://makerworld.com/en/models/1102310-cute-valentine-s-day-heart-candy-box-w-your-text) | [THANGS](https://than.gs/m/1511752?affiliateCode=kcd)
@@ -52,8 +50,6 @@ Coupons: [MAKERWORLD](https://makerworld.com/en/models/1102845-valentine-s-day-h
 Happy Lunar New Year! Gong Hei Fat Choy! 🧧
 
 [View details](https://www.karenchaudesigns.com/3d/baby-ducks-free-to-a-good-home/cute-little-duck-with-red-envelopes)
-
-![What to 3D Print in February](/assets/images/what-to-3d-print-in-february/img-07.png)
 
 ## Vietnamese Horse Race Chess Board Game
 

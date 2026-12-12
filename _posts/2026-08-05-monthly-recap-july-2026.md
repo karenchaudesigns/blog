@@ -4,11 +4,9 @@ title: "Monthly Recap: July 2026"
 date: 2026-08-05
 categories: [recap]
 tags: [monthly-recap, 3d-printing, updates]
-image: /assets/images/monthly-recap-july-2026/img-01.jpg
+image: /assets/images/monthly-recap-july-2026/cover.jpg
 description: "In the Monthly Recap: June 2026 post, these were my plans for July:"
 ---
-![Monthly Recap: July 2026](/assets/images/monthly-recap-july-2026/img-01.jpg)
-
 ### A snapshot of July and a look into August.
 
 In the [Monthly Recap: June 2026](/2026/07/04/monthly-recap-june-2026/) post, these were my plans for July:
@@ -78,8 +76,6 @@ Please share [this video](https://youtu.be/vBc3MmtFpw8) with someone who might f
 [Community section of my YouTube channel](https://www.youtube.com/@karenchaudesigns/community)
 
 ## Miscellaneous
-
-![Monthly Recap: July 2026](/assets/images/monthly-recap-july-2026/img-02.gif)
 
 I've been going through making clips of my Twitch stream and sharing them out on YouTube, Instagram and TikTok. (Sometimes even on Facebook, Threads and other places.)
 

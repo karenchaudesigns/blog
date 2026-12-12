@@ -4,7 +4,7 @@ title: "Monthly Recap: August 2026"
 date: 2026-09-07
 categories: [recap]
 tags: [monthly-recap, 3d-printing, updates]
-image: /assets/images/monthly-recap-august-2026/img-03.png
+image: /assets/images/monthly-recap-august-2026/cover.jpg
 description: "In the Monthly Recap: July 2026 post, these were my plans for August:"
 ---
 ### A snapshot of August and a look into September
@@ -108,8 +108,6 @@ Captain Duckington
 
 [Download from MakerWorld](https://makerworld.com/en/models/3153642-jo-the-coffee-duck)
 
-![Monthly Recap: August 2026](/assets/images/monthly-recap-august-2026/img-08.jpg)
-
 ⭐ New 3D Model
 
 ### "Borrow a Cup" Office Breakroom Signage
@@ -154,8 +152,6 @@ Here's the recording of the interview shared over on YouTube:
 
 [Watch video on YouTube](https://www.youtube.com/embed/YjlVhpeiljI?embed_config=%7B%22enc%22:%22AXH1ezlhxAthuZveS09QgC1HOTemVaBQaB-yOIqR6Cjoz4FoFP76ycyFT94uxfcKRW17B8P4ovdRe-clfpgsT65FDXeZ-qzu0Gizng1CnQUV1tedRj8rav4nB9tY2q1gkz8UbN0o09ccsSWDNNw461eWLrqf7cm_2LdNif3mOKMUk_Ba%22%7D&enablejsapi=1&errorlinks=1&origin=https://www.karenchaudesigns.com&vl=1)
 
-![Monthly Recap: August 2026](/assets/images/monthly-recap-august-2026/img-11.jpg)
-
 ## Cookiecad filament
 
 Last but not least in recapping August, I now have a new promo to share with you!
@@ -173,8 +169,6 @@ BTW, they sent me a few spools of their filament -- stay tuned to see what I pri
 ## Targets for September
 
 (It's already a week into September as I'm writing this monthly recap blog post)
-
-![Monthly Recap: August 2026](/assets/images/monthly-recap-august-2026/img-12.jpg)
 
 My ducks will be featured for the next Virtual Wine & Paint event hosted by Asylum Life!
 

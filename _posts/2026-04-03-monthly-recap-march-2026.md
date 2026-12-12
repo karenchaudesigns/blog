@@ -4,7 +4,7 @@ title: "Monthly Recap: March 2026"
 date: 2026-04-03
 categories: [recap]
 tags: [monthly-recap, 3d-printing, updates]
-image: /assets/images/monthly-recap-march-2026/img-02.png
+image: /assets/images/monthly-recap-march-2026/cover.jpg
 description: "A snapshot of March and plans for April."
 ---
 A snapshot of March and plans for April.
@@ -32,8 +32,6 @@ Published 3 new ducks; gave Glizzy a makeover
 Reached milestone: 1k followers on MakerWorld
 
 ## Content & Community
-
-![Monthly Recap: March 2026](/assets/images/monthly-recap-march-2026/img-02.png)
 
 ### pezliz Presents: @KarenChauDesigns 
 Brought to you by @polymaker_3d | 3D Printing Tips, Tricks and Inspiration
@@ -70,8 +68,6 @@ Expect more U1 POV shots & Glizzy variations!
 
 ## New Designs & Releases
 
-![Monthly Recap: March 2026](/assets/images/monthly-recap-march-2026/img-05.jpg)
-
 ### Glizzy got a little makeover!
 
 Added mustard
@@ -87,8 +83,6 @@ New print profile available: Glizzy with a pin mounting slot!
 ### Leprechaun Duck
 
 [View details](https://www.karenchaudesigns.com/3d/baby-ducks-free-to-a-good-home/leprechaun-duck)
-
-![Monthly Recap: March 2026](/assets/images/monthly-recap-march-2026/img-07.jpg)
 
 ### Easter Bunny Duck Holding an Egg
 

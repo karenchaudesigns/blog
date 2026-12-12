@@ -4,7 +4,7 @@ title: "What to 3D Print in March"
 date: 2026-03-07
 categories: [roundup]
 tags: [3d-printing, seasonal, ideas]
-image: /assets/images/what-to-3d-print-in-march/img-02.png
+image: /assets/images/what-to-3d-print-in-march/cover.jpg
 description: "Celebrate Pi Day (3/14) and St. Patrick's Day (3/17) or get in the spirit of March Madness and the start of spring with these 3D printable designs!"
 ---
 ### Need some inspiration and 3D models to 3D print for March?
@@ -55,8 +55,6 @@ Shamrock Coin: [Download from MakerWorld](https://makerworld.com/en/models/12221
 
 Pot for Gold Coins: [Download from MakerWorld](https://makerworld.com/en/models/1221878-cauldron-pot-fits-makerchips-tealight-candle)
 
-![What to 3D Print in March](/assets/images/what-to-3d-print-in-march/img-07.png)
-
 Kawaii Shamrock Magnet
 
 [Watch demo](https://youtu.be/igbCU4eFhu8)
@@ -77,8 +75,6 @@ In 2024, I designed these models to be used as magnets, featuring March themes o
 
 ["March Magnets" models on Thangs](https://thangs.com/search/%22march%20magnets%22%20creator%3A%22karenchaudesigns%22?scope=thangs&view=compact-grid&affiliateCode=kcd)
 
-![What to 3D Print in March](/assets/images/what-to-3d-print-in-march/img-09.png)
-
 Basketball Magnet
 
 [Download from Thangs](https://than.gs/m/1026307?affiliateCode=kcd)
@@ -92,8 +88,6 @@ Feb 19 – March 20
 [Download from Thangs](https://than.gs/m/1047905?affiliateCode=kcd)
 
 [Watch demo](https://youtu.be/nEu921KlZXU)
-
-![What to 3D Print in March](/assets/images/what-to-3d-print-in-march/img-12.png)
 
 Aries Sign Magnet
 

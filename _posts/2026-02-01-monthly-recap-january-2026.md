@@ -4,7 +4,7 @@ title: "Monthly Recap: January 2026"
 date: 2026-02-01
 categories: [recap]
 tags: [monthly-recap, 3d-printing, updates]
-image: /assets/images/monthly-recap-january-2026/img-02.png
+image: /assets/images/monthly-recap-january-2026/cover.png
 description: "A quick look back at what I worked on, what I learned, and what’s coming next."
 ---
 A quick look back at what I worked on, what I learned, and what’s coming next.
@@ -26,12 +26,6 @@ A small but meaningful moment: In efforts to tackle my ever-growing collection o
 In the beginning of the month, I added print profiles to two of my 12 Days of Christmas duck models. I made the Santa duck into an ornament and the viral Snowduck into a charm for earrings and keychains.
 
 I also fulfilled two commenters' requests for modifications to my existing models. One was for a striped pony bead for making rainbow beads, and the other request was for a 58mm round badge which I also featured in my tutorial this month.
-
-![Monthly Recap: January 2026](/assets/images/monthly-recap-january-2026/img-02.png)
-
-![Monthly Recap: January 2026](/assets/images/monthly-recap-january-2026/img-03.png)
-
-![Monthly Recap: January 2026](/assets/images/monthly-recap-january-2026/img-05.png)
 
 After wrapping up those holiday designs and commenter requests, I decided I needed Chinese New Year (Lunar New Year) ducks, so I started with one holding red envelopes (lai see) -- there's a variation holding a larger red envelope, and another holding two smaller ones. I was hoping to get a few other CNY designs, but I got wrapped up with other priorities.
 

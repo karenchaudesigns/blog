@@ -45,6 +45,11 @@
             {% endfor %}
           </div>
         {% endif %}
+        {% if page.image %}
+          <figure class="kcd-article__cover-wrap">
+            <img class="kcd-article__cover" src="{{ page.image | relative_url }}" alt="{{ page.title | escape }}" />
+          </figure>
+        {% endif %}
       </header>
 
       <div class="kcd-prose">

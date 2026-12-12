@@ -33,20 +33,27 @@ title: Blog — Karen Chau Designs
 
     <section class="kcd-post-grid">
       {% for post in site.posts %}
-        <article class="kcd-post-card">
-          <div class="kcd-post-card__meta">
-            {% if post.categories.first %}
-              <span class="kcd-pill">{{ post.categories.first }}</span>
-            {% endif %}
-            {% unless post.show_date == false %}
-              <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
-            {% endunless %}
-          </div>
-          <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
-          {% if post.description %}
-            <p>{{ post.description }}</p>
+        <article class="kcd-post-card{% if post.image %} kcd-post-card--with-cover{% endif %}">
+          {% if post.image %}
+            <a class="kcd-post-card__cover-link" href="{{ post.url | relative_url }}">
+              <img class="kcd-post-card__cover" src="{{ post.image | relative_url }}" alt="{{ post.title | escape }}" loading="lazy" />
+            </a>
           {% endif %}
-          <a class="kcd-read-more" href="{{ post.url | relative_url }}">Read article &rarr;</a>
+          <div class="kcd-post-card__body">
+            <div class="kcd-post-card__meta">
+              {% if post.categories.first %}
+                <span class="kcd-pill">{{ post.categories.first }}</span>
+              {% endif %}
+              {% unless post.show_date == false %}
+                <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
+              {% endunless %}
+            </div>
+            <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+            {% if post.description %}
+              <p>{{ post.description }}</p>
+            {% endif %}
+            <a class="kcd-read-more" href="{{ post.url | relative_url }}">Read article &rarr;</a>
+          </div>
         </article>
       {% endfor %}
     </section>

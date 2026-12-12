@@ -4,7 +4,7 @@ title: "Monthly Recap: February 2026"
 date: 2026-03-06
 categories: [recap]
 tags: [monthly-recap, 3d-printing, updates]
-image: /assets/images/monthly-recap-february-2026/img-01.jpg
+image: /assets/images/monthly-recap-february-2026/cover.jpg
 description: "A quick look back at what I worked on, what I learned, and what’s coming next."
 ---
 ![Monthly Recap: February 2026](/assets/images/monthly-recap-february-2026/img-01.jpg)
@@ -35,8 +35,6 @@ A small but meaningful moment: You may have noticed certain businesses shutting 
 ![Monthly Recap: February 2026](/assets/images/monthly-recap-february-2026/img-03.png)
 
 ### [Cute Little Duck with Heart Eyes](https://www.karenchaudesigns.com/3d/baby-ducks-free-to-a-good-home/cute-little-duck-with-heart-eyes)
-
-![Monthly Recap: February 2026](/assets/images/monthly-recap-february-2026/img-04.png)
 
 ### [Vietnamese Horse Race Chess Board Game](https://www.karenchaudesigns.com/3d/vietnamese-horse-race-chess-board-game)
 

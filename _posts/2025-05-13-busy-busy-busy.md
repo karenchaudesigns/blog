@@ -4,7 +4,6 @@ title: "Busy, busy, busy"
 date: 2025-05-13
 categories: [personal]
 tags: [updates, 3d-printing]
-image: /assets/images/busy-busy-busy/img-02.jpg
 description: "✨Now on Patreon!"
 ---
 ## ✨Now on Patreon!
@@ -48,8 +47,6 @@ While I'm not into PC building and didn't particularly want to design such a spe
 I thought it would be neat to design it in a way for others to design their own IO shields easily within Bambu Studio, so I designed a base model for the blank plate and models to be treated as negative parts for the ports. Users can easily configure the ports to fit their needs all within the slicing software, without having to use CAD software.
 
 Check out my template and [design your own IO shields](https://makerworld.com/en/models/1249558-design-your-own-io-shield-motherboard-backplate#profileId-1271821) (i.e. motherboard backplates)!
-
-![Busy, busy, busy](/assets/images/busy-busy-busy/img-02.jpg)
 
 ### 3D modeling contest
 

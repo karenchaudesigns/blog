@@ -4,7 +4,7 @@ title: "Monthly Recap: April 2026"
 date: 2026-05-07
 categories: [recap]
 tags: [monthly-recap, 3d-printing, updates]
-image: /assets/images/monthly-recap-april-2026/img-02.png
+image: /assets/images/monthly-recap-april-2026/cover.png
 description: "A snapshot of April and a look into May."
 ---
 A snapshot of April and a look into May.
@@ -20,8 +20,6 @@ Designs for collabs
 Read on to see how April panned out and what's coming in May!
 
 ## April Highlights: RMRRF 2026, organization project, designer collab
-
-![Monthly Recap: April 2026](/assets/images/monthly-recap-april-2026/img-02.png)
 
 ### RMRRF 2026
 
@@ -43,8 +41,6 @@ People were even asking me for additional MakerChips for their friends and also 
 
 I kept my Snapmaker U1 pretty busy once I decided on this MakerChip design with the ducks.
 
-![Monthly Recap: April 2026](/assets/images/monthly-recap-april-2026/img-03.jpg)
-
 ### MakerChip with Duck cutout
 
 [View details](https://www.karenchaudesigns.com/3d/makerchips)
@@ -54,8 +50,6 @@ I also made kawaii mountain pins to hand out at the Rocky Mountain Rep Rap Festi
 RMRRF 2024 was the first 3D printing convention I attended, and I had made the initial mountain pins where I used super glue to attach the pins.
 
 This year, I enhanced my mountain pin design with my [glueless pin mounting slot](https://www.karenchaudesigns.com/3d/glueless-pin-mounting-slot-design-your-own-glueless-pin-button-badge), so I was able to assemble these pins so much faster and less messily, with the added benefit of them being so much sturdier than the ones I made 2 years ago!
-
-![Monthly Recap: April 2026](/assets/images/monthly-recap-april-2026/img-04.png)
 
 As I was preparing to print all these things to bring to RMRRF, I took a side quest (read: procrastinated)
 

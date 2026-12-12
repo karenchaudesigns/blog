@@ -4,7 +4,7 @@ title: "Time (for a) change"
 date: 2025-03-10
 categories: [personal]
 tags: [updates, life]
-image: /assets/images/time-for-a-change/img-06.gif
+image: /assets/images/time-for-a-change/cover.jpg
 description: "🕑💇🏻‍♀️🪴🔃"
 ---
 ## 🕑💇🏻‍♀️🪴🔃
@@ -34,8 +34,6 @@ I'm working on updating my cover images for my 3D models on MakerWorld.
 I'm trying to provide GIFs for my models to make it easier for users to understand different aspects of my models at a glance.
 
 Here are two new GIF cover images I've created using existing footage from my YT shorts.
-
-![Time (for a) change](/assets/images/time-for-a-change/img-06.gif)
 
 [Kawaii Bunny Magnet](https://makerworld.com/en/models/589876-kawaii-bunny-w-optional-magnet-hole#profileId-511350)
 

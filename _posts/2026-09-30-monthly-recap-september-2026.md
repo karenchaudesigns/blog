@@ -4,7 +4,7 @@ title: "Monthly Recap: September 2026"
 date: 2026-09-30
 categories: [recap]
 tags: [monthly-recap, 3d-printing, updates]
-image: /assets/images/monthly-recap-september-2026/img-01.jpg
+image: /assets/images/monthly-recap-september-2026/cover.jpg
 description: "In the Monthly Recap: August 2026 post, these were my plans for September:"
 ---
 ![Monthly Recap: September 2026](/assets/images/monthly-recap-september-2026/img-01.jpg)
@@ -100,15 +100,11 @@ Trending on the Printables Store!
 
 [Download from Cults3D](https://cults3d.com/:4880019)
 
-![Monthly Recap: September 2026](/assets/images/monthly-recap-september-2026/img-08.jpg)
-
 ⭐ New 3D Model
 
 ### Wish the Birthday Cake Duck
 
 [Download from MakerWorld](https://makerworld.com/en/models/3272998-wish-the-birthday-cake-duck)
-
-![Monthly Recap: September 2026](/assets/images/monthly-recap-september-2026/img-09.jpg)
 
 ⭐ New Print Profile
 
