@@ -7,8 +7,6 @@ tags: [updates, 3d-printing]
 image: /assets/images/busy-busy-busy/cover.jpg
 description: "✨Now on Patreon!"
 ---
-## ✨Now on Patreon!
-
 Want to see more frequent updates than these blog posts?
 
 Have questions or comments on my projects?
@@ -18,6 +16,12 @@ Head over to [join my Patreon for free](https://www.patreon.com/KarenChauDesigns
 ## ✨New 3D models
 
 Not counting the handful of "new" models I ported over from other sites, I've added 10.5* completely new models to [my MakerWorld page](https://makerworld.com/@KCD3D)!
+
+<div class="kcd-gallery">
+  <img src="/assets/images/busy-busy-busy/img-01.jpg" alt="Busy, busy, busy" loading="lazy" />
+  <img src="/assets/images/busy-busy-busy/img-02.jpg" alt="Busy, busy, busy" loading="lazy" />
+  <img src="/assets/images/busy-busy-busy/img-03.jpg" alt="Busy, busy, busy" loading="lazy" />
+</div>
 
 *Let's talk about the model that's only getting half credit as a new model
 
@@ -29,7 +33,7 @@ But now, it's available in time for the 2025 3D printing events, like Rocky Moun
 
 [Download and 3D print your own](https://makerworld.com/collections/6411064) MakerChips and this box and insert to hold them all! Each box fits about 50 chips.
 
-[Watch video on YouTube](https://www.youtube.com/embed/PEhX6Wm0XR4?embed_config=%7B%22enc%22:%22AXH1ezl2uFbSlrMeydl04PP4TE67N31JWVi6lj8dx2xXRRUeDBLKJmFiSa7-czNrDlXDs2FfBvC9ll4Urpqb8JJlccbPemLmaLuCezae_imkEoIsEsspFcVsQlu_YhbP0WD2hx1Ehyy18LelcG6TKNyrgP9nssPg4b9qlImkQXoltcMkYWa5ZOme8Xz6tvB811_Vxp79Wy_R_Bc5L1PkEzuVgyo2v_Tbh58qkxOatWDhHo2zv_jibe-jOJyZyEsAFrO2B2eeU8iyrBCHcOl4JdXzqizmBBVo1o1O0d8p4PJEYqoRcq1IoWIlHcOz1SLycVvIMxQBO7qDKD15bc5PPfNL202oR0atqOk4eW7Bq-BOn7MBChlmNguDxkwoA2Yu-iq7a9LiQN5xJiv2gQ%3D%3D%22%7D&enablejsapi=1&errorlinks=1&origin=https://www.karenchaudesigns.com&vl=1)
+<div class="kcd-video"><iframe src="https://www.youtube.com/embed/PEhX6Wm0XR4" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
 3D prints for making friendship bracelets!
 
@@ -38,6 +42,8 @@ Something that I felt I needed to design was a pair of tweezers to use with my 3
 I went through a handful of prototypes to get the right sizing and tension option that I think works best for crafting with pony beads. I shared both my preferred option with "soft tension" and included a "firm tension" option in case that is preferred for some.
 
 Download and 3D print my [tweezers](https://makerworld.com/en/models/1345204-craft-tweezers-great-for-crafting-w-pony-beads#profileId-1415918) to use with my [pony beads and friendship bracelet making tools](https://makerworld.com/en/collections/3116354-make-beaded-friendship-bracelets)!
+
+![Busy, busy, busy](/assets/images/busy-busy-busy/img-04.jpg)
 
 ### 3D printable IO shields
 
@@ -49,6 +55,8 @@ I thought it would be neat to design it in a way for others to design their own 
 
 Check out my template and [design your own IO shields](https://makerworld.com/en/models/1249558-design-your-own-io-shield-motherboard-backplate#profileId-1271821) (i.e. motherboard backplates)!
 
+![Busy, busy, busy](/assets/images/busy-busy-busy/img-05.jpg)
+
 ### 3D modeling contest
 
 I participated in [the first Pumpkin Jam](https://bsky.app/profile/carlthepumpkinman.bsky.social/post/3lo7wiiupas22), a two-day 3D modeling event contest hosted by [@CarlThePumpkinMan](https://bsky.app/profile/carlthepumpkinman.bsky.social)
@@ -57,7 +65,7 @@ For my submission, I designed a blank coin and created a template for people to 
 
 Check out [Carl's video](https://youtu.be/4i_7wCGuWAc?si=qRZro3FX6_sMolcs) to see the full review and results of the contest (or jump to where he mentions mine at [5:28](https://youtu.be/4i_7wCGuWAc?si=TNPb2fUJi0oDjoAa&t=328))
 
-[Watch video on YouTube](https://www.youtube.com/embed/Lms3z3I81xQ?embed_config=%7B%22enc%22:%22AXH1ezl8cYyC-TCjNW_Rie5cEbHdqclH_9tthziq53MY01NwX4aWa_AvXjrKdjcytqQplmd5rD_PNiepZVsHqp8W3yWG_krrmzGnmbc3ynUNDev99Pt_rva3UGAuHx9w8Z2WG1CnXgIiWeZ3FZOcpxQzNk2GGOHPU467e-MqS_HQ0J5GVM3TxECKuHMyKHag138tGOc-Fui0rkUa2jIbH_dj7uoUHnoZ9Y0ve6iBESgrZF3T0fY4FfpBp007Mxb4BsYwAsq0z4MoFO3nzC2U-C-E89gSn6u_xWR6hlARFmIq-F2WmBOKiMq98zbRXl2S4nve1rqps4jAbW9Bus0zFMKGNzsVnbubCf-3i3KDwJPNiYT2XfYvnnePY37cJNromHTdtgqHqUdEMM4NtQ%3D%3D%22%7D&enablejsapi=1&errorlinks=1&origin=https://www.karenchaudesigns.com&vl=1)
+<div class="kcd-video"><iframe src="https://www.youtube.com/embed/Lms3z3I81xQ" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
 ### 3D models for Easter and more!
 
@@ -65,11 +73,9 @@ I also added models for the recent holidays in March and April.
 
 Check them out in the respective collections:
 
-[Easter](https://makerworld.com/en/collections/5761976-easter)
-
-[St Patrick's Day](https://makerworld.com/collections/5481116)
-
-[Pi Day](https://makerworld.com/collections/5414830)
+- [Easter](https://makerworld.com/en/collections/5761976-easter)
+- [St Patrick's Day](https://makerworld.com/collections/5481116)
+- [Pi Day](https://makerworld.com/collections/5414830)
 
 Now I'm up to 62 published models on MakerWorld!
 

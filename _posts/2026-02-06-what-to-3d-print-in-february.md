@@ -5,21 +5,27 @@ date: 2026-02-06
 categories: [roundup]
 tags: [3d-printing, seasonal, ideas]
 image: /assets/images/what-to-3d-print-in-february/cover.jpg
-description: "Celebrate Valentine's Day and Lunar New Year with these 3D printable designs!"
+description: "Need some inspiration and 3D models to 3D print for February?"
 ---
-### Need some inspiration and 3D models to 3D print for February?
-
 Celebrate Valentine's Day and Lunar New Year with these 3D printable designs!
 
 ## Gifts and decor ideas for Valentine's Day
 
 ### Celebrate on February 14th with these 3D printable designs!
 
-![What to 3D Print in February](/assets/images/what-to-3d-print-in-february/img-02.png)
+<div class="kcd-gallery">
+  <img src="/assets/images/what-to-3d-print-in-february/img-01.jpg" alt="What to 3D Print in February" loading="lazy" />
+  <img src="/assets/images/what-to-3d-print-in-february/img-02.jpg" alt="What to 3D Print in February" loading="lazy" />
+  <img src="/assets/images/what-to-3d-print-in-february/img-03.jpg" alt="What to 3D Print in February" loading="lazy" />
+</div>
+
+![What to 3D Print in February](/assets/images/what-to-3d-print-in-february/img-04.jpg)
 
 ## Valentine's Day Heart-Shaped Boxes, Candy Cups & Chocolates
 
 [View details](https://www.karenchaudesigns.com/3d/120)
+
+![What to 3D Print in February](/assets/images/what-to-3d-print-in-february/img-05.jpg)
 
 ## Cute Little Duck Holding a Heart
 
@@ -27,13 +33,15 @@ This tiny duck is ready for Valentine's Day and all the times in the year when y
 
 [View details](https://www.karenchaudesigns.com/3d/baby-ducks-free-to-a-good-home/cute-little-duck-holding-a-heart)
 
-![What to 3D Print in February](/assets/images/what-to-3d-print-in-february/img-04.png)
+![What to 3D Print in February](/assets/images/what-to-3d-print-in-february/img-06.jpg)
 
 ## Cute Little Duck with Heart Eyes
 
 Be its valentine! 😍
 
 [View details](https://www.karenchaudesigns.com/3d/baby-ducks-free-to-a-good-home/cute-little-duck-with-heart-eyes)
+
+![What to 3D Print in February](/assets/images/what-to-3d-print-in-february/img-07.jpg)
 
 ## 3D Print Your Own Personalized Valentine's Day Coupons & Gift Box!
 
@@ -45,11 +53,15 @@ Coupons: [MAKERWORLD](https://makerworld.com/en/models/1102845-valentine-s-day-h
 
 ### Here are things you can 3D print to celebrate Lunar New Year (Year of the Horse - February 17th, 2026)
 
+![What to 3D Print in February](/assets/images/what-to-3d-print-in-february/img-08.jpg)
+
 ## Cute Little Ducks with Red Envelopes
 
 Happy Lunar New Year! Gong Hei Fat Choy! 🧧
 
 [View details](https://www.karenchaudesigns.com/3d/baby-ducks-free-to-a-good-home/cute-little-duck-with-red-envelopes)
+
+![What to 3D Print in February](/assets/images/what-to-3d-print-in-february/img-09.jpg)
 
 ## Vietnamese Horse Race Chess Board Game
 
@@ -63,13 +75,10 @@ Thank you for supporting my work — whether you made a purchase, left a comment
 
 If you’d like updates as things release, you can:
 
-[Join my Discord server](https://discord.gg/pZBnvghgUk) to receive notifications of announcements (and chat!)
-
-[Subscribe on YouTube](https://www.youtube.com/@karenchaudesigns) for videos and shorts
-
-Follow on [MakerWorld](https://makerworld.com/en/@KCD3D), [Printables](https://www.printables.com/@karenchaudesigns), [Thangs](https://thangs.com/designer/karenchaudesigns?affiliateCode=kcd), and [Cults3D](https://cults3d.com/en/users/karenchaudesigns/3d-models) for 3D model releases (and occasionally on [Ko-fi](https://ko-fi.com/kcd/shop))
-
-Check back on the [home page](https://www.karenchaudesigns.com) in the New & Featured section on the website
+- [Join my Discord server](https://discord.gg/pZBnvghgUk) to receive notifications of announcements (and chat!)
+- [Subscribe on YouTube](https://www.youtube.com/@karenchaudesigns) for videos and shorts
+- Follow on [MakerWorld](https://makerworld.com/en/@KCD3D), [Printables](https://www.printables.com/@karenchaudesigns), [Thangs](https://thangs.com/designer/karenchaudesigns?affiliateCode=kcd), and [Cults3D](https://cults3d.com/en/users/karenchaudesigns/3d-models) for 3D model releases (and occasionally on [Ko-fi](https://ko-fi.com/kcd/shop))
+- Check back on the [home page](https://www.karenchaudesigns.com) in the New & Featured section on the website
 
 Stay tuned for more blog posts!
 

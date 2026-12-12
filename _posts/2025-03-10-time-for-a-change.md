@@ -7,17 +7,19 @@ tags: [updates, life]
 image: /assets/images/time-for-a-change/cover.jpg
 description: "🕑💇🏻‍♀️🪴🔃"
 ---
-## 🕑💇🏻‍♀️🪴🔃
+![Time (for a) change](/assets/images/time-for-a-change/img-01.jpg)
 
 Daylight Savings weekend!
 
 Along with the time change, it turned out to be a great weekend to freshen myself up with a haircut and revive my fiddle leaf fig with some much-needed care.
 
-[Watch video on YouTube](https://www.youtube.com/embed/Jk6Y2JLAmcA?embed_config=%7B%22enc%22:%22AXH1eznh87qroLuq5sEYm2AzZUoX8wovQ1sY5Pdp6QFeHMgnMQtGRh73XgNUmIkmEsflQLOm6B2KUo3jmQ1B8ZJm-YSSrBpJDI8N3ccQA8ytAyzGM_FFRnEHBBcbYSKOtNHfedzvJVZWchpHz_uVmEnerzdTfW6JZEO0OsFI7XS67Zj0SutF00Hm4sAcUtsZHAcK5quFYKOC8jWp7dOgu-jtSu94xAwVnt2v1ZXX10Idqs0FX0CRD7h1A3p1JMmG0SjB9oZTix6N3oQuQO9zwRiHUOHabkcjjY0Ukt-6U9ImbmPLABo0VKAJ7VbOun-CSfoAGQRw0gIo-efVRJTb0-myc0BsfHokWfEjJxDgXjyZnvd-x-XN-w4c2V9DfCaAb0uA-A_l6vrih20--g%3D%3D%22%7D&enablejsapi=1&errorlinks=1&origin=https://www.karenchaudesigns.com&vl=1)
+<div class="kcd-video"><iframe src="https://www.youtube.com/embed/Jk6Y2JLAmcA" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
 [Watch YT short](https://youtu.be/Jk6Y2JLAmcA?si=TvyCcjKPzvV2AaQO)
 
 ## ✨New milestone reached on MakerWorld: 200 followers!
+
+![Time (for a) change](/assets/images/time-for-a-change/img-02.gif)
 
 The next milestone I'm aiming for is reaching 50 models, which will happen soon!
 
@@ -35,7 +37,11 @@ I'm trying to provide GIFs for my models to make it easier for users to understa
 
 Here are two new GIF cover images I've created using existing footage from my YT shorts.
 
+![Time (for a) change](/assets/images/time-for-a-change/img-03.gif)
+
 [Kawaii Bunny Magnet](https://makerworld.com/en/models/589876-kawaii-bunny-w-optional-magnet-hole#profileId-511350)
+
+![Time (for a) change](/assets/images/time-for-a-change/img-04.gif)
 
 [π Pi Day Pie Slice Magnets](https://makerworld.com/en/models/589923-p-pi-day-pie-slice-magnets-march-magnets#profileId-511394)
 

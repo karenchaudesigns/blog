@@ -5,19 +5,15 @@ date: 2026-07-04
 categories: [recap]
 tags: [monthly-recap, 3d-printing, updates]
 image: /assets/images/monthly-recap-june-2026/cover.jpg
-description: "In the Monthly Recap: May 2026 post, these were my plans for June:"
+description: "A snapshot of June and a look into July."
 ---
-### A snapshot of June and a look into July.
-
 In the [Monthly Recap: May 2026](/2026/06/01/monthly-recap-may-2026/) post, these were my plans for June:
 
 In June, I am engaging more with the 3D printing community
 
-MRRF 2026: Midwest Rep Rap Festival in Goshen, Indiana
-
-Twitch streams: One of my Twitch goals for the month is to decide on a stream schedule for my core streams to be able to give viewers advanced notice.
-
-Virtual Wine and Paint event
+- MRRF 2026: Midwest Rep Rap Festival in Goshen, Indiana
+- Twitch streams: One of my Twitch goals for the month is to decide on a stream schedule for my core streams to be able to give viewers advanced notice.
+- Virtual Wine and Paint event
 
 Read on to see how June panned out and what's coming in July!
 
@@ -37,7 +33,14 @@ Overall, it was a wonderful weekend of makers meeting and mingling!
 
 [Take a quick peek at my table at MRRF](https://youtube.com/shorts/TR5qS8iJEvg?feature=share)
 
-![Monthly Recap: June 2026](/assets/images/monthly-recap-june-2026/img-02.jpg)
+<div class="kcd-gallery">
+  <img src="/assets/images/monthly-recap-june-2026/img-01.jpg" alt="Monthly Recap: June 2026" loading="lazy" />
+  <img src="/assets/images/monthly-recap-june-2026/img-02.jpg" alt="Monthly Recap: June 2026" loading="lazy" />
+  <img src="/assets/images/monthly-recap-june-2026/img-03.jpg" alt="Monthly Recap: June 2026" loading="lazy" />
+  <img src="/assets/images/monthly-recap-june-2026/img-04.jpg" alt="Monthly Recap: June 2026" loading="lazy" />
+</div>
+
+![Monthly Recap: June 2026](/assets/images/monthly-recap-june-2026/img-05.jpg)
 
 [Follow KarenChauDesigns on Twitch!](https://www.twitch.tv/karenchaudesigns)
 
@@ -65,7 +68,14 @@ You can find links to the 3D models for the new summer ducks listed on the [duck
 
 Having people in chat to bounce ideas off of and get feedback while I sculpted these in Nomad Sculpt was both helpful and fun. I'll be doing more sculpting streams in the future for more seasonal and themed ducks as well as other organic shaped models -- join us!
 
-![Monthly Recap: June 2026](/assets/images/monthly-recap-june-2026/img-03.jpg)
+<div class="kcd-gallery">
+  <img src="/assets/images/monthly-recap-june-2026/img-06.jpg" alt="Monthly Recap: June 2026" loading="lazy" />
+  <img src="/assets/images/monthly-recap-june-2026/img-07.jpg" alt="Monthly Recap: June 2026" loading="lazy" />
+  <img src="/assets/images/monthly-recap-june-2026/img-08.jpg" alt="Monthly Recap: June 2026" loading="lazy" />
+  <img src="/assets/images/monthly-recap-june-2026/img-09.jpg" alt="Monthly Recap: June 2026" loading="lazy" />
+</div>
+
+![Monthly Recap: June 2026](/assets/images/monthly-recap-june-2026/img-10.jpg)
 
 ## Painting 3D prints
 
@@ -81,11 +91,9 @@ I'm still aiming to stream several times per week with a variety of stream forma
 
 Stay connected!
 
-[Join the Discord](https://discord.gg/pZBnvghgUk) and go to the #roles channel to assign yourself the Stream Watchers role to get notifications.
-
-Take part in discussions on and off stream in the #stream-chat channel.
-
-NEW! Check out Makers on Stream and follow me there for notifications: [https://makersonstream.app/creators/karenchaudesigns](https://makersonstream.app/creators/karenchaudesigns) -- thanks to [@TechJeeper](https://x.com/TechJeeper/status/2072688735557165190?s=20) for creating this for the community!
+- [Join the Discord](https://discord.gg/pZBnvghgUk) and go to the #roles channel to assign yourself the Stream Watchers role to get notifications.
+- Take part in discussions on and off stream in the #stream-chat channel.
+- NEW! Check out Makers on Stream and follow me there for notifications: [https://makersonstream.app/creators/karenchaudesigns](https://makersonstream.app/creators/karenchaudesigns) -- thanks to [@TechJeeper](https://x.com/TechJeeper/status/2072688735557165190?s=20) for creating this for the community!
 
 ### 3D models for design contests
 
@@ -97,13 +105,10 @@ Thank you for supporting my work — whether you're cheering on [Twitch](https:/
 
 If you’d like updates as things release, you can:
 
-[Join my Discord server](https://discord.gg/pZBnvghgUk) to receive notifications of announcements (and chat!)
-
-[Subscribe on YouTube](https://www.youtube.com/@karenchaudesigns) for videos and shorts
-
-Follow on [MakerWorld](https://makerworld.com/en/@KCD3D), [Printables](https://www.printables.com/@karenchaudesigns), [Thangs](https://thangs.com/designer/karenchaudesigns?affiliateCode=kcd), and [Cults3D](https://cults3d.com/en/users/karenchaudesigns/3d-models) for 3D model releases (and occasionally on [Ko-fi](https://ko-fi.com/kcd/shop))
-
-Check back on the [home page](https://www.karenchaudesigns.com) in the New & Featured section on the website
+- [Join my Discord server](https://discord.gg/pZBnvghgUk) to receive notifications of announcements (and chat!)
+- [Subscribe on YouTube](https://www.youtube.com/@karenchaudesigns) for videos and shorts
+- Follow on [MakerWorld](https://makerworld.com/en/@KCD3D), [Printables](https://www.printables.com/@karenchaudesigns), [Thangs](https://thangs.com/designer/karenchaudesigns?affiliateCode=kcd), and [Cults3D](https://cults3d.com/en/users/karenchaudesigns/3d-models) for 3D model releases (and occasionally on [Ko-fi](https://ko-fi.com/kcd/shop))
+- Check back on the [home page](https://www.karenchaudesigns.com) in the New & Featured section on the website
 
 Stay tuned for more blog posts!
 

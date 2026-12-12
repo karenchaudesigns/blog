@@ -29,11 +29,20 @@ title: Blog — Karen Chau Designs
     <section class="kcd-hero">
       <h1>Blog &amp; Studio Notes</h1>
       <p>3D printing tutorials, behind-the-scenes duck sculpting devlogs, and crafting guides.</p>
+      <div class="kcd-filter-bar" role="tablist" aria-label="Filter posts by category">
+        <button class="kcd-filter-btn is-active" data-filter="all" type="button">All</button>
+        <button class="kcd-filter-btn" data-filter="recap" type="button">Recap</button>
+        <button class="kcd-filter-btn" data-filter="roundup" type="button">Roundup</button>
+        <button class="kcd-filter-btn" data-filter="tutorial" type="button">Tutorial</button>
+        <button class="kcd-filter-btn" data-filter="devlog" type="button">Devlog</button>
+        <button class="kcd-filter-btn" data-filter="personal" type="button">Personal</button>
+        <button class="kcd-filter-btn" data-filter="community" type="button">Community</button>
+      </div>
     </section>
 
     <section class="kcd-post-grid">
       {% for post in site.posts %}
-        <article class="kcd-post-card{% if post.image %} kcd-post-card--with-cover{% endif %}">
+        <article class="kcd-post-card{% if post.image %} kcd-post-card--with-cover{% endif %}" data-category="{{ post.categories.first | downcase }}">
           {% if post.image %}
             <a class="kcd-post-card__cover-link" href="{{ post.url | relative_url }}">
               <img class="kcd-post-card__cover" src="{{ post.image | relative_url }}" alt="{{ post.title | escape }}" loading="lazy" />
@@ -58,5 +67,22 @@ title: Blog — Karen Chau Designs
       {% endfor %}
     </section>
   </main>
+  <script>
+    (function () {
+      var btns = document.querySelectorAll('.kcd-filter-btn');
+      var cards = document.querySelectorAll('.kcd-post-card');
+      btns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var filter = btn.getAttribute('data-filter');
+          btns.forEach(function (b) { b.classList.remove('is-active'); });
+          btn.classList.add('is-active');
+          cards.forEach(function (card) {
+            var cat = card.getAttribute('data-category');
+            card.style.display = (filter === 'all' || cat === filter) ? '' : 'none';
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

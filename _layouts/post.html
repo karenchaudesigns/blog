@@ -6,6 +6,16 @@
   <title>{{ page.title }} — Karen Chau Designs</title>
   {% if page.description %}
     <meta name="description" content="{{ page.description | escape }}" />
+    <meta property="og:description" content="{{ page.description | escape }}" />
+  {% endif %}
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="{{ page.title | escape }} — Karen Chau Designs" />
+  <meta property="og:url" content="{{ page.url | absolute_url }}" />
+  {% if page.image %}
+    <meta property="og:image" content="{{ page.image | absolute_url }}" />
+    <meta name="twitter:card" content="summary_large_image" />
+  {% else %}
+    <meta name="twitter:card" content="summary" />
   {% endif %}
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -56,6 +66,23 @@
         {{ content }}
       </div>
     </article>
+
+    {% if page.previous.url or page.next.url %}
+      <nav class="kcd-post-nav" aria-label="Post navigation">
+        <div class="kcd-post-nav__item kcd-post-nav__item--prev">
+          {% if page.previous.url %}
+            <span class="kcd-post-nav__label">&larr; Older Post</span>
+            <a href="{{ page.previous.url | relative_url }}">{{ page.previous.title }}</a>
+          {% endif %}
+        </div>
+        <div class="kcd-post-nav__item kcd-post-nav__item--next">
+          {% if page.next.url %}
+            <span class="kcd-post-nav__label">Newer Post &rarr;</span>
+            <a href="{{ page.next.url | relative_url }}">{{ page.next.title }}</a>
+          {% endif %}
+        </div>
+      </nav>
+    {% endif %}
   </main>
 </body>
 </html>

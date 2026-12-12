@@ -7,19 +7,17 @@ tags: [monthly-recap, 3d-printing, updates]
 image: /assets/images/monthly-recap-april-2026/cover.jpg
 description: "A snapshot of April and a look into May."
 ---
-A snapshot of April and a look into May.
-
 In the [Monthly Recap: March 2026](/2026/04/03/monthly-recap-march-2026/) post, these were my plans for April:
 
-RMRRF 2026: Making pins and MakerChips to share at the event
-
-[Snapmaker U1 3D printer](https://snapmaker-us.myshopify.com?ref=karen_chau): Testing and refining print settings for my models; try out Full Spectrum for extra colorful prints (use promo code karen_chau for 5% off at Snapmaker)
-
-Designs for collabs
+- RMRRF 2026: Making pins and MakerChips to share at the event
+- [Snapmaker U1 3D printer](https://snapmaker-us.myshopify.com?ref=karen_chau): Testing and refining print settings for my models; try out Full Spectrum for extra colorful prints (use promo code karen_chau for 5% off at Snapmaker)
+- Designs for collabs
 
 Read on to see how April panned out and what's coming in May!
 
 ## April Highlights: RMRRF 2026, organization project, designer collab
+
+![Monthly Recap: April 2026](/assets/images/monthly-recap-april-2026/img-01.jpg)
 
 ### RMRRF 2026
 
@@ -29,7 +27,7 @@ It was an awesome event with cool projects to see!
 
 I loved meeting people in the 3D printing community in person -- I even met people who have printed my designs!
 
-[Watch video on YouTube](https://www.youtube.com/embed/ODT0deDvtCw?embed_config=%7B%22enc%22:%22AXH1ezkUejoLx92rJXBSl2EGLgS3H0bpjGCaxiN2lxxMExiPexOhytLqH868CDIKb9v6-_diR38WcxuUdegrJO93vz-VTcawatG60nvFOJzI1FJaVcrgp0oRIPgLnUybFa3Q6wdMR7qTjRic-lDetfQb-lAHcoHlPEmo3VNQdW4K3RKs%22%7D&enablejsapi=1&errorlinks=1&origin=https://www.karenchaudesigns.com&vl=1)
+<div class="kcd-video"><iframe src="https://www.youtube.com/embed/ODT0deDvtCw" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
 I wanted to design a more unique MakerChip to bring to RMRRF
 
@@ -41,6 +39,8 @@ People were even asking me for additional MakerChips for their friends and also 
 
 I kept my Snapmaker U1 pretty busy once I decided on this MakerChip design with the ducks.
 
+![Monthly Recap: April 2026](/assets/images/monthly-recap-april-2026/img-02.jpg)
+
 ### MakerChip with Duck cutout
 
 [View details](https://www.karenchaudesigns.com/3d/makerchips)
@@ -51,6 +51,8 @@ RMRRF 2024 was the first 3D printing convention I attended, and I had made the i
 
 This year, I enhanced my mountain pin design with my [glueless pin mounting slot](https://www.karenchaudesigns.com/3d/glueless-pin-mounting-slot-design-your-own-glueless-pin-button-badge), so I was able to assemble these pins so much faster and less messily, with the added benefit of them being so much sturdier than the ones I made 2 years ago!
 
+![Monthly Recap: April 2026](/assets/images/monthly-recap-april-2026/img-03.jpg)
+
 As I was preparing to print all these things to bring to RMRRF, I took a side quest (read: procrastinated)
 
 I wanted to prioritize finishing a project I started about a year ago -- organizing my markers and pens.
@@ -58,6 +60,8 @@ I wanted to prioritize finishing a project I started about a year ago -- organiz
 Thanks to the RMRRF prep procrastination paired with my new model publishing targets, I was able to publish models for several configurations of my modular and stackable marker & pen organizer design.
 
 I love how tidy and colorful my shelf looks, and it's so easy to access all my markers and pens now!
+
+![Monthly Recap: April 2026](/assets/images/monthly-recap-april-2026/img-04.jpg)
 
 ### Marker and Pen Organizers
 
@@ -67,11 +71,15 @@ If you visited Bearded Printer's booth at RMRRF, you may have noticed a duck wit
 
 I designed that duck for the collab! The other animals are by Built Over Bot. This collab turned out so cute!
 
+![Monthly Recap: April 2026](/assets/images/monthly-recap-april-2026/img-05.jpg)
+
 I also designed a stand so you can have a carousel duck on its own.
 
 I designed these carousel ducks with optional saddles, underbelly and legs, so you can choose your configuration.
 
 The underbelly and legs print separately, so no supports are needed, but a little glue is needed to attach the legs (and optionally to attach the underbelly).
+
+![Monthly Recap: April 2026](/assets/images/monthly-recap-april-2026/img-06.jpg)
 
 ### Carousel Duck
 
@@ -79,13 +87,15 @@ The underbelly and legs print separately, so no supports are needed, but a littl
 
 Some more things I posted in April
 
+![Monthly Recap: April 2026](/assets/images/monthly-recap-april-2026/img-07.jpg)
+
 ### What to 3D Print in April
 
 [Read more](/2026/04/07/what-to-3d-print-in-april/)
 
-[Watch video on YouTube](https://www.youtube.com/embed/T6p51On39Mg?embed_config=%7B%22enc%22:%22AXH1ezltYpjVf1Y21nBxjuJA3jgK_tPF2LNVbUHEz3Q2fI1wcK5bkIDAcyWcurI19TGShs45z2ForQodCEKc-qu6lfSD3lK_AFdicKGgrFBvJ87Lj_BIW5iP2iF_iSwJSMrATg2qMBGH18bCUlE8IC570PYfBDQ8YGhwLOo8S5mP7a6q%22%7D&enablejsapi=1&errorlinks=1&origin=https://www.karenchaudesigns.com&vl=1)
+<div class="kcd-video"><iframe src="https://www.youtube.com/embed/T6p51On39Mg" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
-[Watch video on YouTube](https://www.youtube.com/embed/dMhGeplWtoU?embed_config=%7B%22enc%22:%22AXH1ezlFZkRpOs29PskIS7kKc7uAV0G7tAKoRDTEW0aDcRnMF2B3Von6B7PLCgPyy-PEw1_G6ChVsvW_E8LZudntfcP0EmP1jvaS_Q-GQMYY_A0aaiVaEOA2YOdN2PX52CNsUcVwgJ4j0seD8KJ1ILF6Gpb0aw9GHv621Tc4p4EpXPlx%22%7D&enablejsapi=1&errorlinks=1&origin=https://www.karenchaudesigns.com&vl=1)
+<div class="kcd-video"><iframe src="https://www.youtube.com/embed/dMhGeplWtoU" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
 ## Looking Ahead to May
 
@@ -105,13 +115,10 @@ Thank you for supporting my work — whether you made a purchase, left a comment
 
 If you’d like updates as things release, you can:
 
-[Join my Discord server](https://discord.gg/pZBnvghgUk) to receive notifications of announcements (and chat!)
-
-[Subscribe on YouTube](https://www.youtube.com/@karenchaudesigns) for videos and shorts
-
-Follow on [MakerWorld](https://makerworld.com/en/@KCD3D), [Printables](https://www.printables.com/@karenchaudesigns), [Thangs](https://thangs.com/designer/karenchaudesigns?affiliateCode=kcd), and [Cults3D](https://cults3d.com/en/users/karenchaudesigns/3d-models) for 3D model releases (and occasionally on [Ko-fi](https://ko-fi.com/kcd/shop))
-
-Check back on the [home page](https://www.karenchaudesigns.com) in the New & Featured section on the website
+- [Join my Discord server](https://discord.gg/pZBnvghgUk) to receive notifications of announcements (and chat!)
+- [Subscribe on YouTube](https://www.youtube.com/@karenchaudesigns) for videos and shorts
+- Follow on [MakerWorld](https://makerworld.com/en/@KCD3D), [Printables](https://www.printables.com/@karenchaudesigns), [Thangs](https://thangs.com/designer/karenchaudesigns?affiliateCode=kcd), and [Cults3D](https://cults3d.com/en/users/karenchaudesigns/3d-models) for 3D model releases (and occasionally on [Ko-fi](https://ko-fi.com/kcd/shop))
+- Check back on the [home page](https://www.karenchaudesigns.com) in the New & Featured section on the website
 
 Stay tuned for more blog posts!
 

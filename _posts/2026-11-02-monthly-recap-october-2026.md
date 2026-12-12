@@ -7,17 +7,12 @@ tags: [monthly-recap, 3d-printing, updates]
 image: /assets/images/monthly-recap-october-2026/cover.jpg
 description: "A snapshot of October and a look into November"
 ---
-### A snapshot of October and a look into November
-
 In the [Monthly Recap: September 2026](/2026/09/30/monthly-recap-september-2026/) post, these were my plans for October:
 
-Some time off (unplugging)
-
-Create pages on the website for each overlay (Chat Pond, Hype Train, Sticky Notes, Duck Duck Guess)
-
-More Halloween models
-
-A YT video showcasing my Halloween 3D printable models
+- Some time off (unplugging)
+- Create pages on the website for each overlay (Chat Pond, Hype Train, Sticky Notes, Duck Duck Guess)
+- More Halloween models
+- A YT video showcasing my Halloween 3D printable models
 
 Read on to see how October panned out and what's happening in November!
 
@@ -25,17 +20,18 @@ Read on to see how October panned out and what's happening in November!
 
 Since I took some time off in the beginning of the month, I ended up deprioritizing designing new Halloween models and instead focused more time on creating better resources to promote the Halloween decor and accessories that I already had designed over the last 3 years.
 
-I organized my Halloween models into [a collection page](https://www.karenchaudesigns.com/3d/3d-models-for-halloween) so that they'd be easier to find in my 3D model catalog.
-
-I created some video content to showcase most of my 3D printable designs for Halloween ([YT video](https://youtu.be/4XcHzY97t9o) | [IG carousel](https://www.instagram.com/p/DfMBuWknL9E))
+- I organized my Halloween models into [a collection page](https://www.karenchaudesigns.com/3d/3d-models-for-halloween) so that they'd be easier to find in my 3D model catalog.
+- I created some video content to showcase most of my 3D printable designs for Halloween ([YT video](https://youtu.be/4XcHzY97t9o) | [IG carousel](https://www.instagram.com/p/DfMBuWknL9E))
 
 ## Twitch Creator Club: Artists & Makers (My 1st Raid Train!)
 
 I recently applied and was accepted into the Artists & Makers Twitch Creator Club which celebrated its 2-year anniversary with a raid train. I was able to meet other creative streamers during the raid train and also got a 30-minute slot in the raid train to introduce myself to the community.
 
-If you're a Twitch streamer and interested in joining a Twitch creator club, there are several to choose from! I'm in the Art + Makers Twitch Creator Club -- apply to join a creator club:[https://airtable.com/appop2fSPJzGlSR2c/pagv3IdjvPGhdelYV/form](https://airtable.com/appop2fSPJzGlSR2c/pagv3IdjvPGhdelYV/form)
+If you're a Twitch streamer and interested in joining a Twitch creator club, there are several to choose from! I'm in the Art + Makers Twitch Creator Club -- apply to join a creator club: [https://airtable.com/appop2fSPJzGlSR2c/pagv3IdjvPGhdelYV/form](https://airtable.com/appop2fSPJzGlSR2c/pagv3IdjvPGhdelYV/form)
 
 Check out the Artists & Makers team page: [https://www.twitch.tv/team/creatorclub-artistsmakers](https://www.twitch.tv/team/creatorclub-artistsmakers)
+
+![Monthly Recap: October 2026](/assets/images/monthly-recap-october-2026/img-01.jpg)
 
 ## Printables Store Updates
 
@@ -47,6 +43,8 @@ Get 30% off my Printables.com store models this month!
 
 [Shop Printables Store](https://www.printables.com/@karenchaudesigns/store?paid=priced)
 
+![Monthly Recap: October 2026](/assets/images/monthly-recap-october-2026/img-02.jpg)
+
 ![Monthly Recap: October 2026](/assets/images/monthly-recap-october-2026/img-03.jpg)
 
 ## Twitch Stream Schedule Updates
@@ -55,37 +53,27 @@ With the daylight savings time change this weekend, it seemed like a good time t
 
 ### Old schedule w/ reflections & ideas
 
-Monday 10am-noon: "Start the Week & Sculpt" 
+- Monday 10am-noon: "Start the Week & Sculpt" 
 Chat and catch up with viewers; slowly start the week with mentioning what I want to get done this week; sculpt a new duck in Nomad Sculpt.
-
-Problems: Too early for a Monday. When I have a slower creative start (or chat too much in the beginning), I don't finish the sculpt -- I'm accumulating too many unfinished sculpts!
-
-Solutions: Moving to a later time. Also, I think a Friday stream to focus on finishing things (and also transition to fun Friday stream activities) could help.
-
-Tuesday 2-4pm: "Tidying Tuesday" 
+- Problems: Too early for a Monday. When I have a slower creative start (or chat too much in the beginning), I don't finish the sculpt -- I'm accumulating too many unfinished sculpts!
+- Solutions: Moving to a later time. Also, I think a Friday stream to focus on finishing things (and also transition to fun Friday stream activities) could help.
+- Tuesday 2-4pm: "Tidying Tuesday" 
 Organizing/decluttering physical or digital spaces.
-
-Dedicating a weekly time slot that requires me to tidy up seems like a good idea for maintenance -- keeps me accountable and inspires others to clean too. I've had streams where I declutter my craft room (which is my office/stream space), my to-do list (digital), and my 3d model catalog on my website.
-
-NOTE: This is the newest series to my stream schedule -- it's been going okay (I think).
-
-Wednesday 1-5pm: "Wingin' it Wednesday" 
+- Dedicating a weekly time slot that requires me to tidy up seems like a good idea for maintenance -- keeps me accountable and inspires others to clean too. I've had streams where I declutter my craft room (which is my office/stream space), my to-do list (digital), and my 3d model catalog on my website.
+- NOTE: This is the newest series to my stream schedule -- it's been going okay (I think).
+- Wednesday 1-5pm: "Wingin' it Wednesday" 
 Doing whatever gets my attention. I've done various things in this time slot. Really depends on what I'm focused on and motivated to do that week/day. Sometimes it's to continue on projects I worked on earlier (over the last week or so), and sometimes it's to work on miscellaneous things that I want to get done.
-
-Problem: Having scheduled streams 4 days in a row is draining and doesn't leave me with as much flexibility for catching up on things as I'd like -- I skipped last week's Wingin' it Wednesday stream to give myself a bit of a reset.
-
-Solution: Removing this scheduled stream and really "wingin' it" by having impromptu streams on Wednesdays when I feel like it.
-
-Thursday 1-5pm: "Tech Thursday" 
+- Problem: Having scheduled streams 4 days in a row is draining and doesn't leave me with as much flexibility for catching up on things as I'd like -- I skipped last week's Wingin' it Wednesday stream to give myself a bit of a reset.
+- Solution: Removing this scheduled stream and really "wingin' it" by having impromptu streams on Wednesdays when I feel like it.
+- Thursday 1-5pm: "Tech Thursday" 
 Work on anything that's tech related, including vibe coding [overlays](https://www.karenchaudesigns.com/twitch/overlays) for my stream, updating my stream setup (OBS scenes, Stream Deck, Streamer.bot), and 3D printing/slicing.
-
-NOTE: This series has been pretty good -- probably the one least in need of changing.
+- NOTE: This series has been pretty good -- probably the one least in need of changing.
 
 See below for more thoughts and plans to experiment with an updated stream schedule!
 
 ## New Releases
 
-[Watch video on YouTube](https://www.youtube.com/embed/TumSgU9vwmU?embed_config=%7B%22enc%22:%22AXH1ezlSweO8jdTxtyk1RHxy2rzt_4shZn1rVkUNivlgVsoRbaSicbg6bl8jC5ZjBHfjjNSIo9ymk9KIG3juXWL3sZOxU5-r5lshZKuZIcWBBKq_MpltHKyz5ow1DxAF4xKPWfThW_iXxD16EFqIaIuBt77E6_kGbshEtz7UMeBCzzB5%22%7D&enablejsapi=1&errorlinks=1&origin=https://www.karenchaudesigns.com&vl=1)
+<div class="kcd-video"><iframe src="https://www.youtube.com/embed/TumSgU9vwmU" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
 ▶️ New Video
 
@@ -95,7 +83,7 @@ I'm slowly improving my video recap style. Trying to balance all the things: kee
 
 [Watch on YouTube](https://youtu.be/TumSgU9vwmU)
 
-[Watch video on YouTube](https://www.youtube.com/embed/4XcHzY97t9o?embed_config=%7B%22enc%22:%22AXH1ezm5iyKqERY3HkTgj7iBhDgCWEaV34d06q89UmqIqg_kHyyDmMFPyqqrLOPG3wRc8Z_spFf4LTNHOYEzMMtv_HCRxj4AvpmdFy4k4tmyawuSJLTLL7WbYIKgioLg7abP8TCeVNeDGaC0JnZSDqOhl0DAE3s6x4ZUFaUvSKIMTsIg%22%7D&enablejsapi=1&errorlinks=1&origin=https://www.karenchaudesigns.com&vl=1)
+<div class="kcd-video"><iframe src="https://www.youtube.com/embed/4XcHzY97t9o" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
 ▶️ New Video
 
@@ -105,11 +93,12 @@ A quick, casual tour showing 15 fun, spooky and cute Halloween 3D prints you can
 
 Collabs featured:
 
-@spooldesigns for "The Squeaker!" in my TPU Squeaky Toy Hand
-
-My Halloween Kawaii friends on faceplates for @jerrari3D 's MODULITH Decor storage drawers
+- @spooldesigns for "The Squeaker!" in my TPU Squeaky Toy Hand
+- My Halloween Kawaii friends on faceplates for @jerrari3D 's MODULITH Decor storage drawers
 
 [Watch on YouTube](https://youtu.be/4XcHzY97t9o)
+
+![Monthly Recap: October 2026](/assets/images/monthly-recap-october-2026/img-04.jpg)
 
 ⭐ New Collection
 
@@ -121,29 +110,19 @@ Halloween is on October 31st! Find fun and functional Halloween models, from fid
 
 ## What's coming up in November
 
-I've been invited to join the Designers panel on the 1440 Makers charity stream on Saturday, November 7th: [https://www.youtube.com/@1440Makers](https://www.youtube.com/@1440Makers) ***[Stream has been cancelled](https://x.com/The_Real_1440/status/2118062518065389889?a=kNTiTEZgKnp4wMRhl6M&s=20)
+- I've been invited to join the Designers panel on the 1440 Makers charity stream on Saturday, November 7th: [https://www.youtube.com/@1440Makers](https://www.youtube.com/@1440Makers) ***[Stream has been cancelled](https://x.com/The_Real_1440/status/2118062518065389889?a=kNTiTEZgKnp4wMRhl6M&s=20)
+- I've started working on a bonus model to donate
+- Twitch streaming: I'll be experimenting with some changes to my stream schedule, initially switching to Mondays, Tuesdays, Thursdays, and Fridays for my weekly scheduled streams.
+- Shifting Monday stream to 6pm so I have time to rest and take care of personal chores in the morning ***Cancelling Monday streams for now
+- Adding Friday streams for finishing things I've started and for fun & games
+- I'm considering trying out a regular collab stream -- stay tuned!
+- I'd like to incorporate more digital art (e.g. making emotes and other Twitch assets)
+- I'd also like to work in time for me to play with -- what I call -- "analog art" (e.g. watercolors, paper crafts, sewing, knitting/crochet) -- not sure if those should be bonus streams or worked into a weekly schedule
+- Thanksgiving models:
+- New designs
+- Showcasing existing models (video content & catalog)
 
-I've started working on a bonus model to donate
-
-Twitch streaming: I'll be experimenting with some changes to my stream schedule, initially switching to Mondays, Tuesdays, Thursdays, and Fridays for my weekly scheduled streams.
-
-Shifting Monday stream to 6pm so I have time to rest and take care of personal chores in the morning ***Cancelling Monday streams for now
-
-Adding Friday streams for finishing things I've started and for fun & games
-
-I'm considering trying out a regular collab stream -- stay tuned!
-
-I'd like to incorporate more digital art (e.g. making emotes and other Twitch assets)
-
-I'd also like to work in time for me to play with -- what I call -- "analog art" (e.g. watercolors, paper crafts, sewing, knitting/crochet) -- not sure if those should be bonus streams or worked into a weekly schedule
-
-Thanksgiving models:
-
-New designs
-
-Showcasing existing models (video content & catalog)
-
-![Monthly Recap: October 2026](/assets/images/monthly-recap-october-2026/img-06.png)
+![Monthly Recap: October 2026](/assets/images/monthly-recap-october-2026/img-05.jpg)
 
 ## Thank You
 
@@ -151,13 +130,10 @@ Thank you for supporting my work — whether you're [licensing my designs](https
 
 If you’d like updates as things release, you can:
 
-[Join my Discord server](https://discord.gg/pZBnvghgUk) to receive notifications of announcements (and chat!)
-
-[Subscribe on YouTube](https://www.youtube.com/@karenchaudesigns) for videos and shorts
-
-Follow on [MakerWorld](https://makerworld.com/en/@KCD3D), [Printables](https://www.printables.com/@karenchaudesigns), [Thangs](https://thangs.com/designer/karenchaudesigns?affiliateCode=kcd), and [Cults3D](https://cults3d.com/en/users/karenchaudesigns/3d-models) for 3D model releases (and occasionally on [Ko-fi](https://ko-fi.com/kcd/shop))
-
-Check back on the [home page](https://www.karenchaudesigns.com) in the New & Featured section on the website
+- [Join my Discord server](https://discord.gg/pZBnvghgUk) to receive notifications of announcements (and chat!)
+- [Subscribe on YouTube](https://www.youtube.com/@karenchaudesigns) for videos and shorts
+- Follow on [MakerWorld](https://makerworld.com/en/@KCD3D), [Printables](https://www.printables.com/@karenchaudesigns), [Thangs](https://thangs.com/designer/karenchaudesigns?affiliateCode=kcd), and [Cults3D](https://cults3d.com/en/users/karenchaudesigns/3d-models) for 3D model releases (and occasionally on [Ko-fi](https://ko-fi.com/kcd/shop))
+- Check back on the [home page](https://www.karenchaudesigns.com) in the New & Featured section on the website
 
 Stay tuned for more blog posts!
 

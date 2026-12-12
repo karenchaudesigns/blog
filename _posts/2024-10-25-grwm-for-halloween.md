@@ -25,14 +25,14 @@ I hadn't tried making a #grwm video before this, but this seemed like a fun occa
 
 ## 3D printable squeaker
 
+![Get ready with me (GRWM) for Halloween!](/assets/images/grwm-for-halloween/img-01.jpg)
+
 ### 3D print "The Squeaker!" in PLA
 
-Follow the instructions closely to 3D print the Reed & Squeaker Tube parts 
+- Follow the instructions closely to 3D print the Reed & Squeaker Tube parts 
 TIP: Use the 3MF file.
-
-Carefully assemble "The Squeaker!"
-
-Test squeaker for sound before completely inserting into TPU piece.
+- Carefully assemble "The Squeaker!"
+- Test squeaker for sound before completely inserting into TPU piece.
 
 [Download "The Squeaker!"](https://makerworld.com/en/models/579374#profileId-500144)
 

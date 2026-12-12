@@ -7,9 +7,7 @@ tags: [bluesky, community, 3d-printing]
 image: /assets/images/start-of-something-new/cover.jpg
 description: "Bluesky, #shareyourfive, \"3D Designers Starter Pack\""
 ---
-## Bluesky, #shareyourfive, "3D Designers Starter Pack"
-
-![Link](/assets/images/start-of-something-new/img-01.png)
+![Link](/assets/images/start-of-something-new/img-01.jpg)
 
 With the move from Twitter over to Bluesky, my new social media account has been "discovered" and followed by 250+ people in less than a month! 🤯
 
@@ -43,7 +41,7 @@ How will this evolve? I don't know.
 
 I think I just need to focus on making this a consistent Friday habit for now -- let's check back in after, say, five weeks? :) That'll be on Friday the 13th!
 
-![Start of something new](/assets/images/start-of-something-new/img-03.png)
+![Start of something new](/assets/images/start-of-something-new/img-03.jpg)
 
 [3D PrintingJoin the conversation](https://go.bsky.app/9Fex5Ne)
 
@@ -52,6 +50,8 @@ Back to starter packs...it's an awesome concept that is working very well on Blu
 Every user can curate starter packs of users for others to follow (Example: ["3D Printing" starter pack](https://go.bsky.app/9Fex5Ne))
 
 There are so many good ones out there already. I still have to figure out what Bluesky starter packs would make sense for me to create...maybe super niche ones would be best?
+
+![Start of something new](/assets/images/start-of-something-new/img-04.jpg)
 
 I decided to take the starter pack concept to another platform -- it's a bit of a hack, but it can still work.
 
