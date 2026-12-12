@@ -4,7 +4,7 @@ title: "Monthly Recap: January 2026"
 date: 2026-02-01
 categories: [recap]
 tags: [monthly-recap, 3d-printing, updates]
-image: /assets/images/monthly-recap-january-2026/cover.png
+image: /assets/images/monthly-recap-january-2026/cover.jpg
 description: "A quick look back at what I worked on, what I learned, and what’s coming next."
 ---
 A quick look back at what I worked on, what I learned, and what’s coming next.

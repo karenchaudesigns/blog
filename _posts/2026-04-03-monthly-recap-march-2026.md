@@ -4,7 +4,7 @@ title: "Monthly Recap: March 2026"
 date: 2026-04-03
 categories: [recap]
 tags: [monthly-recap, 3d-printing, updates]
-image: /assets/images/monthly-recap-march-2026/cover.jpg
+image: /assets/images/monthly-recap-march-2026/cover.png
 description: "A snapshot of March and plans for April."
 ---
 A snapshot of March and plans for April.

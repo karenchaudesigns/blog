@@ -4,7 +4,7 @@ title: "✨Starting a new chapter"
 show_date: false
 categories: [personal]
 tags: [updates, life]
-image: /assets/images/starting-a-new-chapter/cover.jpg
+image: /assets/images/starting-a-new-chapter/img-02.png
 description: "BIG NEWS!"
 ---
 ## BIG NEWS!
