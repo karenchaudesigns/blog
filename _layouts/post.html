@@ -19,23 +19,15 @@
   {% endif %}
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="{{ '/assets/css/blocks.css' | relative_url }}" />
   {% include head-extras.html %}
 </head>
 <body class="kcd-site">
-  <header class="kcd-nav">
-    <div class="kcd-container kcd-nav__inner">
-      <a class="kcd-brand" href="https://www.karenchaudesigns.com">Karen Chau Designs</a>
-      <nav class="kcd-nav__links">
-        <a href="{{ '/' | relative_url }}">&larr; All Posts</a>
-        <a href="https://models.karenchaudesigns.com">3D Catalog</a>
-        {% include theme-toggle.html %}
-      </nav>
-    </div>
-  </header>
+  {% include header.html %}
 
   <main class="kcd-container kcd-article-wrap">
+    <a class="kcd-back-link" href="{{ '/' | relative_url }}">&larr; All Posts</a>
     <article class="kcd-article">
       <header class="kcd-article__header">
         <div class="kcd-post-card__meta">

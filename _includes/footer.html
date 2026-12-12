@@ -1,14 +1,28 @@
 <footer class="kcd-footer">
   <div class="kcd-container kcd-footer__inner">
     <div class="kcd-footer__brand">
-      <a class="kcd-brand" href="https://www.karenchaudesigns.com">Karen Chau Designs</a>
+      <a class="kcd-brand" href="https://www.karenchaudesigns.com/">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" focusable="false">
+            <polygon points="16,2 28,9 28,23 16,30 4,23 4,9" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+            <polygon class="brand-mark-ring" points="16,4.6 25.9,10.3 25.9,21.7 16,27.4 6.1,21.7 6.1,10.3" fill="none" stroke-width="0.9" stroke-linejoin="round" />
+            <text class="brand-mark-text" x="16" y="19.6" text-anchor="middle" font-size="10" font-weight="800" letter-spacing="-0.4">KC</text>
+          </svg>
+        </span>
+        <span class="brand-text">Karen Chau Designs</span>
+      </a>
       <p>Monthly recaps, 3D printing ideas, behind-the-scenes design notes, and updates from a multi-passionate creative.</p>
     </div>
     <div class="kcd-footer__cols">
       <div class="kcd-footer__col">
         <h3>Explore</h3>
+        <a href="https://www.karenchaudesigns.com/">Main Site</a>
+        <a href="https://www.karenchaudesigns.com/learn/">Learn &amp; Tutorials</a>
         <a href="https://models.karenchaudesigns.com">3D Model Catalog</a>
-        <a href="https://www.karenchaudesigns.com">Main Site</a>
+        <a href="https://www.karenchaudesigns.com/sell/">Sell (Print &amp; Profit)</a>
+        <a href="https://www.karenchaudesigns.com/shop/">Shop</a>
+        <a href="https://www.karenchaudesigns.com/about/">About Me</a>
+        <a href="https://www.karenchaudesigns.com/connect/">Connect</a>
         <a href="{{ '/feed.xml' | relative_url }}">RSS Feed</a>
       </div>
       <div class="kcd-footer__col">
@@ -29,6 +43,16 @@
     </div>
   </div>
   <div class="kcd-container kcd-footer__bottom">
-    <span>&copy; {{ site.time | date: "%Y" }} Karen Chau Designs</span>
+    <p class="kcd-footer__disclosure">
+      As an Amazon Associate I earn from qualifying purchases. I may earn from your use of my other affiliate links at no additional cost to you. Thanks for your kindness &amp; support!
+    </p>
+    <div class="kcd-footer__legal-row">
+      <span>&copy; {{ site.time | date: "%Y" }} Karen Chau Designs.</span>
+      <nav class="kcd-footer__legal-links" aria-label="Legal">
+        <a href="https://www.karenchaudesigns.com/legal/privacy-policy/">Privacy Policy</a>
+        <a href="https://www.karenchaudesigns.com/legal/disclaimer/">Disclaimer</a>
+        <a href="https://www.karenchaudesigns.com/sell/license/">Commercial License</a>
+      </nav>
+    </div>
   </div>
 </footer>
