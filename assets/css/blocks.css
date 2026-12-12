@@ -18,8 +18,28 @@
   --amber-border: #F3DFB0;
 }
 
+:root[data-theme="dark"] {
+  --bg-page: #0E1424;
+  --bg-card: #172036;
+  --bg-subtle: #1E2842;
+  --border-default: #25304D;
+  --border-strong: #33405F;
+  --text-primary: #F6F2EE;
+  --text-body: #CBD3E6;
+  --text-muted: #8E9BB8;
+  --accent: #FF58A3;
+  --accent-hover: #FF7EB8;
+  --link-pink: #FF7EB8;
+  --pink-tint: rgba(255, 88, 163, 0.16);
+  --teal-bg: #103538;
+  --teal-text: #4DD6CC;
+  --amber-bg: #3B2E12;
+  --amber-text: #FFD479;
+  --amber-border: #57441B;
+}
+
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
     --bg-page: #0E1424;
     --bg-card: #172036;
     --bg-subtle: #1E2842;
@@ -65,7 +85,7 @@ body.kcd-site {
   color: var(--text-primary);
   text-decoration: none;
 }
-.kcd-nav__links { display: flex; gap: 1.25rem; }
+.kcd-nav__links { display: flex; align-items: center; gap: 1.25rem; }
 .kcd-nav__links a {
   color: var(--text-muted);
   text-decoration: none;
@@ -73,6 +93,37 @@ body.kcd-site {
   font-size: 0.92rem;
 }
 .kcd-nav__links a:hover { color: var(--link-pink); }
+.kcd-theme-toggle {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  border: 1px solid var(--border-default);
+  background: var(--bg-subtle);
+  color: var(--text-primary);
+  cursor: pointer;
+  padding: 0;
+  transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+}
+.kcd-theme-toggle:hover {
+  border-color: var(--accent);
+  color: var(--link-pink);
+}
+.kcd-theme-toggle svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.kcd-theme-toggle .icon-sun { display: none; }
+:root[data-theme="dark"] .kcd-theme-toggle .icon-moon { display: none; }
+:root[data-theme="dark"] .kcd-theme-toggle .icon-sun { display: block; }
 .kcd-hero { padding: 2rem 0 1.25rem; }
 .kcd-hero h1 { margin: 0 0 0.4rem; color: var(--text-primary); font-size: 2rem; }
 .kcd-hero p { margin: 0; color: var(--text-muted); }
