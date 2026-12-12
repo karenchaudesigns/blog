@@ -4,6 +4,7 @@ title: "My YouTube channel"
 show_date: false
 categories: [personal]
 tags: [youtube, tutorials, updates]
+image: /assets/images/karenchaudesigns-youtube-channel/cover.jpg
 description: "www.youtube.com/@karenchaudesigns"
 ---
 This is a trailer for my YouTube channel featuring snippets of what the channel is all about and what to expect so you can decide whether you should subscribe. Get glimpses of my projects as a multi-passionate creative.
