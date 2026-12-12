@@ -5,7 +5,7 @@ title: "12 Days of Christmas
 date: 2025-12-03
 categories: [roundup]
 tags: [christmas, 3d-printing, seasonal]
-image: /assets/images/12-days-of-christmas/cover.png
+image: /assets/images/12-days-of-christmas/cover.jpg
 description: "That's why I've challenged myself to a 12 days of Christmas design series."
 ---
 ### aka 12 Ducks of Christmas

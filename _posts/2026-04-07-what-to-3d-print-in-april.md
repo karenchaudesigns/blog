@@ -4,7 +4,7 @@ title: "What to 3D Print in April"
 date: 2026-04-07
 categories: [roundup]
 tags: [3d-printing, seasonal, ideas]
-image: /assets/images/what-to-3d-print-in-april/cover.png
+image: /assets/images/what-to-3d-print-in-april/cover.jpg
 description: "Celebrate spring and Easter with these 3D printable designs!"
 ---
 ### Need some inspiration and 3D models to 3D print for April?
