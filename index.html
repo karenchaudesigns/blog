@@ -38,7 +38,9 @@ title: Blog — Karen Chau Designs
             {% if post.categories.first %}
               <span class="kcd-pill">{{ post.categories.first }}</span>
             {% endif %}
-            <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
+            {% unless post.show_date == false %}
+              <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
+            {% endunless %}
           </div>
           <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
           {% if post.description %}
