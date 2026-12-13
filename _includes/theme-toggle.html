@@ -26,6 +26,14 @@
       var next = current === 'dark' ? 'light' : 'dark';
       document.documentElement.setAttribute('data-theme', next);
       try { localStorage.setItem('kcd-theme', next); } catch (e) {}
+      try {
+        var host = window.location.hostname || '';
+        var cookie = 'kcd-theme=' + next + '; path=/; max-age=31536000; SameSite=Lax';
+        if (/(^|\.)karenchaudesigns\.com$/i.test(host)) {
+          cookie += '; domain=.karenchaudesigns.com; Secure';
+        }
+        document.cookie = cookie;
+      } catch (e) {}
     });
   })();
 </script>

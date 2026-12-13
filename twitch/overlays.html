@@ -3,7 +3,6 @@ layout: none
 title: Twitch Overlays — Karen Chau Designs
 description: Custom Twitch and OBS stream overlays built by Karen Chau Designs, including ChatDucks, Hype Train Overlay, Stream Guessing Game, and OBS Sticky Notes.
 permalink: /twitch/overlays/
-nav_active: false
 ---
 <!DOCTYPE html>
 <html lang="en">
@@ -18,9 +17,11 @@ nav_active: false
   <meta property="og:title" content="{{ page.title | escape }}" />
   <meta property="og:description" content="{{ page.description | escape }}" />
   <meta property="og:url" content="{{ page.url | absolute_url }}" />
-  <meta name="twitter:card" content="summary" />
+  <meta property="og:image" content="{{ '/assets/images/og-cover.png' | absolute_url }}" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="{{ page.title | escape }}" />
   <meta name="twitter:description" content="{{ page.description | escape }}" />
+  <meta name="twitter:image" content="{{ '/assets/images/og-cover.png' | absolute_url }}" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -28,9 +29,10 @@ nav_active: false
   {% include head-extras.html %}
 </head>
 <body class="kcd-site">
+  <a class="kcd-skip-link" href="#main-content">Skip to main content</a>
   {% include header.html %}
 
-  <main class="kcd-container kcd-overlays-main">
+  <main class="kcd-container kcd-overlays-main" id="main-content">
     <a class="kcd-back-link" href="{{ '/' | relative_url }}">&larr; Back to Blog</a>
 
     <section class="kcd-overlays-hero" aria-labelledby="overlays-title">

@@ -12,34 +12,57 @@
         <span class="brand-text">Karen Chau Designs</span>
       </a>
       <p>Monthly recaps, 3D printing ideas, behind-the-scenes design notes, and updates from a multi-passionate creative.</p>
+      <div class="kcd-footer__socials" aria-label="Social media and community links">
+        {% for item in site.data.site_links.socials %}
+          <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer" class="kcd-footer__social-chip" aria-label="{{ item.name }}">
+            {% include brand-icon.html name=item.icon size="sm" %}
+            <span>{{ item.name }}</span>
+          </a>
+        {% endfor %}
+        {% for item in site.data.site_links.community %}
+          <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer" class="kcd-footer__social-chip" aria-label="{{ item.name }}">
+            {% include brand-icon.html name=item.icon size="sm" %}
+            <span>{{ item.name }}</span>
+          </a>
+        {% endfor %}
+      </div>
     </div>
     <div class="kcd-footer__cols">
       <div class="kcd-footer__col">
         <h3>Explore</h3>
-        <a href="https://www.karenchaudesigns.com/">Main Site</a>
+        <a href="https://www.karenchaudesigns.com/">Home</a>
         <a href="https://learn.karenchaudesigns.com/">Learn &amp; Tutorials</a>
         <a href="{{ '/twitch/overlays/' | relative_url }}">Twitch Overlays</a>
-        <a href="https://models.karenchaudesigns.com">3D Model Catalog</a>
+        <a href="{{ site.data.site_links.support_links.youtube_shorts.url }}" target="_blank" rel="noopener noreferrer" class="kcd-footer__link-with-icon">{% include brand-icon.html name="youtube" size="sm" %}<span>{{ site.data.site_links.support_links.youtube_shorts.label }}</span></a>
+        <a href="https://models.karenchaudesigns.com/">3D Model Catalog</a>
         <a href="https://sell.karenchaudesigns.com/">Sell (Print &amp; Profit)</a>
-        <a href="https://shop.karenchaudesigns.com/">Shop</a>
+        <a href="{{ '/' | relative_url }}">Blog &amp; Recaps</a>
         <a href="https://www.karenchaudesigns.com/about/">About Me</a>
         <a href="https://www.karenchaudesigns.com/connect/">Connect</a>
         <a href="{{ '/feed.xml' | relative_url }}">RSS Feed</a>
       </div>
       <div class="kcd-footer__col">
-        <h3>3D Platforms</h3>
-        <a href="https://makerworld.com/en/@KCD3D" target="_blank" rel="noopener">MakerWorld</a>
-        <a href="https://www.printables.com/@karenchaudesigns" target="_blank" rel="noopener">Printables</a>
-        <a href="https://thangs.com/designer/karenchaudesigns?affiliateCode=kcd" target="_blank" rel="noopener">Thangs</a>
-        <a href="https://cults3d.com/en/users/karenchaudesigns/3d-models" target="_blank" rel="noopener">Cults3D</a>
+        <h3>Shop &amp; Support</h3>
+        <a href="https://shop.karenchaudesigns.com/">Shop Hub</a>
+        <a href="https://shop.karenchaudesigns.com/zazzle/" class="kcd-footer__link-with-icon">{% include brand-icon.html name="zazzle" size="sm" %}<span>Zazzle Products</span></a>
+        <a href="https://shop.karenchaudesigns.com/3d-printed-products/">3D Printed Products</a>
+        <a href="https://shop.karenchaudesigns.com/supplies/">Supplies &amp; Tools</a>
+        <a href="https://shop.karenchaudesigns.com/filament/">3D Printing Filament</a>
+        <a href="https://shop.karenchaudesigns.com/promo-codes/">Promo Codes &amp; Referrals</a>
+        <a href="{{ site.data.site_links.support_links.join_tiers.url }}" target="_blank" rel="noopener noreferrer" class="kcd-footer__link-with-icon">{% include brand-icon.html name="kofi" size="sm" %}<span>{{ site.data.site_links.support_links.join_tiers.label }}</span></a>
+        <a href="{{ site.data.site_links.support_links.tip_support.url }}" target="_blank" rel="noopener noreferrer" class="kcd-footer__link-with-icon">{% include brand-icon.html name="kofi" size="sm" %}<span>Tip &amp; Support (Ko-fi)</span></a>
+        <a href="{{ site.data.site_links.support_links.youtube_supporter.url }}" target="_blank" rel="noopener noreferrer" class="kcd-footer__link-with-icon">{% include brand-icon.html name="kofi" size="sm" %}<span>{{ site.data.site_links.support_links.youtube_supporter.label }}</span></a>
       </div>
       <div class="kcd-footer__col">
-        <h3>Connect</h3>
-        <a href="https://www.youtube.com/@karenchaudesigns" target="_blank" rel="noopener">YouTube</a>
-        <a href="https://www.twitch.tv/karenchaudesigns" target="_blank" rel="noopener">Twitch</a>
-        <a href="https://discord.gg/pZBnvghgUk" target="_blank" rel="noopener">Discord</a>
-        <a href="https://www.patreon.com/karenchaudesigns" target="_blank" rel="noopener">Patreon</a>
-        <a href="https://ko-fi.com/kcd" target="_blank" rel="noopener">Ko-fi</a>
+        <h3>3D Platforms</h3>
+        {% for p in site.data.site_links.platforms_3d %}
+          <a href="{{ p.url }}" target="_blank" rel="noopener noreferrer" class="kcd-footer__link-with-icon">
+            {% include brand-icon.html name=p.icon size="sm" %}
+            <span>{{ p.name }}</span>
+          </a>
+        {% endfor %}
+        <a href="{{ site.data.site_links.support_links.printables_store.url }}" target="_blank" rel="noopener noreferrer" class="kcd-footer__link-with-icon">{% include brand-icon.html name="printables" size="sm" %}<span>Printables Store</span></a>
+        <a href="{{ site.data.site_links.support_links.linktree.url }}" target="_blank" rel="noopener noreferrer" class="kcd-footer__link-with-icon">{% include brand-icon.html name="linktree" size="sm" %}<span>Linktree</span></a>
       </div>
     </div>
   </div>
