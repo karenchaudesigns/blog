@@ -4,7 +4,7 @@ title: "Going to RMRRF, MRRF, 3D Printopia, or SMRRF?"
 show_date: false
 categories: [community]
 tags: [events, 3d-printing, community]
-image: /assets/images/going-to-rmrrf-mrrf-3d-printopia-or-smrrf/cover.jpg
+image: /assets/images/going-to-rmrrf-mrrf-3d-printopia-or-smrrf/cover.webp
 description: "Participate in the Layer Connections community artwork project!"
 ---
 1. Print a flower tile in blue 💙

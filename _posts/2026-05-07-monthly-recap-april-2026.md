@@ -4,7 +4,7 @@ title: "Monthly Recap: April 2026"
 date: 2026-05-07
 categories: [recap]
 tags: [monthly-recap, 3d-printing, updates]
-image: /assets/images/monthly-recap-april-2026/cover.jpg
+image: /assets/images/monthly-recap-april-2026/cover.webp
 description: "A snapshot of April and a look into May."
 ---
 In the [Monthly Recap: March 2026](/2026/04/03/monthly-recap-march-2026/) post, these were my plans for April:
@@ -17,7 +17,7 @@ Read on to see how April panned out and what's coming in May!
 
 ## April Highlights: RMRRF 2026, organization project, designer collab
 
-![Monthly Recap: April 2026](/assets/images/monthly-recap-april-2026/img-01.jpg)
+![Monthly Recap: April 2026](/assets/images/monthly-recap-april-2026/img-01.webp){: loading="lazy" decoding="async" width="252" height="336"}
 
 ### RMRRF 2026
 
@@ -27,7 +27,7 @@ It was an awesome event with cool projects to see!
 
 I loved meeting people in the 3D printing community in person -- I even met people who have printed my designs!
 
-<div class="kcd-video"><iframe src="https://www.youtube.com/embed/ODT0deDvtCw" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<div class="kcd-video"><button type="button" class="kcd-yt-facade" data-yt-embed="ODT0deDvtCw" aria-label="Play YouTube video"><img src="https://i.ytimg.com/vi/ODT0deDvtCw/hqdefault.jpg" alt="YouTube video thumbnail" width="480" height="360" loading="lazy" decoding="async" class="kcd-yt-facade__thumb" /><span class="kcd-yt-facade__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><polygon points="8,5 19,12 8,19" fill="currentColor" /></svg></span></button></div>
 
 I wanted to design a more unique MakerChip to bring to RMRRF
 
@@ -39,7 +39,7 @@ People were even asking me for additional MakerChips for their friends and also 
 
 I kept my Snapmaker U1 pretty busy once I decided on this MakerChip design with the ducks.
 
-![Monthly Recap: April 2026](/assets/images/monthly-recap-april-2026/img-02.jpg)
+![Monthly Recap: April 2026](/assets/images/monthly-recap-april-2026/img-02.webp){: loading="lazy" decoding="async" width="1200" height="676"}
 
 ### MakerChip with Duck cutout
 
@@ -51,7 +51,7 @@ RMRRF 2024 was the first 3D printing convention I attended, and I had made the i
 
 This year, I enhanced my mountain pin design with my [glueless pin mounting slot](https://www.karenchaudesigns.com/3d/glueless-pin-mounting-slot-design-your-own-glueless-pin-button-badge), so I was able to assemble these pins so much faster and less messily, with the added benefit of them being so much sturdier than the ones I made 2 years ago!
 
-![Monthly Recap: April 2026](/assets/images/monthly-recap-april-2026/img-03.jpg)
+![Monthly Recap: April 2026](/assets/images/monthly-recap-april-2026/img-03.webp){: loading="lazy" decoding="async" width="400" height="179"}
 
 As I was preparing to print all these things to bring to RMRRF, I took a side quest (read: procrastinated)
 
@@ -61,7 +61,7 @@ Thanks to the RMRRF prep procrastination paired with my new model publishing tar
 
 I love how tidy and colorful my shelf looks, and it's so easy to access all my markers and pens now!
 
-![Monthly Recap: April 2026](/assets/images/monthly-recap-april-2026/img-04.jpg)
+![Monthly Recap: April 2026](/assets/images/monthly-recap-april-2026/img-04.webp){: loading="lazy" decoding="async" width="1200" height="676"}
 
 ### Marker and Pen Organizers
 
@@ -71,7 +71,7 @@ If you visited Bearded Printer's booth at RMRRF, you may have noticed a duck wit
 
 I designed that duck for the collab! The other animals are by Built Over Bot. This collab turned out so cute!
 
-![Monthly Recap: April 2026](/assets/images/monthly-recap-april-2026/img-05.jpg)
+![Monthly Recap: April 2026](/assets/images/monthly-recap-april-2026/img-05.webp){: loading="lazy" decoding="async" width="547" height="334"}
 
 I also designed a stand so you can have a carousel duck on its own.
 
@@ -79,7 +79,7 @@ I designed these carousel ducks with optional saddles, underbelly and legs, so y
 
 The underbelly and legs print separately, so no supports are needed, but a little glue is needed to attach the legs (and optionally to attach the underbelly).
 
-![Monthly Recap: April 2026](/assets/images/monthly-recap-april-2026/img-06.jpg)
+![Monthly Recap: April 2026](/assets/images/monthly-recap-april-2026/img-06.webp){: loading="lazy" decoding="async" width="1200" height="900"}
 
 ### Carousel Duck
 
@@ -87,15 +87,15 @@ The underbelly and legs print separately, so no supports are needed, but a littl
 
 Some more things I posted in April
 
-![Monthly Recap: April 2026](/assets/images/monthly-recap-april-2026/img-07.jpg)
+![Monthly Recap: April 2026](/assets/images/monthly-recap-april-2026/img-07.webp){: loading="lazy" decoding="async" width="696" height="522"}
 
 ### What to 3D Print in April
 
 [Read more](/2026/04/07/what-to-3d-print-in-april/)
 
-<div class="kcd-video"><iframe src="https://www.youtube.com/embed/T6p51On39Mg" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<div class="kcd-video"><button type="button" class="kcd-yt-facade" data-yt-embed="T6p51On39Mg" aria-label="Play YouTube video"><img src="https://i.ytimg.com/vi/T6p51On39Mg/hqdefault.jpg" alt="YouTube video thumbnail" width="480" height="360" loading="lazy" decoding="async" class="kcd-yt-facade__thumb" /><span class="kcd-yt-facade__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><polygon points="8,5 19,12 8,19" fill="currentColor" /></svg></span></button></div>
 
-<div class="kcd-video"><iframe src="https://www.youtube.com/embed/dMhGeplWtoU" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<div class="kcd-video"><button type="button" class="kcd-yt-facade" data-yt-embed="dMhGeplWtoU" aria-label="Play YouTube video"><img src="https://i.ytimg.com/vi/dMhGeplWtoU/hqdefault.jpg" alt="YouTube video thumbnail" width="480" height="360" loading="lazy" decoding="async" class="kcd-yt-facade__thumb" /><span class="kcd-yt-facade__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><polygon points="8,5 19,12 8,19" fill="currentColor" /></svg></span></button></div>
 
 ## Looking Ahead to May
 

@@ -4,7 +4,7 @@ title: "Monthly Recap: September 2026"
 date: 2026-09-30
 categories: [recap]
 tags: [monthly-recap, 3d-printing, updates]
-image: /assets/images/monthly-recap-september-2026/cover.jpg
+image: /assets/images/monthly-recap-september-2026/cover.webp
 description: "A snapshot of September and a look into October"
 ---
 In the [Monthly Recap: August 2026](/2026/09/07/monthly-recap-august-2026/) post, these were my plans for September:
@@ -17,7 +17,7 @@ In the [Monthly Recap: August 2026](/2026/09/07/monthly-recap-august-2026/) post
 
 Read on to see how September panned out and what's happening in October!
 
-<div class="kcd-video"><iframe src="https://www.youtube.com/embed/TumSgU9vwmU" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<div class="kcd-video"><button type="button" class="kcd-yt-facade" data-yt-embed="TumSgU9vwmU" aria-label="Play YouTube video"><img src="https://i.ytimg.com/vi/TumSgU9vwmU/hqdefault.jpg" alt="YouTube video thumbnail" width="480" height="360" loading="lazy" decoding="async" class="kcd-yt-facade__thumb" /><span class="kcd-yt-facade__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><polygon points="8,5 19,12 8,19" fill="currentColor" /></svg></span></button></div>
 
 Prefer video format?
 
@@ -27,15 +27,15 @@ Prefer video format?
 
 It was great to see how people put their own spin on painting my ducks! Some were printed larger than I have ever printed any of my ducks. There was even one printed in resin!
 
-![Monthly Recap: September 2026](/assets/images/monthly-recap-september-2026/img-01.jpg)
+![Monthly Recap: September 2026](/assets/images/monthly-recap-september-2026/img-01.webp){: loading="lazy" decoding="async" width="800" height="662"}
 
 These were the options I picked out to give a variety of ducks. Patch the Pumpkin Duck and Jo the Coffee Duck were popular choices.
 
-![Monthly Recap: September 2026](/assets/images/monthly-recap-september-2026/img-02.jpg)
+![Monthly Recap: September 2026](/assets/images/monthly-recap-september-2026/img-02.webp){: loading="lazy" decoding="async" width="1200" height="900"}
 
 I printed Frankie the Hotdog Duck in white PLA and primed it before painting it to look like it had all 7 toppings of a Chicago-style hotdog (on a poppy seed bun). Love how this one turned out (except for maybe the tomato slices that don't show up well).
 
-![Monthly Recap: September 2026](/assets/images/monthly-recap-september-2026/img-03.jpg)
+![Monthly Recap: September 2026](/assets/images/monthly-recap-september-2026/img-03.webp){: loading="lazy" decoding="async" width="1200" height="900"}
 
 This was the first one I painted and accidentally got some pink paint on the tip of a wing, so I leaned into it and made it look like painted nails! 💅🏻
 
@@ -55,7 +55,7 @@ We've also had a bunch of impromptu streams where we hung out, made more progres
 
 [https://boardgamearena.com/?sp=dathl](https://boardgamearena.com/?sp=dathl)
 
-![Monthly Recap: September 2026](/assets/images/monthly-recap-september-2026/img-04.jpg)
+![Monthly Recap: September 2026](/assets/images/monthly-recap-september-2026/img-04.webp){: loading="lazy" decoding="async" width="1200" height="678"}
 
 ### ✨Tune in on Twitch:
 
@@ -72,7 +72,7 @@ Thanks to [@TechJeeper](https://x.com/TechJeeper/status/2072688735557165190?s=20
 
 3D models & YT video
 
-![Monthly Recap: September 2026](/assets/images/monthly-recap-september-2026/img-05.jpg)
+![Monthly Recap: September 2026](/assets/images/monthly-recap-september-2026/img-05.webp){: loading="lazy" decoding="async" width="800" height="600"}
 
 ⭐ New 3D Model
 
@@ -84,7 +84,7 @@ Thanks to [@TechJeeper](https://x.com/TechJeeper/status/2072688735557165190?s=20
 
 Trending on the Printables Store!
 
-![Monthly Recap: September 2026](/assets/images/monthly-recap-september-2026/img-06.jpg)
+![Monthly Recap: September 2026](/assets/images/monthly-recap-september-2026/img-06.webp){: loading="lazy" decoding="async" width="800" height="600"}
 
 ⭐ New 3D Model
 
@@ -95,7 +95,7 @@ Trending on the Printables Store!
 - [Download from Thangs](https://than.gs/m/1599247?affiliateCode=kcd)
 - [Download from Cults3D](https://cults3d.com/:4880019)
 
-![Monthly Recap: September 2026](/assets/images/monthly-recap-september-2026/img-07.jpg)
+![Monthly Recap: September 2026](/assets/images/monthly-recap-september-2026/img-07.webp){: loading="lazy" decoding="async" width="800" height="600"}
 
 ⭐ New 3D Model
 
@@ -103,7 +103,7 @@ Trending on the Printables Store!
 
 [Download from MakerWorld](https://makerworld.com/en/models/3272998-wish-the-birthday-cake-duck)
 
-![Monthly Recap: September 2026](/assets/images/monthly-recap-september-2026/img-08.jpg)
+![Monthly Recap: September 2026](/assets/images/monthly-recap-september-2026/img-08.webp){: loading="lazy" decoding="async" width="800" height="600"}
 
 ⭐ New Print Profile
 
@@ -111,7 +111,7 @@ Trending on the Printables Store!
 
 [Download from Printables](https://www.printables.com/model/960688-somewhat-realistic-hand-model-includes-kawaii-face)
 
-<div class="kcd-video"><iframe src="https://www.youtube.com/embed/kv3ooFBhrg8" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<div class="kcd-video"><button type="button" class="kcd-yt-facade" data-yt-embed="kv3ooFBhrg8" aria-label="Play YouTube video"><img src="https://i.ytimg.com/vi/kv3ooFBhrg8/hqdefault.jpg" alt="YouTube video thumbnail" width="480" height="360" loading="lazy" decoding="async" class="kcd-yt-facade__thumb" /><span class="kcd-yt-facade__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><polygon points="8,5 19,12 8,19" fill="currentColor" /></svg></span></button></div>
 
 ▶️ New Video
 
@@ -123,7 +123,7 @@ Please share [this video](https://youtu.be/kv3ooFBhrg8) with someone who might f
 
 [Watch on YouTube](https://youtu.be/kv3ooFBhrg8)
 
-<div class="kcd-video"><iframe src="https://www.youtube.com/embed/Z2gy-NFs2y8" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<div class="kcd-video"><button type="button" class="kcd-yt-facade" data-yt-embed="Z2gy-NFs2y8" aria-label="Play YouTube video"><img src="https://i.ytimg.com/vi/Z2gy-NFs2y8/hqdefault.jpg" alt="YouTube video thumbnail" width="480" height="360" loading="lazy" decoding="async" class="kcd-yt-facade__thumb" /><span class="kcd-yt-facade__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><polygon points="8,5 19,12 8,19" fill="currentColor" /></svg></span></button></div>
 
 ▶️ New Video
 
@@ -145,7 +145,7 @@ I'm starting to set up an Amazon storefront to share products I use -- check it 
 
 [Shop my Amazon storefront](https://a.co/d/0dq7IlHT)
 
-![Monthly Recap: September 2026](/assets/images/monthly-recap-september-2026/img-09.jpg)
+![Monthly Recap: September 2026](/assets/images/monthly-recap-september-2026/img-09.webp){: loading="lazy" decoding="async" width="810" height="655"}
 
 ## Targets for October
 

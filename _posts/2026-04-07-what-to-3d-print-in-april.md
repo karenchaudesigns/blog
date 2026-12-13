@@ -4,7 +4,7 @@ title: "What to 3D Print in April"
 date: 2026-04-07
 categories: [roundup]
 tags: [3d-printing, seasonal, ideas]
-image: /assets/images/what-to-3d-print-in-april/cover.jpg
+image: /assets/images/what-to-3d-print-in-april/cover.webp
 description: "Need some inspiration and 3D models to 3D print for April?"
 ---
 Celebrate spring and Easter with these 3D printable designs!
@@ -13,17 +13,17 @@ Celebrate spring and Easter with these 3D printable designs!
 
 ### Get festive for Easter with these cute designs!
 
-<div class="kcd-video"><iframe src="https://www.youtube.com/embed/Lms3z3I81xQ" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<div class="kcd-video"><button type="button" class="kcd-yt-facade" data-yt-embed="Lms3z3I81xQ" aria-label="Play YouTube video"><img src="https://i.ytimg.com/vi/Lms3z3I81xQ/hqdefault.jpg" alt="YouTube video thumbnail" width="480" height="360" loading="lazy" decoding="async" class="kcd-yt-facade__thumb" /><span class="kcd-yt-facade__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><polygon points="8,5 19,12 8,19" fill="currentColor" /></svg></span></button></div>
 
 This video showcases 4 of my 3D printable Easter designs, ranging from fun to functional models.
 
 [Watch video on YouTube](https://youtu.be/Lms3z3I81xQ)
 
-![What to 3D Print in April](/assets/images/what-to-3d-print-in-april/img-01.jpg)
+![What to 3D Print in April](/assets/images/what-to-3d-print-in-april/img-01.webp){: loading="lazy" decoding="async" width="844" height="385"}
 
 [See Easter collection on MakerWorld](https://makerworld.com/en/collections/5761976-easter)
 
-![What to 3D Print in April](/assets/images/what-to-3d-print-in-april/img-02.jpg)
+![What to 3D Print in April](/assets/images/what-to-3d-print-in-april/img-02.webp){: loading="lazy" decoding="async" width="1200" height="1463"}
 
 [See Easter magnets collection on Thangs](https://than.gs/c/10019?affiliateCode=kcd)
 

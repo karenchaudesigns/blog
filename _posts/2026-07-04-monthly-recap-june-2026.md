@@ -4,7 +4,7 @@ title: "Monthly Recap: June 2026"
 date: 2026-07-04
 categories: [recap]
 tags: [monthly-recap, 3d-printing, updates]
-image: /assets/images/monthly-recap-june-2026/cover.jpg
+image: /assets/images/monthly-recap-june-2026/cover.webp
 description: "A snapshot of June and a look into July."
 ---
 In the [Monthly Recap: May 2026](/2026/06/01/monthly-recap-may-2026/) post, these were my plans for June:
@@ -34,13 +34,13 @@ Overall, it was a wonderful weekend of makers meeting and mingling!
 [Take a quick peek at my table at MRRF](https://youtube.com/shorts/TR5qS8iJEvg?feature=share)
 
 <div class="kcd-gallery">
-  <img src="/assets/images/monthly-recap-june-2026/img-01.jpg" alt="Monthly Recap: June 2026" loading="lazy" />
-  <img src="/assets/images/monthly-recap-june-2026/img-02.jpg" alt="Monthly Recap: June 2026" loading="lazy" />
-  <img src="/assets/images/monthly-recap-june-2026/img-03.jpg" alt="Monthly Recap: June 2026" loading="lazy" />
-  <img src="/assets/images/monthly-recap-june-2026/img-04.jpg" alt="Monthly Recap: June 2026" loading="lazy" />
+  <img src="/assets/images/monthly-recap-june-2026/img-01.webp" alt="Monthly Recap: June 2026" width="1080" height="1350" loading="lazy" decoding="async" />
+  <img src="/assets/images/monthly-recap-june-2026/img-02.webp" alt="Monthly Recap: June 2026" width="1080" height="1350" loading="lazy" decoding="async" />
+  <img src="/assets/images/monthly-recap-june-2026/img-03.webp" alt="Monthly Recap: June 2026" width="1080" height="1350" loading="lazy" decoding="async" />
+  <img src="/assets/images/monthly-recap-june-2026/img-04.webp" alt="Monthly Recap: June 2026" width="1080" height="1350" loading="lazy" decoding="async" />
 </div>
 
-![Monthly Recap: June 2026](/assets/images/monthly-recap-june-2026/img-05.jpg)
+![Monthly Recap: June 2026](/assets/images/monthly-recap-june-2026/img-05.webp){: loading="lazy" decoding="async" width="1080" height="1350"}
 
 [Follow KarenChauDesigns on Twitch!](https://www.twitch.tv/karenchaudesigns)
 
@@ -69,13 +69,13 @@ You can find links to the 3D models for the new summer ducks listed on the [duck
 Having people in chat to bounce ideas off of and get feedback while I sculpted these in Nomad Sculpt was both helpful and fun. I'll be doing more sculpting streams in the future for more seasonal and themed ducks as well as other organic shaped models -- join us!
 
 <div class="kcd-gallery">
-  <img src="/assets/images/monthly-recap-june-2026/img-06.jpg" alt="Monthly Recap: June 2026" loading="lazy" />
-  <img src="/assets/images/monthly-recap-june-2026/img-07.jpg" alt="Monthly Recap: June 2026" loading="lazy" />
-  <img src="/assets/images/monthly-recap-june-2026/img-08.jpg" alt="Monthly Recap: June 2026" loading="lazy" />
-  <img src="/assets/images/monthly-recap-june-2026/img-09.jpg" alt="Monthly Recap: June 2026" loading="lazy" />
+  <img src="/assets/images/monthly-recap-june-2026/img-06.webp" alt="Monthly Recap: June 2026" width="1080" height="1350" loading="lazy" decoding="async" />
+  <img src="/assets/images/monthly-recap-june-2026/img-07.webp" alt="Monthly Recap: June 2026" width="1080" height="1350" loading="lazy" decoding="async" />
+  <img src="/assets/images/monthly-recap-june-2026/img-08.webp" alt="Monthly Recap: June 2026" width="1080" height="1350" loading="lazy" decoding="async" />
+  <img src="/assets/images/monthly-recap-june-2026/img-09.webp" alt="Monthly Recap: June 2026" width="1080" height="1350" loading="lazy" decoding="async" />
 </div>
 
-![Monthly Recap: June 2026](/assets/images/monthly-recap-june-2026/img-10.jpg)
+![Monthly Recap: June 2026](/assets/images/monthly-recap-june-2026/img-10.webp){: loading="lazy" decoding="async" width="1080" height="1350"}
 
 ## Painting 3D prints
 

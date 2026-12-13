@@ -4,7 +4,7 @@ title: "✨Starting a new chapter"
 show_date: false
 categories: [personal]
 tags: [updates, life]
-image: /assets/images/starting-a-new-chapter/img-01.jpg
+image: /assets/images/starting-a-new-chapter/img-01.webp
 description: "BIG NEWS!"
 ---
 ### I have an opportunity to focus on this fun 3D modeling/printing hobby of mine in a new full-time capacity!
@@ -13,7 +13,7 @@ BUT in order for this to work, I need to actually make all of this reasonably pr
 
 This is why I've been so busy revamping everything -- trying to lay the foundations of making this creative solopreneur dream a sustainable reality.
 
-![✨Starting a new chapter](/assets/images/starting-a-new-chapter/img-01.jpg)
+![✨Starting a new chapter](/assets/images/starting-a-new-chapter/img-01.webp){: loading="lazy" decoding="async" width="730" height="246"}
 
 ### Memberships & perks
 
@@ -29,7 +29,7 @@ Now that I have full-time hours to focus on all of this, I can actually set asid
 
 There's still a lot of work to be done, but I think I'm off to a good start on this new endeavor -- wish me luck!
 
-![✨Starting a new chapter](/assets/images/starting-a-new-chapter/img-02.jpg)
+![✨Starting a new chapter](/assets/images/starting-a-new-chapter/img-02.webp){: loading="lazy" decoding="async" width="383" height="71"}
 
 ### Check out the new homepage: [www.karenchaudesigns.com](https://www.karenchaudesigns.com/)
 

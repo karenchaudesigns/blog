@@ -4,7 +4,7 @@ title: "Monthly Recap: October 2026"
 date: 2026-11-02
 categories: [recap]
 tags: [monthly-recap, 3d-printing, updates]
-image: /assets/images/monthly-recap-october-2026/cover.jpg
+image: /assets/images/monthly-recap-october-2026/cover.webp
 description: "A snapshot of October and a look into November"
 ---
 In the [Monthly Recap: September 2026](/2026/09/30/monthly-recap-september-2026/) post, these were my plans for October:
@@ -31,7 +31,7 @@ If you're a Twitch streamer and interested in joining a Twitch creator club, the
 
 Check out the Artists & Makers team page: [https://www.twitch.tv/team/creatorclub-artistsmakers](https://www.twitch.tv/team/creatorclub-artistsmakers)
 
-![Monthly Recap: October 2026](/assets/images/monthly-recap-october-2026/img-01.jpg)
+![Monthly Recap: October 2026](/assets/images/monthly-recap-october-2026/img-01.webp){: loading="lazy" decoding="async" width="800" height="449"}
 
 ## Printables Store Updates
 
@@ -43,9 +43,9 @@ Get 30% off my Printables.com store models this month!
 
 [Shop Printables Store](https://www.printables.com/@karenchaudesigns/store?paid=priced)
 
-![Monthly Recap: October 2026](/assets/images/monthly-recap-october-2026/img-02.jpg)
+![Monthly Recap: October 2026](/assets/images/monthly-recap-october-2026/img-02.webp){: loading="lazy" decoding="async" width="800" height="673"}
 
-![Monthly Recap: October 2026](/assets/images/monthly-recap-october-2026/img-03.jpg)
+![Monthly Recap: October 2026](/assets/images/monthly-recap-october-2026/img-03.webp){: loading="lazy" decoding="async" width="810" height="652"}
 
 ## Twitch Stream Schedule Updates
 
@@ -73,7 +73,7 @@ See below for more thoughts and plans to experiment with an updated stream sched
 
 ## New Releases
 
-<div class="kcd-video"><iframe src="https://www.youtube.com/embed/TumSgU9vwmU" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<div class="kcd-video"><button type="button" class="kcd-yt-facade" data-yt-embed="TumSgU9vwmU" aria-label="Play YouTube video"><img src="https://i.ytimg.com/vi/TumSgU9vwmU/hqdefault.jpg" alt="YouTube video thumbnail" width="480" height="360" loading="lazy" decoding="async" class="kcd-yt-facade__thumb" /><span class="kcd-yt-facade__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><polygon points="8,5 19,12 8,19" fill="currentColor" /></svg></span></button></div>
 
 ▶️ New Video
 
@@ -83,7 +83,7 @@ I'm slowly improving my video recap style. Trying to balance all the things: kee
 
 [Watch on YouTube](https://youtu.be/TumSgU9vwmU)
 
-<div class="kcd-video"><iframe src="https://www.youtube.com/embed/4XcHzY97t9o" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<div class="kcd-video"><button type="button" class="kcd-yt-facade" data-yt-embed="4XcHzY97t9o" aria-label="Play YouTube video"><img src="https://i.ytimg.com/vi/4XcHzY97t9o/hqdefault.jpg" alt="YouTube video thumbnail" width="480" height="360" loading="lazy" decoding="async" class="kcd-yt-facade__thumb" /><span class="kcd-yt-facade__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><polygon points="8,5 19,12 8,19" fill="currentColor" /></svg></span></button></div>
 
 ▶️ New Video
 
@@ -98,7 +98,7 @@ Collabs featured:
 
 [Watch on YouTube](https://youtu.be/4XcHzY97t9o)
 
-![Monthly Recap: October 2026](/assets/images/monthly-recap-october-2026/img-04.jpg)
+![Monthly Recap: October 2026](/assets/images/monthly-recap-october-2026/img-04.webp){: loading="lazy" decoding="async" width="1200" height="922"}
 
 ⭐ New Collection
 
@@ -122,7 +122,7 @@ Halloween is on October 31st! Find fun and functional Halloween models, from fid
 - New designs
 - Showcasing existing models (video content & catalog)
 
-![Monthly Recap: October 2026](/assets/images/monthly-recap-october-2026/img-05.jpg)
+![Monthly Recap: October 2026](/assets/images/monthly-recap-october-2026/img-05.webp){: loading="lazy" decoding="async" width="443" height="445"}
 
 ## Thank You
 

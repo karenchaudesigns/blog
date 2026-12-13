@@ -4,7 +4,7 @@ title: "Monthly Recap: May 2026"
 date: 2026-06-01
 categories: [recap]
 tags: [monthly-recap, 3d-printing, updates]
-image: /assets/images/monthly-recap-may-2026/cover.jpg
+image: /assets/images/monthly-recap-may-2026/cover.webp
 description: "A snapshot of May and a look into June."
 ---
 In the [Monthly Recap: April 2026](/2026/05/07/monthly-recap-april-2026/) post, these were my plans for May:
@@ -16,7 +16,7 @@ Read on to see how May panned out and what's coming in June!
 
 ## May Highlights
 
-![Monthly Recap: May 2026](/assets/images/monthly-recap-may-2026/img-01.jpg)
+![Monthly Recap: May 2026](/assets/images/monthly-recap-may-2026/img-01.webp){: loading="lazy" decoding="async" width="844" height="600"}
 
 ### Recapped April 2026 in a blog post
 
@@ -27,7 +27,7 @@ Read on to see how May panned out and what's coming in June!
 - Designer collab
 - May plans
 
-![Monthly Recap: May 2026](/assets/images/monthly-recap-may-2026/img-02.jpg)
+![Monthly Recap: May 2026](/assets/images/monthly-recap-may-2026/img-02.webp){: loading="lazy" decoding="async" width="1200" height="857"}
 
 ### Started a Welcome Pack for $9.99+/mo members
 
@@ -35,7 +35,7 @@ I'm building out a Welcome Pack! The first bonus premium file is a [Rubber Duck 
 
 For everyone else, this first Welcome Pack model is available for [purchase on Printables](https://www.printables.com/model/1731757-rubber-duck-business-card-holder).
 
-![Monthly Recap: May 2026](/assets/images/monthly-recap-may-2026/img-03.jpg)
+![Monthly Recap: May 2026](/assets/images/monthly-recap-may-2026/img-03.webp){: loading="lazy" decoding="async" width="760" height="540"}
 
 ### Designed & published a free 3D model
 
@@ -47,7 +47,7 @@ The original box the chalk came in didn't have inserts and was too tightly packe
 
 I've been wanting to design this for a while -- having a relevant contest on MakerWorld to submit this to helped prioritize this idea on my list.
 
-![Monthly Recap: May 2026](/assets/images/monthly-recap-may-2026/img-04.jpg)
+![Monthly Recap: May 2026](/assets/images/monthly-recap-may-2026/img-04.webp){: loading="lazy" decoding="async" width="1200" height="852"}
 
 ### Submitted a design concept for the [D7 tread sole](https://than.gs/m/1541495?affiliateCode=kcd) contest
 
@@ -57,7 +57,7 @@ More renders available [here](https://than.gs/m/1541495?affiliateCode=kcd&image=
 
 Thanks to Thangs and David Tobin for this fun themed contest!
 
-![Monthly Recap: May 2026](/assets/images/monthly-recap-may-2026/img-05.jpg)
+![Monthly Recap: May 2026](/assets/images/monthly-recap-may-2026/img-05.webp){: loading="lazy" decoding="async" width="800" height="556"}
 
 ### Designed a Chicago-style Glizzy
 
@@ -68,10 +68,10 @@ I designed this Chicago-style hot dog lizard with a poppy seed bun, a pickle spe
 I've printed a single-color prototype so far but also plan to try printing this in multi-color with Full Spectrum on the Snapmaker U1.
 
 <div class="kcd-gallery">
-  <img src="/assets/images/monthly-recap-may-2026/img-06.jpg" alt="Monthly Recap: May 2026" loading="lazy" />
-  <img src="/assets/images/monthly-recap-may-2026/img-07.jpg" alt="Monthly Recap: May 2026" loading="lazy" />
-  <img src="/assets/images/monthly-recap-may-2026/img-08.jpg" alt="Monthly Recap: May 2026" loading="lazy" />
-  <img src="/assets/images/monthly-recap-may-2026/img-09.jpg" alt="Monthly Recap: May 2026" loading="lazy" />
+  <img src="/assets/images/monthly-recap-may-2026/img-06.webp" alt="Monthly Recap: May 2026" width="547" height="343" loading="lazy" decoding="async" />
+  <img src="/assets/images/monthly-recap-may-2026/img-07.webp" alt="Monthly Recap: May 2026" width="542" height="340" loading="lazy" decoding="async" />
+  <img src="/assets/images/monthly-recap-may-2026/img-08.webp" alt="Monthly Recap: May 2026" width="526" height="330" loading="lazy" decoding="async" />
+  <img src="/assets/images/monthly-recap-may-2026/img-09.webp" alt="Monthly Recap: May 2026" width="800" height="450" loading="lazy" decoding="async" />
 </div>
 
 ### Restarted Twitch streaming

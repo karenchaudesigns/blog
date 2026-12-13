@@ -4,7 +4,7 @@ title: "Get ready with me (GRWM) for Halloween!"
 show_date: false
 categories: [personal]
 tags: [halloween, video, 3d-printing]
-image: /assets/images/grwm-for-halloween/cover.jpg
+image: /assets/images/grwm-for-halloween/cover.webp
 description: "I created a GRWM style video!"
 ---
 [IG reel](https://www.instagram.com/reel/DBz1xeNNC4v/?igsh=cHNuYmt3end4bnIz) | [YT short](https://youtu.be/j9ssDQWrPOM?si=yX6AkWp88Tgc1M3-)
@@ -25,7 +25,7 @@ I hadn't tried making a #grwm video before this, but this seemed like a fun occa
 
 ## 3D printable squeaker
 
-![Get ready with me (GRWM) for Halloween!](/assets/images/grwm-for-halloween/img-01.jpg)
+![Get ready with me (GRWM) for Halloween!](/assets/images/grwm-for-halloween/img-01.webp){: loading="lazy" decoding="async" width="1200" height="860"}
 
 ### 3D print "The Squeaker!" in PLA
 

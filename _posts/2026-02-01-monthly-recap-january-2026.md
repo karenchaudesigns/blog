@@ -4,7 +4,7 @@ title: "Monthly Recap: January 2026"
 date: 2026-02-01
 categories: [recap]
 tags: [monthly-recap, 3d-printing, updates]
-image: /assets/images/monthly-recap-january-2026/cover.jpg
+image: /assets/images/monthly-recap-january-2026/cover.webp
 description: "A quick look back at what I worked on, what I learned, and what’s coming next."
 ---
 ## Highlights of the Month
@@ -23,17 +23,17 @@ In the beginning of the month, I added print profiles to two of my 12 Days of Ch
 
 I also fulfilled two commenters' requests for modifications to my existing models. One was for a striped pony bead for making rainbow beads, and the other request was for a 58mm round badge which I also featured in my tutorial this month.
 
-![Monthly Recap: January 2026](/assets/images/monthly-recap-january-2026/img-01.jpg)
+![Monthly Recap: January 2026](/assets/images/monthly-recap-january-2026/img-01.webp){: loading="lazy" decoding="async" width="547" height="409"}
 
-![Monthly Recap: January 2026](/assets/images/monthly-recap-january-2026/img-02.jpg)
+![Monthly Recap: January 2026](/assets/images/monthly-recap-january-2026/img-02.webp){: loading="lazy" decoding="async" width="547" height="411"}
 
-![Monthly Recap: January 2026](/assets/images/monthly-recap-january-2026/img-03.jpg)
+![Monthly Recap: January 2026](/assets/images/monthly-recap-january-2026/img-03.webp){: loading="lazy" decoding="async" width="1200" height="900"}
 
-![Monthly Recap: January 2026](/assets/images/monthly-recap-january-2026/img-04.jpg)
+![Monthly Recap: January 2026](/assets/images/monthly-recap-january-2026/img-04.webp){: loading="lazy" decoding="async" width="547" height="411"}
 
 After wrapping up those holiday designs and commenter requests, I decided I needed Chinese New Year (Lunar New Year) ducks, so I started with one holding red envelopes (lai see) -- there's a variation holding a larger red envelope, and another holding two smaller ones. I was hoping to get a few other CNY designs, but I got wrapped up with other priorities.
 
-![Monthly Recap: January 2026](/assets/images/monthly-recap-january-2026/img-05.jpg)
+![Monthly Recap: January 2026](/assets/images/monthly-recap-january-2026/img-05.webp){: loading="lazy" decoding="async" width="1200" height="900"}
 
 ⭐ New 3D Model
 
@@ -43,7 +43,7 @@ After wrapping up those holiday designs and commenter requests, I decided I need
 
 My final models of the month are both fun and functional -- it's a duck decor set! I transplanted a succulent into the duck planter, and I love how the pond-shaped tray turned out -- the ripples! 💙
 
-![Monthly Recap: January 2026](/assets/images/monthly-recap-january-2026/img-06.jpg)
+![Monthly Recap: January 2026](/assets/images/monthly-recap-january-2026/img-06.webp){: loading="lazy" decoding="async" width="1200" height="900"}
 
 ⭐ New 3D Model
 
@@ -57,7 +57,7 @@ My final models of the month are both fun and functional -- it's a duck decor se
 
 In my Bambu Studio tutorial on how to change text on my Valentine's Day heart-shaped boxes, a commenter asked how I added the customizable text and wanted more tips and tricks around adding text in Bambu Studio. I was also getting questions about my glueless pin mounting slot design, and I thought it would be a chance for me answer a lot of questions using one project tutorial.
 
-<div class="kcd-video"><iframe src="https://www.youtube.com/embed/xV2IVZjPh_g" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<div class="kcd-video"><button type="button" class="kcd-yt-facade" data-yt-embed="xV2IVZjPh_g" aria-label="Play YouTube video"><img src="https://i.ytimg.com/vi/xV2IVZjPh_g/hqdefault.jpg" alt="YouTube video thumbnail" width="480" height="360" loading="lazy" decoding="async" class="kcd-yt-facade__thumb" /><span class="kcd-yt-facade__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><polygon points="8,5 19,12 8,19" fill="currentColor" /></svg></span></button></div>
 
 ▶️ New YouTube Video
 
@@ -83,7 +83,7 @@ This month, I created part 3 of "I Designed & 3D Printed This" series featuring 
 
 [Watch: I Designed & 3D Printed This (Pt. 3) 💛](https://youtube.com/shorts/FPPwqEL52wE)
 
-<div class="kcd-video"><iframe src="https://www.youtube.com/embed/FPPwqEL52wE" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<div class="kcd-video"><button type="button" class="kcd-yt-facade" data-yt-embed="FPPwqEL52wE" aria-label="Play YouTube video"><img src="https://i.ytimg.com/vi/FPPwqEL52wE/hqdefault.jpg" alt="YouTube video thumbnail" width="480" height="360" loading="lazy" decoding="async" class="kcd-yt-facade__thumb" /><span class="kcd-yt-facade__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><polygon points="8,5 19,12 8,19" fill="currentColor" /></svg></span></button></div>
 
 ## Lessons Learned
 

@@ -4,7 +4,7 @@ title: "Monthly Recap: February 2026"
 date: 2026-03-06
 categories: [recap]
 tags: [monthly-recap, 3d-printing, updates]
-image: /assets/images/monthly-recap-february-2026/cover.jpg
+image: /assets/images/monthly-recap-february-2026/cover.webp
 description: "A quick look back at what I worked on, what I learned, and what’s coming next."
 ---
 In the [Monthly Recap: January 2026](/2026/02/01/monthly-recap-january-2026/) post, my plans for February were to release more themed ducks for upcoming holidays, strengthening new habits and processes, and resting (and slowing down to get more clarity for the upcoming months).
@@ -24,15 +24,15 @@ Read on to see how February panned out and what's coming in March!
 
 ### ✨New models
 
-![Monthly Recap: February 2026](/assets/images/monthly-recap-february-2026/img-01.jpg)
+![Monthly Recap: February 2026](/assets/images/monthly-recap-february-2026/img-01.webp){: loading="lazy" decoding="async" width="800" height="600"}
 
 ### [Cute Little Duck Holding a Heart](https://www.karenchaudesigns.com/3d/baby-ducks-free-to-a-good-home/cute-little-duck-holding-a-heart)
 
-![Monthly Recap: February 2026](/assets/images/monthly-recap-february-2026/img-02.jpg)
+![Monthly Recap: February 2026](/assets/images/monthly-recap-february-2026/img-02.webp){: loading="lazy" decoding="async" width="800" height="600"}
 
 ### [Cute Little Duck with Heart Eyes](https://www.karenchaudesigns.com/3d/baby-ducks-free-to-a-good-home/cute-little-duck-with-heart-eyes)
 
-![Monthly Recap: February 2026](/assets/images/monthly-recap-february-2026/img-03.jpg)
+![Monthly Recap: February 2026](/assets/images/monthly-recap-february-2026/img-03.webp){: loading="lazy" decoding="async" width="800" height="600"}
 
 ### [Vietnamese Horse Race Chess Board Game](https://www.karenchaudesigns.com/3d/vietnamese-horse-race-chess-board-game)
 
@@ -42,9 +42,9 @@ I first released these 2 years ago on Thangs. I thought they should get more lov
 
 You can find links to the chocolate and candy cup models on the [Valentine's Day](https://www.karenchaudesigns.com/3d/120) page.
 
-![Monthly Recap: February 2026](/assets/images/monthly-recap-february-2026/img-04.jpg)
+![Monthly Recap: February 2026](/assets/images/monthly-recap-february-2026/img-04.webp){: loading="lazy" decoding="async" width="800" height="600"}
 
-![Monthly Recap: February 2026](/assets/images/monthly-recap-february-2026/img-05.jpg)
+![Monthly Recap: February 2026](/assets/images/monthly-recap-february-2026/img-05.webp){: loading="lazy" decoding="async" width="800" height="600"}
 
 ## Content & Community
 
@@ -52,7 +52,7 @@ You can find links to the chocolate and candy cup models on the [Valentine's Day
 
 ### [Why I Love 3D Printing (Pt. 1)](https://youtube.com/shorts/KH_20en5iBU)
 
-<div class="kcd-video"><iframe src="https://www.youtube.com/embed/KH_20en5iBU" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<div class="kcd-video"><button type="button" class="kcd-yt-facade" data-yt-embed="KH_20en5iBU" aria-label="Play YouTube video"><img src="https://i.ytimg.com/vi/KH_20en5iBU/hqdefault.jpg" alt="YouTube video thumbnail" width="480" height="360" loading="lazy" decoding="async" class="kcd-yt-facade__thumb" /><span class="kcd-yt-facade__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><polygon points="8,5 19,12 8,19" fill="currentColor" /></svg></span></button></div>
 
 I started a new series called "Why I Love 3D Printing" to highlight reasons I love this technology and the possibilities it provides 💗
 
@@ -60,7 +60,7 @@ These are published on my [YouTube channel](https://www.youtube.com/@karenchaude
 
 ### [What to 3D Print in February](/2026/02/06/what-to-3d-print-in-february/)
 
-![Monthly Recap: February 2026](/assets/images/monthly-recap-february-2026/img-06.jpg)
+![Monthly Recap: February 2026](/assets/images/monthly-recap-february-2026/img-06.webp){: loading="lazy" decoding="async" width="1200" height="743"}
 
 I started a new series to showcase models to 3D print for each month (along with links to pages where you can find the 3D models) so you don't have to dig through my catalog (or 3D model repo pages) to find timely designs to make.
 
