@@ -20,7 +20,8 @@
   <meta name="twitter:image" content="{{ post_og_image | absolute_url }}" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap" /></noscript>
   <link rel="stylesheet" href="{{ '/assets/css/blocks.css' | relative_url }}" />
   {% include head-extras.html %}
 </head>
@@ -56,7 +57,7 @@
         {% endif %}
         {% if page.image %}
           <figure class="kcd-article__cover-wrap">
-            <img class="kcd-article__cover" src="{{ page.image | relative_url }}" alt="{{ page.title | escape }}" />
+            <img class="kcd-article__cover" src="{{ page.image | relative_url }}" alt="{{ page.title | escape }}" fetchpriority="high" decoding="async" />
           </figure>
         {% endif %}
       </header>
@@ -93,12 +94,26 @@
 
   <script>
     (function () {
+      document.addEventListener('click', function (e) {
+        var facade = e.target.closest ? e.target.closest('[data-yt-embed]') : null;
+        if (!facade) return;
+        var videoId = facade.getAttribute('data-yt-embed');
+        if (!videoId) return;
+        var iframe = document.createElement('iframe');
+        iframe.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(videoId) + '?autoplay=1&rel=0';
+        iframe.title = 'YouTube video';
+        iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+        iframe.allowFullscreen = true;
+        facade.parentNode.replaceChild(iframe, facade);
+      });
+
       var proseImgs = document.querySelectorAll('.kcd-prose img, .kcd-article__cover');
       var lb = document.getElementById('kcd-lightbox');
       var lbImg = document.getElementById('kcd-lightbox-img');
       var lbClose = document.getElementById('kcd-lightbox-close');
 
       proseImgs.forEach(function (img) {
+        if (img.classList.contains('kcd-yt-facade__thumb')) return;
         if (!img.hasAttribute('loading') && !img.classList.contains('kcd-article__cover')) {
           img.setAttribute('loading', 'lazy');
         }

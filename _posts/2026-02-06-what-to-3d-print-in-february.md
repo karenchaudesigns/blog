@@ -4,7 +4,7 @@ title: "What to 3D Print in February"
 date: 2026-02-06
 categories: [roundup]
 tags: [3d-printing, seasonal, ideas]
-image: /assets/images/what-to-3d-print-in-february/cover.jpg
+image: /assets/images/what-to-3d-print-in-february/cover.webp
 description: "Need some inspiration and 3D models to 3D print for February?"
 ---
 Celebrate Valentine's Day and Lunar New Year with these 3D printable designs!
@@ -14,18 +14,18 @@ Celebrate Valentine's Day and Lunar New Year with these 3D printable designs!
 ### Celebrate on February 14th with these 3D printable designs!
 
 <div class="kcd-gallery">
-  <img src="/assets/images/what-to-3d-print-in-february/img-01.jpg" alt="What to 3D Print in February" loading="lazy" />
-  <img src="/assets/images/what-to-3d-print-in-february/img-02.jpg" alt="What to 3D Print in February" loading="lazy" />
-  <img src="/assets/images/what-to-3d-print-in-february/img-03.jpg" alt="What to 3D Print in February" loading="lazy" />
+  <img src="/assets/images/what-to-3d-print-in-february/img-01.webp" alt="What to 3D Print in February" width="1000" height="1220" loading="lazy" decoding="async" />
+  <img src="/assets/images/what-to-3d-print-in-february/img-02.webp" alt="What to 3D Print in February" width="1000" height="1220" loading="lazy" decoding="async" />
+  <img src="/assets/images/what-to-3d-print-in-february/img-03.webp" alt="What to 3D Print in February" width="1000" height="1220" loading="lazy" decoding="async" />
 </div>
 
-![What to 3D Print in February](/assets/images/what-to-3d-print-in-february/img-04.jpg)
+![What to 3D Print in February](/assets/images/what-to-3d-print-in-february/img-04.webp){: loading="lazy" decoding="async" width="469" height="469"}
 
 ## Valentine's Day Heart-Shaped Boxes, Candy Cups & Chocolates
 
 [View details](https://www.karenchaudesigns.com/3d/120)
 
-![What to 3D Print in February](/assets/images/what-to-3d-print-in-february/img-05.jpg)
+![What to 3D Print in February](/assets/images/what-to-3d-print-in-february/img-05.webp){: loading="lazy" decoding="async" width="430" height="411"}
 
 ## Cute Little Duck Holding a Heart
 
@@ -33,7 +33,7 @@ This tiny duck is ready for Valentine's Day and all the times in the year when y
 
 [View details](https://www.karenchaudesigns.com/3d/baby-ducks-free-to-a-good-home/cute-little-duck-holding-a-heart)
 
-![What to 3D Print in February](/assets/images/what-to-3d-print-in-february/img-06.jpg)
+![What to 3D Print in February](/assets/images/what-to-3d-print-in-february/img-06.webp){: loading="lazy" decoding="async" width="447" height="335"}
 
 ## Cute Little Duck with Heart Eyes
 
@@ -41,7 +41,7 @@ Be its valentine! 😍
 
 [View details](https://www.karenchaudesigns.com/3d/baby-ducks-free-to-a-good-home/cute-little-duck-with-heart-eyes)
 
-![What to 3D Print in February](/assets/images/what-to-3d-print-in-february/img-07.jpg)
+![What to 3D Print in February](/assets/images/what-to-3d-print-in-february/img-07.webp){: loading="lazy" decoding="async" width="547" height="307"}
 
 ## 3D Print Your Own Personalized Valentine's Day Coupons & Gift Box!
 
@@ -53,7 +53,7 @@ Coupons: [MAKERWORLD](https://makerworld.com/en/models/1102845-valentine-s-day-h
 
 ### Here are things you can 3D print to celebrate Lunar New Year (Year of the Horse - February 17th, 2026)
 
-![What to 3D Print in February](/assets/images/what-to-3d-print-in-february/img-08.jpg)
+![What to 3D Print in February](/assets/images/what-to-3d-print-in-february/img-08.webp){: loading="lazy" decoding="async" width="1200" height="900"}
 
 ## Cute Little Ducks with Red Envelopes
 
@@ -61,7 +61,7 @@ Happy Lunar New Year! Gong Hei Fat Choy! 🧧
 
 [View details](https://www.karenchaudesigns.com/3d/baby-ducks-free-to-a-good-home/cute-little-duck-with-red-envelopes)
 
-![What to 3D Print in February](/assets/images/what-to-3d-print-in-february/img-09.jpg)
+![What to 3D Print in February](/assets/images/what-to-3d-print-in-february/img-09.webp){: loading="lazy" decoding="async" width="547" height="411"}
 
 ## Vietnamese Horse Race Chess Board Game
 

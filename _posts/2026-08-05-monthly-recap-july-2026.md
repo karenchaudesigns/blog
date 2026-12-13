@@ -4,7 +4,7 @@ title: "Monthly Recap: July 2026"
 date: 2026-08-05
 categories: [recap]
 tags: [monthly-recap, 3d-printing, updates]
-image: /assets/images/monthly-recap-july-2026/cover.jpg
+image: /assets/images/monthly-recap-july-2026/cover.webp
 description: "A snapshot of July and a look into August."
 ---
 In the [Monthly Recap: June 2026](/2026/07/04/monthly-recap-june-2026/) post, these were my plans for July:
@@ -23,7 +23,7 @@ I set a schedule for the near future of having Monday, Wednesday and Thursday st
 
 ### [twitch.tv/karenchaudesigns](http://twitch.tv/karenchaudesigns)
 
-<div class="kcd-video"><iframe src="https://www.youtube.com/embed/y9BqnWbf7go" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<div class="kcd-video"><button type="button" class="kcd-yt-facade" data-yt-embed="y9BqnWbf7go" aria-label="Play YouTube video"><img src="https://i.ytimg.com/vi/y9BqnWbf7go/hqdefault.jpg" alt="YouTube video thumbnail" width="480" height="360" loading="lazy" decoding="async" class="kcd-yt-facade__thumb" /><span class="kcd-yt-facade__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><polygon points="8,5 19,12 8,19" fill="currentColor" /></svg></span></button></div>
 
 ### Start the week & sculpt
 
@@ -31,7 +31,7 @@ Monday mornings, we've been starting the week and sculpting ducks in Nomad Sculp
 
 We started sculpting a few ducks during these Monday morning streams: a duck holding a coffee mug, a duck holding an apple, and a duck dressed as a captain.
 
-<div class="kcd-video"><iframe src="https://www.youtube.com/embed/bjHGy7tIl50" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<div class="kcd-video"><button type="button" class="kcd-yt-facade" data-yt-embed="bjHGy7tIl50" aria-label="Play YouTube video"><img src="https://i.ytimg.com/vi/bjHGy7tIl50/hqdefault.jpg" alt="YouTube video thumbnail" width="480" height="360" loading="lazy" decoding="async" class="kcd-yt-facade__thumb" /><span class="kcd-yt-facade__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><polygon points="8,5 19,12 8,19" fill="currentColor" /></svg></span></button></div>
 
 ### Wingin' it Wednesday
 
@@ -39,7 +39,7 @@ Wednesdays, we just wing it with our "Wingin' it Wednesday" streams -- anything 
 
 We had [@TechJeeper](https://techjeeper.com) on the stream as a guest to walk me through how to use Gemini, Jules and GitHub to create my own overlays to use in OBS for my Twitch streams. We built out my [chatducks repo](https://github.com/karenchaudesigns/chatducks) for having a chat pond on the bottom of my stream -- when people in chat say something, ducks in colors of the usernames show up with chat bubbles with what they say!
 
-<div class="kcd-video"><iframe src="https://www.youtube.com/embed/qWxAikmYXMc" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<div class="kcd-video"><button type="button" class="kcd-yt-facade" data-yt-embed="qWxAikmYXMc" aria-label="Play YouTube video"><img src="https://i.ytimg.com/vi/qWxAikmYXMc/hqdefault.jpg" alt="YouTube video thumbnail" width="480" height="360" loading="lazy" decoding="async" class="kcd-yt-facade__thumb" /><span class="kcd-yt-facade__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><polygon points="8,5 19,12 8,19" fill="currentColor" /></svg></span></button></div>
 
 ### Tech Thursday
 
@@ -57,7 +57,7 @@ Vibe coding: I've been creating my own interactive Twitch overlays! The Chat Pon
 
 ## New Bambu Studio tutorial
 
-<div class="kcd-video"><iframe src="https://www.youtube.com/embed/vBc3MmtFpw8" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<div class="kcd-video"><button type="button" class="kcd-yt-facade" data-yt-embed="vBc3MmtFpw8" aria-label="Play YouTube video"><img src="https://i.ytimg.com/vi/vBc3MmtFpw8/hqdefault.jpg" alt="YouTube video thumbnail" width="480" height="360" loading="lazy" decoding="async" class="kcd-yt-facade__thumb" /><span class="kcd-yt-facade__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><polygon points="8,5 19,12 8,19" fill="currentColor" /></svg></span></button></div>
 
 ### Stop Struggling with Bambu Studio Negative Parts
 
@@ -73,7 +73,7 @@ Please share [this video](https://youtu.be/vBc3MmtFpw8) with someone who might f
 
 ## Miscellaneous
 
-![Monthly Recap: July 2026](/assets/images/monthly-recap-july-2026/img-01.gif)
+<video class="kcd-prose-video" autoplay loop muted playsinline preload="metadata" width="512" height="512" poster="/assets/images/monthly-recap-july-2026/img-01-poster.webp" aria-label="Monthly Recap: July 2026"><source src="/assets/images/monthly-recap-july-2026/img-01.mp4" type="video/mp4" /></video>
 
 - I've been going through making clips of my Twitch stream and sharing them out on YouTube, Instagram and TikTok. (Sometimes even on Facebook, Threads and other places.)
 - I filled up all the animated emote slots for my Twitch channel, so we now have a fun dancing Glizzy, dancing goose, "hi duck" sliding in, RGB birthday cake duck, and more!

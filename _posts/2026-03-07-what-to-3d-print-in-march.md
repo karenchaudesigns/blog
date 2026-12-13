@@ -4,7 +4,7 @@ title: "What to 3D Print in March"
 date: 2026-03-07
 categories: [roundup]
 tags: [3d-printing, seasonal, ideas]
-image: /assets/images/what-to-3d-print-in-march/cover.jpg
+image: /assets/images/what-to-3d-print-in-march/cover.webp
 description: "Need some inspiration and 3D models to 3D print for March?"
 ---
 Celebrate Pi Day (3/14) and St. Patrick's Day (3/17) or get in the spirit of March Madness and the start of spring with these 3D printable designs!
@@ -15,7 +15,7 @@ Celebrate Pi Day (3/14) and St. Patrick's Day (3/17) or get in the spirit of Mar
 
 [Pies for Pi Day collection on MakerWorld](https://makerworld.com/en/collections/5414830-pies-for-pi-day)
 
-![What to 3D Print in March](/assets/images/what-to-3d-print-in-march/img-01.jpg)
+![What to 3D Print in March](/assets/images/what-to-3d-print-in-march/img-01.webp){: loading="lazy" decoding="async" width="640" height="480"}
 
 Pi Day Pie w/ 35 digits of pi
 
@@ -23,13 +23,13 @@ Pi Day Pie w/ 35 digits of pi
 
 [Download from MakerWorld](https://makerworld.com/en/models/1206438-pi-day-pie-p-3-14-memorize-up-to-35-digits-of-pi)
 
-![What to 3D Print in March](/assets/images/what-to-3d-print-in-march/img-02.jpg)
+![What to 3D Print in March](/assets/images/what-to-3d-print-in-march/img-02.webp){: loading="lazy" decoding="async" width="640" height="480"}
 
 Miniature pie | Pi-themed lattice & crust | Math π
 
 [Download from MakerWorld](https://makerworld.com/en/models/1201320-miniature-pie-pi-themed-lattice-crust-math-p)
 
-![What to 3D Print in March](/assets/images/what-to-3d-print-in-march/img-03.jpg)
+![What to 3D Print in March](/assets/images/what-to-3d-print-in-march/img-03.webp){: loading="lazy" decoding="async" width="720" height="540"}
 
 π Pi Day Pie Slice Magnets w/ Whipped Cream Swirls
 
@@ -43,9 +43,9 @@ Miniature pie | Pi-themed lattice & crust | Math π
 
 [St. Patrick's Day collection on MakerWorld](https://makerworld.com/en/collections/5481116-st-patrick-s-day)
 
-![What to 3D Print in March](/assets/images/what-to-3d-print-in-march/img-04.jpg)
+![What to 3D Print in March](/assets/images/what-to-3d-print-in-march/img-04.webp){: loading="lazy" decoding="async" width="221" height="300"}
 
-![What to 3D Print in March](/assets/images/what-to-3d-print-in-march/img-05.jpg)
+![What to 3D Print in March](/assets/images/what-to-3d-print-in-march/img-05.webp){: loading="lazy" decoding="async" width="640" height="480"}
 
 Lucky Shamrock & Shamrock Coin
 
@@ -57,7 +57,7 @@ Shamrock Coin: [Download from MakerWorld](https://makerworld.com/en/models/12221
 
 Pot for Gold Coins: [Download from MakerWorld](https://makerworld.com/en/models/1221878-cauldron-pot-fits-makerchips-tealight-candle)
 
-![What to 3D Print in March](/assets/images/what-to-3d-print-in-march/img-06.jpg)
+![What to 3D Print in March](/assets/images/what-to-3d-print-in-march/img-06.webp){: loading="lazy" decoding="async" width="435" height="327"}
 
 Kawaii Shamrock Magnet
 
@@ -67,7 +67,7 @@ Kawaii Shamrock Magnet
 
 [Download from Thangs](https://than.gs/m/1034441?affiliateCode=kcd)
 
-![What to 3D Print in March](/assets/images/what-to-3d-print-in-march/img-07.jpg)
+![What to 3D Print in March](/assets/images/what-to-3d-print-in-march/img-07.webp){: loading="lazy" decoding="async" width="1000" height="750"}
 
 [Leprechaun Duck](https://www.karenchaudesigns.com/3d/baby-ducks-free-to-a-good-home/leprechaun-duck)
 
@@ -79,9 +79,9 @@ In 2024, I designed these models to be used as magnets, featuring March themes o
 
 ["March Magnets" models on Thangs](https://thangs.com/search/%22march%20magnets%22%20creator%3A%22karenchaudesigns%22?scope=thangs&view=compact-grid&affiliateCode=kcd)
 
-![What to 3D Print in March](/assets/images/what-to-3d-print-in-march/img-08.jpg)
+![What to 3D Print in March](/assets/images/what-to-3d-print-in-march/img-08.webp){: loading="lazy" decoding="async" width="256" height="312"}
 
-![What to 3D Print in March](/assets/images/what-to-3d-print-in-march/img-09.jpg)
+![What to 3D Print in March](/assets/images/what-to-3d-print-in-march/img-09.webp){: loading="lazy" decoding="async" width="828" height="1010"}
 
 Basketball Magnet
 
@@ -89,7 +89,7 @@ Basketball Magnet
 
 [Watch demo](https://youtu.be/CLm555mbxFQ)
 
-![What to 3D Print in March](/assets/images/what-to-3d-print-in-march/img-10.jpg)
+![What to 3D Print in March](/assets/images/what-to-3d-print-in-march/img-10.webp){: loading="lazy" decoding="async" width="828" height="1010"}
 
 Pisces Sign Magnet
 
@@ -99,7 +99,7 @@ Feb 19 – March 20
 
 [Watch demo](https://youtu.be/nEu921KlZXU)
 
-![What to 3D Print in March](/assets/images/what-to-3d-print-in-march/img-11.jpg)
+![What to 3D Print in March](/assets/images/what-to-3d-print-in-march/img-11.webp){: loading="lazy" decoding="async" width="828" height="1010"}
 
 Aries Sign Magnet
 
@@ -109,7 +109,7 @@ March 21 – April 19
 
 [Watch demo](https://youtu.be/HVF-Ehd-V7k)
 
-![What to 3D Print in March](/assets/images/what-to-3d-print-in-march/img-12.jpg)
+![What to 3D Print in March](/assets/images/what-to-3d-print-in-march/img-12.webp){: loading="lazy" decoding="async" width="828" height="1010"}
 
 Kawaii Bunny Magnet
 
@@ -117,7 +117,7 @@ Kawaii Bunny Magnet
 
 [Watch demo](https://youtu.be/gcP1HVSdnjU)
 
-![What to 3D Print in March](/assets/images/what-to-3d-print-in-march/img-13.jpg)
+![What to 3D Print in March](/assets/images/what-to-3d-print-in-march/img-13.webp){: loading="lazy" decoding="async" width="828" height="1010"}
 
 Kawaii Carrot Magnet
 
@@ -125,7 +125,7 @@ Kawaii Carrot Magnet
 
 [Watch demo](https://youtu.be/e3kkbpFCsQY)
 
-![What to 3D Print in March](/assets/images/what-to-3d-print-in-march/img-14.jpg)
+![What to 3D Print in March](/assets/images/what-to-3d-print-in-march/img-14.webp){: loading="lazy" decoding="async" width="828" height="1010"}
 
 Pie with pi symbol crust and whipped cream topping
 

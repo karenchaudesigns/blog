@@ -4,10 +4,10 @@ title: "Start of something new"
 show_date: false
 categories: [personal]
 tags: [bluesky, community, 3d-printing]
-image: /assets/images/start-of-something-new/cover.jpg
+image: /assets/images/start-of-something-new/cover.webp
 description: "Bluesky, #shareyourfive, \"3D Designers Starter Pack\""
 ---
-![Link](/assets/images/start-of-something-new/img-01.jpg)
+![Link](/assets/images/start-of-something-new/img-01.webp){: loading="lazy" decoding="async" width="96" height="96"}
 
 With the move from Twitter over to Bluesky, my new social media account has been "discovered" and followed by 250+ people in less than a month! 🤯
 
@@ -23,7 +23,7 @@ This week, I decided to try launching a new weekly form of recap/highlight on so
 
 I didn't make individual posts throughout the week to share every time I published a model to MakerWorld, so to round up the week's uploads, I decided to simply take a screenshot of my latest model listings and share that as a [post](https://bsky.app/profile/karenchaudesigns.bsky.social/post/3laypvahslc2i) on Bluesky (and links/variations on Twitter, Threads, IG and YT).
 
-![Start of something new](/assets/images/start-of-something-new/img-02.jpg)
+![Start of something new](/assets/images/start-of-something-new/img-02.webp){: loading="lazy" decoding="async" width="688" height="1000"}
 
 Realizing the last five were from this week -- some fun, some functional -- and it was a Friday, I went into alliteration mode 😜
 
@@ -41,7 +41,7 @@ How will this evolve? I don't know.
 
 I think I just need to focus on making this a consistent Friday habit for now -- let's check back in after, say, five weeks? :) That'll be on Friday the 13th!
 
-![Start of something new](/assets/images/start-of-something-new/img-03.jpg)
+![Start of something new](/assets/images/start-of-something-new/img-03.webp){: loading="lazy" decoding="async" width="512" height="269"}
 
 [3D PrintingJoin the conversation](https://go.bsky.app/9Fex5Ne)
 
@@ -51,7 +51,7 @@ Every user can curate starter packs of users for others to follow (Example: ["3D
 
 There are so many good ones out there already. I still have to figure out what Bluesky starter packs would make sense for me to create...maybe super niche ones would be best?
 
-![Start of something new](/assets/images/start-of-something-new/img-04.jpg)
+![Start of something new](/assets/images/start-of-something-new/img-04.webp){: loading="lazy" decoding="async" width="1200" height="901"}
 
 I decided to take the starter pack concept to another platform -- it's a bit of a hack, but it can still work.
 

@@ -4,7 +4,7 @@ title: "Monthly Recap: March 2026"
 date: 2026-04-03
 categories: [recap]
 tags: [monthly-recap, 3d-printing, updates]
-image: /assets/images/monthly-recap-march-2026/cover.jpg
+image: /assets/images/monthly-recap-march-2026/cover.webp
 description: "A snapshot of March and plans for April."
 ---
 In the [Monthly Recap: February 2026](/2026/03/06/monthly-recap-february-2026/) post, these were my plans for March:
@@ -25,7 +25,7 @@ Read on to see how March panned out and what's coming in April!
 
 ## Content & Community
 
-![Monthly Recap: March 2026](/assets/images/monthly-recap-march-2026/img-01.jpg)
+![Monthly Recap: March 2026](/assets/images/monthly-recap-march-2026/img-01.webp){: loading="lazy" decoding="async" width="1200" height="398"}
 
 ### pezliz Presents: @KarenChauDesigns 
 Brought to you by @polymaker_3d | 3D Printing Tips, Tricks and Inspiration
@@ -38,11 +38,11 @@ For a limited time, you can watch the full VOD (with pre-show and post-show conv
 
 [Watch the VOD on Twitch](https://www.twitch.tv/pezliz/v/2722598290?sr=a&t=865s)
 
-![Monthly Recap: March 2026](/assets/images/monthly-recap-march-2026/img-02.jpg)
+![Monthly Recap: March 2026](/assets/images/monthly-recap-march-2026/img-02.webp){: loading="lazy" decoding="async" width="1200" height="675"}
 
 ### [What to 3D Print in March](/2026/03/07/what-to-3d-print-in-march/)
 
-![Monthly Recap: March 2026](/assets/images/monthly-recap-march-2026/img-03.jpg)
+![Monthly Recap: March 2026](/assets/images/monthly-recap-march-2026/img-03.webp){: loading="lazy" decoding="async" width="864" height="502"}
 
 My first print with the Snapmaker U1
 
@@ -62,7 +62,7 @@ Expect more U1 POV shots & Glizzy variations!
 
 ## New Designs & Releases
 
-![Monthly Recap: March 2026](/assets/images/monthly-recap-march-2026/img-04.jpg)
+![Monthly Recap: March 2026](/assets/images/monthly-recap-march-2026/img-04.webp){: loading="lazy" decoding="async" width="1200" height="900"}
 
 ### Glizzy got a little makeover!
 
@@ -72,19 +72,19 @@ Expect more U1 POV shots & Glizzy variations!
 
 [View details](https://www.karenchaudesigns.com/3d/glizzy)
 
-![Monthly Recap: March 2026](/assets/images/monthly-recap-march-2026/img-05.jpg)
+![Monthly Recap: March 2026](/assets/images/monthly-recap-march-2026/img-05.webp){: loading="lazy" decoding="async" width="1000" height="750"}
 
 ### Leprechaun Duck
 
 [View details](https://www.karenchaudesigns.com/3d/baby-ducks-free-to-a-good-home/leprechaun-duck)
 
-![Monthly Recap: March 2026](/assets/images/monthly-recap-march-2026/img-06.jpg)
+![Monthly Recap: March 2026](/assets/images/monthly-recap-march-2026/img-06.webp){: loading="lazy" decoding="async" width="400" height="300"}
 
 ### Easter Bunny Duck Holding an Egg
 
 [View details](https://www.karenchaudesigns.com/3d/baby-ducks-free-to-a-good-home/easter-bunny-duck-holding-an-egg)
 
-![Monthly Recap: March 2026](/assets/images/monthly-recap-march-2026/img-07.jpg)
+![Monthly Recap: March 2026](/assets/images/monthly-recap-march-2026/img-07.webp){: loading="lazy" decoding="async" width="1200" height="900"}
 
 ### Cute Little Hatching Duck
 

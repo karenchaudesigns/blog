@@ -5,7 +5,7 @@ title: "12 Days of Christmas
 date: 2025-12-03
 categories: [roundup]
 tags: [christmas, 3d-printing, seasonal]
-image: /assets/images/12-days-of-christmas/cover.jpg
+image: /assets/images/12-days-of-christmas/cover.webp
 description: "aka 12 Ducks of Christmas"
 ---
 ### aka 12 Days of Christmas (Ducks)
@@ -22,7 +22,7 @@ Your support through Boost Tokens, memberships and tips allows me to continue to
 
 ### Full song
 
-<div class="kcd-video"><iframe src="https://www.youtube.com/embed/JJi6HHiorAc" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<div class="kcd-video"><button type="button" class="kcd-yt-facade" data-yt-embed="JJi6HHiorAc" aria-label="Play YouTube video"><img src="https://i.ytimg.com/vi/JJi6HHiorAc/hqdefault.jpg" alt="YouTube video thumbnail" width="480" height="360" loading="lazy" decoding="async" class="kcd-yt-facade__thumb" /><span class="kcd-yt-facade__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><polygon points="8,5 19,12 8,19" fill="currentColor" /></svg></span></button></div>
 
 [Watch on YouTube](https://youtu.be/JJi6HHiorAc)
 
@@ -30,58 +30,58 @@ Your support through Boost Tokens, memberships and tips allows me to continue to
 
 ## 🎶On the twelfth day of Christmas, my printer printed me...
 
-<div class="kcd-video"><iframe src="https://www.youtube.com/embed/urLKw8JYsTY" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<div class="kcd-video"><button type="button" class="kcd-yt-facade" data-yt-embed="urLKw8JYsTY" aria-label="Play YouTube video"><img src="https://i.ytimg.com/vi/urLKw8JYsTY/hqdefault.jpg" alt="YouTube video thumbnail" width="480" height="360" loading="lazy" decoding="async" class="kcd-yt-facade__thumb" /><span class="kcd-yt-facade__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><polygon points="8,5 19,12 8,19" fill="currentColor" /></svg></span></button></div>
 
 ### [twelve ducks-a-gifting](https://www.karenchaudesigns.com/3d/baby-ducks-free-to-a-good-home/cute-little-duck-with-gift-box-and-gift-bow)
 
-<div class="kcd-video"><iframe src="https://www.youtube.com/embed/ED2XLl5tuf8" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<div class="kcd-video"><button type="button" class="kcd-yt-facade" data-yt-embed="ED2XLl5tuf8" aria-label="Play YouTube video"><img src="https://i.ytimg.com/vi/ED2XLl5tuf8/hqdefault.jpg" alt="YouTube video thumbnail" width="480" height="360" loading="lazy" decoding="async" class="kcd-yt-facade__thumb" /><span class="kcd-yt-facade__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><polygon points="8,5 19,12 8,19" fill="currentColor" /></svg></span></button></div>
 
 ### [eleven duckies gnoming](https://www.karenchaudesigns.com/3d/baby-ducks-free-to-a-good-home/cute-little-gnome-duck)
 
-<div class="kcd-video"><iframe src="https://www.youtube.com/embed/DJ-3w-SrevU" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<div class="kcd-video"><button type="button" class="kcd-yt-facade" data-yt-embed="DJ-3w-SrevU" aria-label="Play YouTube video"><img src="https://i.ytimg.com/vi/DJ-3w-SrevU/hqdefault.jpg" alt="YouTube video thumbnail" width="480" height="360" loading="lazy" decoding="async" class="kcd-yt-facade__thumb" /><span class="kcd-yt-facade__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><polygon points="8,5 19,12 8,19" fill="currentColor" /></svg></span></button></div>
 
 ### [ten elf ducks helping](https://www.karenchaudesigns.com/3d/baby-ducks-free-to-a-good-home/cute-little-elf-duck)
 
-<div class="kcd-video"><iframe src="https://www.youtube.com/embed/Wp3s7Id46Kk" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<div class="kcd-video"><button type="button" class="kcd-yt-facade" data-yt-embed="Wp3s7Id46Kk" aria-label="Play YouTube video"><img src="https://i.ytimg.com/vi/Wp3s7Id46Kk/hqdefault.jpg" alt="YouTube video thumbnail" width="480" height="360" loading="lazy" decoding="async" class="kcd-yt-facade__thumb" /><span class="kcd-yt-facade__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><polygon points="8,5 19,12 8,19" fill="currentColor" /></svg></span></button></div>
 
 ### [nine reinducks jingling](https://www.karenchaudesigns.com/3d/baby-ducks-free-to-a-good-home/cute-little-reinduck)
 
-<div class="kcd-video"><iframe src="https://www.youtube.com/embed/BMKwu3MwwHk" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<div class="kcd-video"><button type="button" class="kcd-yt-facade" data-yt-embed="BMKwu3MwwHk" aria-label="Play YouTube video"><img src="https://i.ytimg.com/vi/BMKwu3MwwHk/hqdefault.jpg" alt="YouTube video thumbnail" width="480" height="360" loading="lazy" decoding="async" class="kcd-yt-facade__thumb" /><span class="kcd-yt-facade__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><polygon points="8,5 19,12 8,19" fill="currentColor" /></svg></span></button></div>
 
 ### [eight ducks-a-decking](https://www.karenchaudesigns.com/3d/baby-ducks-free-to-a-good-home/cute-little-duck-decorating-for-christmas-with-holly)
 
-<div class="kcd-video"><iframe src="https://www.youtube.com/embed/AJwvkWHEBEE" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<div class="kcd-video"><button type="button" class="kcd-yt-facade" data-yt-embed="AJwvkWHEBEE" aria-label="Play YouTube video"><img src="https://i.ytimg.com/vi/AJwvkWHEBEE/hqdefault.jpg" alt="YouTube video thumbnail" width="480" height="360" loading="lazy" decoding="async" class="kcd-yt-facade__thumb" /><span class="kcd-yt-facade__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><polygon points="8,5 19,12 8,19" fill="currentColor" /></svg></span></button></div>
 
 ### [seven ducks-a-caroling](https://www.karenchaudesigns.com/3d/baby-ducks-free-to-a-good-home/cute-little-duck-caroler)
 
-<div class="kcd-video"><iframe src="https://www.youtube.com/embed/Fx-W15KcOoY" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<div class="kcd-video"><button type="button" class="kcd-yt-facade" data-yt-embed="Fx-W15KcOoY" aria-label="Play YouTube video"><img src="https://i.ytimg.com/vi/Fx-W15KcOoY/hqdefault.jpg" alt="YouTube video thumbnail" width="480" height="360" loading="lazy" decoding="async" class="kcd-yt-facade__thumb" /><span class="kcd-yt-facade__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><polygon points="8,5 19,12 8,19" fill="currentColor" /></svg></span></button></div>
 
 ### [six ducks ho-ho-ho-ing](https://www.karenchaudesigns.com/3d/baby-ducks-free-to-a-good-home/cute-little-santa-duck)
 
-<div class="kcd-video"><iframe src="https://www.youtube.com/embed/6wAMLZ4gvGQ" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<div class="kcd-video"><button type="button" class="kcd-yt-facade" data-yt-embed="6wAMLZ4gvGQ" aria-label="Play YouTube video"><img src="https://i.ytimg.com/vi/6wAMLZ4gvGQ/hqdefault.jpg" alt="YouTube video thumbnail" width="480" height="360" loading="lazy" decoding="async" class="kcd-yt-facade__thumb" /><span class="kcd-yt-facade__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><polygon points="8,5 19,12 8,19" fill="currentColor" /></svg></span></button></div>
 
 ### [five golden gingerbread ducks](https://www.karenchaudesigns.com/3d/baby-ducks-free-to-a-good-home/cute-little-gingerbread-ducks)
 
-<div class="kcd-video"><iframe src="https://www.youtube.com/embed/p6xyW5f8zE0" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<div class="kcd-video"><button type="button" class="kcd-yt-facade" data-yt-embed="p6xyW5f8zE0" aria-label="Play YouTube video"><img src="https://i.ytimg.com/vi/p6xyW5f8zE0/hqdefault.jpg" alt="YouTube video thumbnail" width="480" height="360" loading="lazy" decoding="async" class="kcd-yt-facade__thumb" /><span class="kcd-yt-facade__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><polygon points="8,5 19,12 8,19" fill="currentColor" /></svg></span></button></div>
 
 ### [four skiing ducks](https://www.karenchaudesigns.com/3d/baby-ducks-free-to-a-good-home/cute-little-ski-duck)
 
-<div class="kcd-video"><iframe src="https://www.youtube.com/embed/u-DcGXHardo" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<div class="kcd-video"><button type="button" class="kcd-yt-facade" data-yt-embed="u-DcGXHardo" aria-label="Play YouTube video"><img src="https://i.ytimg.com/vi/u-DcGXHardo/hqdefault.jpg" alt="YouTube video thumbnail" width="480" height="360" loading="lazy" decoding="async" class="kcd-yt-facade__thumb" /><span class="kcd-yt-facade__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><polygon points="8,5 19,12 8,19" fill="currentColor" /></svg></span></button></div>
 
 ### [three cozy ducks](https://www.karenchaudesigns.com/3d/baby-ducks-free-to-a-good-home/cozy-duck)
 
-<div class="kcd-video"><iframe src="https://www.youtube.com/embed/g2DnX9O2L-k" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<div class="kcd-video"><button type="button" class="kcd-yt-facade" data-yt-embed="g2DnX9O2L-k" aria-label="Play YouTube video"><img src="https://i.ytimg.com/vi/g2DnX9O2L-k/hqdefault.jpg" alt="YouTube video thumbnail" width="480" height="360" loading="lazy" decoding="async" class="kcd-yt-facade__thumb" /><span class="kcd-yt-facade__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><polygon points="8,5 19,12 8,19" fill="currentColor" /></svg></span></button></div>
 
 ### [two snowman ducks](https://www.karenchaudesigns.com/3d/baby-ducks-free-to-a-good-home/cute-little-snowduck)
 
-<div class="kcd-video"><iframe src="https://www.youtube.com/embed/uvre837ITfI" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<div class="kcd-video"><button type="button" class="kcd-yt-facade" data-yt-embed="uvre837ITfI" aria-label="Play YouTube video"><img src="https://i.ytimg.com/vi/uvre837ITfI/hqdefault.jpg" alt="YouTube video thumbnail" width="480" height="360" loading="lazy" decoding="async" class="kcd-yt-facade__thumb" /><span class="kcd-yt-facade__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><polygon points="8,5 19,12 8,19" fill="currentColor" /></svg></span></button></div>
 
 ### and a [cute little duck in a fir tree](https://www.karenchaudesigns.com/3d/baby-ducks-free-to-a-good-home/cute-little-duck-in-a-fir-tree)
 
 [What else should my printer print me for Christmas?](https://www.karenchaudesigns.com/connect) 🤔
 
 ![12 Days of Christmas 
-(my printer printed me...)](/assets/images/12-days-of-christmas/img-01.jpg)
+(my printer printed me...)](/assets/images/12-days-of-christmas/img-01.webp){: loading="lazy" decoding="async" width="547" height="513"}
 
 I love seeing everyone's makes 🥰
 

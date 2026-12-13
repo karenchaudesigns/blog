@@ -4,7 +4,7 @@ title: "Monthly Recap: August 2026"
 date: 2026-09-07
 categories: [recap]
 tags: [monthly-recap, 3d-printing, updates]
-image: /assets/images/monthly-recap-august-2026/cover.jpg
+image: /assets/images/monthly-recap-august-2026/cover.webp
 description: "A snapshot of August and a look into September"
 ---
 In the [Monthly Recap: July 2026](/2026/08/05/monthly-recap-july-2026/) post, these were my plans for August:
@@ -22,7 +22,7 @@ Read on to see how August panned out and what's happening in September!
 
 As you can see from the stats, I've been streaming quite a bit more than I did in [July](/2026/08/05/monthly-recap-july-2026/).
 
-![Monthly Recap: August 2026](/assets/images/monthly-recap-august-2026/img-01.jpg)
+![Monthly Recap: August 2026](/assets/images/monthly-recap-august-2026/img-01.webp){: loading="lazy" decoding="async" width="538" height="491"}
 
 Besides for my scheduled streams (most of which went much longer than scheduled), you may have seen me on other Twitch channels:
 
@@ -31,15 +31,15 @@ Besides for my scheduled streams (most of which went much longer than scheduled)
 
 ### A recap and a peek into my streams
 
-<div class="kcd-video"><iframe src="https://www.youtube.com/embed/46cL6Zj3lq4" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<div class="kcd-video"><button type="button" class="kcd-yt-facade" data-yt-embed="46cL6Zj3lq4" aria-label="Play YouTube video"><img src="https://i.ytimg.com/vi/46cL6Zj3lq4/hqdefault.jpg" alt="YouTube video thumbnail" width="480" height="360" loading="lazy" decoding="async" class="kcd-yt-facade__thumb" /><span class="kcd-yt-facade__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><polygon points="8,5 19,12 8,19" fill="currentColor" /></svg></span></button></div>
 
 I've stayed consistent with sculpting ducks on my Monday morning "Start the Week & Sculpt" streams, so much so that I've been forgetting and falling behind on publishing the completed ducks in my excitement to start designing the next one!
 
-<div class="kcd-video"><iframe src="https://www.youtube.com/embed/lE0TmE5R3o4" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<div class="kcd-video"><button type="button" class="kcd-yt-facade" data-yt-embed="lE0TmE5R3o4" aria-label="Play YouTube video"><img src="https://i.ytimg.com/vi/lE0TmE5R3o4/hqdefault.jpg" alt="YouTube video thumbnail" width="480" height="360" loading="lazy" decoding="async" class="kcd-yt-facade__thumb" /><span class="kcd-yt-facade__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><polygon points="8,5 19,12 8,19" fill="currentColor" /></svg></span></button></div>
 
 My "Wingin' it Wednesday" streams have been quite a variety, ranging from working on designs to working on my attachment to scrap materials in my attempt to declutter my workspace.
 
-<div class="kcd-video"><iframe src="https://www.youtube.com/embed/ZlKT-0urpYg" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<div class="kcd-video"><button type="button" class="kcd-yt-facade" data-yt-embed="ZlKT-0urpYg" aria-label="Play YouTube video"><img src="https://i.ytimg.com/vi/ZlKT-0urpYg/hqdefault.jpg" alt="YouTube video thumbnail" width="480" height="360" loading="lazy" decoding="async" class="kcd-yt-facade__thumb" /><span class="kcd-yt-facade__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><polygon points="8,5 19,12 8,19" fill="currentColor" /></svg></span></button></div>
 
 "Tech Thursday" streams have been more or less focused on the Duck Duck Guess game, as it was one of my goals for the month to host a community game stream with a guest. Of course, playing around with improving different aspects of my stream setup is an ever-evolving process.
 
@@ -55,7 +55,7 @@ Thanks to everyone who has stopped by to say hi, kept me company and encouraged 
 
 This month was a really fun month of a mix of getting things done while having fun hanging out with people.
 
-![Monthly Recap: August 2026](/assets/images/monthly-recap-august-2026/img-02.jpg)
+![Monthly Recap: August 2026](/assets/images/monthly-recap-august-2026/img-02.webp){: loading="lazy" decoding="async" width="384" height="512"}
 
 [Hype Duck & Kawaii Face White Glossy MugThe Hype Duck graphic on one side & the kawaii face on the other. Enjoy!](https://karenchaudesigns-shop.fourthwall.com/products/hype-duck-kawaii-face-white-glossy-mug)
 
@@ -74,7 +74,7 @@ Thanks to [@TechJeeper](https://x.com/TechJeeper/status/2072688735557165190?s=20
 
 3D models & YT video
 
-![Monthly Recap: August 2026](/assets/images/monthly-recap-august-2026/img-03.jpg)
+![Monthly Recap: August 2026](/assets/images/monthly-recap-august-2026/img-03.webp){: loading="lazy" decoding="async" width="800" height="600"}
 
 ⭐ New 3D Model
 
@@ -82,7 +82,7 @@ Jo the Coffee Duck
 
 [Download from MakerWorld](https://makerworld.com/en/models/3153642-jo-the-coffee-duck)
 
-![Monthly Recap: August 2026](/assets/images/monthly-recap-august-2026/img-04.jpg)
+![Monthly Recap: August 2026](/assets/images/monthly-recap-august-2026/img-04.webp){: loading="lazy" decoding="async" width="800" height="600"}
 
 ⭐ New 3D Model
 
@@ -90,7 +90,7 @@ Mack the Apple Duck
 
 [Download from Printables](https://makerworld.com/en/models/3181083-mack-the-apple-duck)
 
-![Monthly Recap: August 2026](/assets/images/monthly-recap-august-2026/img-05.jpg)
+![Monthly Recap: August 2026](/assets/images/monthly-recap-august-2026/img-05.webp){: loading="lazy" decoding="async" width="800" height="600"}
 
 ⭐ New 3D Model
 
@@ -98,7 +98,7 @@ Captain Duckington
 
 [Download from Printables](https://www.printables.com/model/1812534-captain-duckington-cruise-duck-toy-cute-nautical-d)
 
-![Monthly Recap: August 2026](/assets/images/monthly-recap-august-2026/img-06.jpg)
+![Monthly Recap: August 2026](/assets/images/monthly-recap-august-2026/img-06.webp){: loading="lazy" decoding="async" width="800" height="600"}
 
 ⭐ New 3D Model
 
@@ -106,7 +106,7 @@ Captain Duckington
 
 [Download from MakerWorld](https://makerworld.com/en/models/3153642-jo-the-coffee-duck)
 
-![Monthly Recap: August 2026](/assets/images/monthly-recap-august-2026/img-07.jpg)
+![Monthly Recap: August 2026](/assets/images/monthly-recap-august-2026/img-07.webp){: loading="lazy" decoding="async" width="800" height="600"}
 
 ⭐ New 3D Model
 
@@ -115,7 +115,7 @@ Captain Duckington
 Available on: 
 [MAKERWORLD](https://makerworld.com/en/models/3242274-borrow-a-cup-office-breakroom-signage) | [CULTS3D](https://cults3d.com/:4849680) | [THANGS](https://than.gs/m/1595978?affiliateCode=kcd) | [PRINTABLES](https://www.printables.com/model/1828845-borrow-a-cup-office-breakroom-signage)
 
-![Monthly Recap: August 2026](/assets/images/monthly-recap-august-2026/img-08.jpg)
+![Monthly Recap: August 2026](/assets/images/monthly-recap-august-2026/img-08.webp){: loading="lazy" decoding="async" width="800" height="600"}
 
 ⭐ New 3D Model
 
@@ -134,9 +134,9 @@ Please share [this video](https://youtu.be/7MCo4ZNlbjc) with someone who might f
 
 [Watch on YouTube](https://youtu.be/7MCo4ZNlbjc)
 
-<div class="kcd-video"><iframe src="https://www.youtube.com/embed/7MCo4ZNlbjc" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<div class="kcd-video"><button type="button" class="kcd-yt-facade" data-yt-embed="7MCo4ZNlbjc" aria-label="Play YouTube video"><img src="https://i.ytimg.com/vi/7MCo4ZNlbjc/hqdefault.jpg" alt="YouTube video thumbnail" width="480" height="360" loading="lazy" decoding="async" class="kcd-yt-facade__thumb" /><span class="kcd-yt-facade__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><polygon points="8,5 19,12 8,19" fill="currentColor" /></svg></span></button></div>
 
-![Monthly Recap: August 2026](/assets/images/monthly-recap-august-2026/img-09.jpg)
+![Monthly Recap: August 2026](/assets/images/monthly-recap-august-2026/img-09.webp){: loading="lazy" decoding="async" width="800" height="451"}
 
 ## Duck Duck Goose Guess
 
@@ -154,9 +154,9 @@ Here's the recording of the interview shared over on YouTube:
 
 [How Karen Chau Designs Her 3D-Printed Ducks and TPU Squeaky Toys](https://youtu.be/YjlVhpeiljI?si=Mykdu37BL-e512gV)
 
-<div class="kcd-video"><iframe src="https://www.youtube.com/embed/YjlVhpeiljI" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<div class="kcd-video"><button type="button" class="kcd-yt-facade" data-yt-embed="YjlVhpeiljI" aria-label="Play YouTube video"><img src="https://i.ytimg.com/vi/YjlVhpeiljI/hqdefault.jpg" alt="YouTube video thumbnail" width="480" height="360" loading="lazy" decoding="async" class="kcd-yt-facade__thumb" /><span class="kcd-yt-facade__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><polygon points="8,5 19,12 8,19" fill="currentColor" /></svg></span></button></div>
 
-![Monthly Recap: August 2026](/assets/images/monthly-recap-august-2026/img-10.jpg)
+![Monthly Recap: August 2026](/assets/images/monthly-recap-august-2026/img-10.webp){: loading="lazy" decoding="async" width="1048" height="1005"}
 
 ## Cookiecad filament
 
@@ -176,7 +176,7 @@ BTW, they sent me a few spools of their filament -- stay tuned to see what I pri
 
 (It's already a week into September as I'm writing this monthly recap blog post)
 
-![Monthly Recap: August 2026](/assets/images/monthly-recap-august-2026/img-11.jpg)
+![Monthly Recap: August 2026](/assets/images/monthly-recap-august-2026/img-11.webp){: loading="lazy" decoding="async" width="692" height="237"}
 
 My ducks will be featured for the next Virtual Wine & Paint event hosted by Asylum Life!
 

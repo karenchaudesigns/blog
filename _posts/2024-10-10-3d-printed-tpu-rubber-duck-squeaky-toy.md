@@ -4,7 +4,7 @@ title: "3D Printed TPU Rubber Duck Squeaky Toy"
 show_date: false
 categories: [tutorial]
 tags: [tpu, ducks, squeaky-toy, 3d-printing]
-image: /assets/images/3d-printed-tpu-rubber-duck-squeaky-toy/cover.jpg
+image: /assets/images/3d-printed-tpu-rubber-duck-squeaky-toy/cover.webp
 description: "3D print your own squeaky toy rubber duck at home!"
 ---
 ### I designed the first animal to be used with "The Squeaker!" by SpoolDesigns
@@ -17,7 +17,7 @@ To celebrate the launch of ["The Squeaker!"](https://makerworld.com/en/models/57
 
 ## Instructions
 
-![3D Printed TPU Rubber Duck Squeaky Toy](/assets/images/3d-printed-tpu-rubber-duck-squeaky-toy/img-01.jpg)
+![3D Printed TPU Rubber Duck Squeaky Toy](/assets/images/3d-printed-tpu-rubber-duck-squeaky-toy/img-01.webp){: loading="lazy" decoding="async" width="723" height="542"}
 
 ## Step 1
 
@@ -29,7 +29,7 @@ To celebrate the launch of ["The Squeaker!"](https://makerworld.com/en/models/57
 
 Follow the instructions closely to print out the Reed & Squeaker Tube parts and carefully assemble "The Squeaker!" and test for sound.
 
-![3D Printed TPU Rubber Duck Squeaky Toy](/assets/images/3d-printed-tpu-rubber-duck-squeaky-toy/img-02.jpg)
+![3D Printed TPU Rubber Duck Squeaky Toy](/assets/images/3d-printed-tpu-rubber-duck-squeaky-toy/img-02.webp){: loading="lazy" decoding="async" width="908" height="908"}
 
 ## Step 2
 
@@ -44,7 +44,7 @@ Use the provided 3MF file to print the duck.
 - The 3MF file is configured to be compatible with ["The Squeaker!"](https://makerworld.com/en/models/579374#profileId-500144)
 - The STL file is included for your regular non-squeaky printing purposes.
 
-![3D Printed TPU Rubber Duck Squeaky Toy](/assets/images/3d-printed-tpu-rubber-duck-squeaky-toy/img-03.gif)
+<video class="kcd-prose-video" autoplay loop muted playsinline preload="metadata" width="480" height="720" poster="/assets/images/3d-printed-tpu-rubber-duck-squeaky-toy/img-03-poster.webp" aria-label="3D Printed TPU Rubber Duck Squeaky Toy"><source src="/assets/images/3d-printed-tpu-rubber-duck-squeaky-toy/img-03.mp4" type="video/mp4" /></video>
 
 ## Step 3
 
@@ -82,8 +82,8 @@ Check out the Ducks page for my duck model collection!
 [→ Go to 3D Printing Filament supply page](https://www.karenchaudesigns.com/supplies/3d-printing-filament)
 
 <div class="kcd-gallery">
-  <img src="/assets/images/3d-printed-tpu-rubber-duck-squeaky-toy/img-04.jpg" alt="3D Printed TPU Rubber Duck Squeaky Toy" loading="lazy" />
-  <img src="/assets/images/3d-printed-tpu-rubber-duck-squeaky-toy/img-05.jpg" alt="3D Printed TPU Rubber Duck Squeaky Toy" loading="lazy" />
+  <img src="/assets/images/3d-printed-tpu-rubber-duck-squeaky-toy/img-04.webp" alt="3D Printed TPU Rubber Duck Squeaky Toy" width="1200" height="1600" loading="lazy" decoding="async" />
+  <img src="/assets/images/3d-printed-tpu-rubber-duck-squeaky-toy/img-05.webp" alt="3D Printed TPU Rubber Duck Squeaky Toy" width="1200" height="900" loading="lazy" decoding="async" />
 </div>
 
 ## More TPU squeaky toys!
@@ -96,14 +96,14 @@ See my other TPU squeaky toy models on the [squeaky](https://www.karenchaudesign
 
 ## Related models
 
-![3D Printed TPU Rubber Duck Squeaky Toy](/assets/images/3d-printed-tpu-rubber-duck-squeaky-toy/img-06.jpg)
+![3D Printed TPU Rubber Duck Squeaky Toy](/assets/images/3d-printed-tpu-rubber-duck-squeaky-toy/img-06.webp){: loading="lazy" decoding="async" width="547" height="411"}
 
 [12 Days of Christmas (Ducks)](/2025/12/03/12-days-of-christmas/)
 
-![3D Printed TPU Rubber Duck Squeaky Toy](/assets/images/3d-printed-tpu-rubber-duck-squeaky-toy/img-07.jpg)
+![3D Printed TPU Rubber Duck Squeaky Toy](/assets/images/3d-printed-tpu-rubber-duck-squeaky-toy/img-07.webp){: loading="lazy" decoding="async" width="547" height="411"}
 
 [Cute Little Snowduck](https://www.karenchaudesigns.com/3d/baby-ducks-free-to-a-good-home/cute-little-snowduck)
 
-![3D Printed TPU Rubber Duck Squeaky Toy](/assets/images/3d-printed-tpu-rubber-duck-squeaky-toy/img-08.jpg)
+![3D Printed TPU Rubber Duck Squeaky Toy](/assets/images/3d-printed-tpu-rubber-duck-squeaky-toy/img-08.webp){: loading="lazy" decoding="async" width="397" height="298"}
 
 [Baby ducks | Free to a good home](https://www.karenchaudesigns.com/3d/baby-ducks-free-to-a-good-home)

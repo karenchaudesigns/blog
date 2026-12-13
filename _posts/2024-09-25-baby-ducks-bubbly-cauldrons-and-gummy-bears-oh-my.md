@@ -4,7 +4,7 @@ title: "Baby ducks, bubbly cauldrons and gummy bears -- oh my!"
 show_date: false
 categories: [devlog]
 tags: [nomad-sculpt, ducks, 3d-modeling]
-image: /assets/images/baby-ducks-bubbly-cauldrons-and-gummy-bears-oh-my/cover.jpg
+image: /assets/images/baby-ducks-bubbly-cauldrons-and-gummy-bears-oh-my/cover.webp
 description: "I've been continuing to digitally sculpt 3D models on my iPad using the Nomad Sculpt app."
 ---
 Here are my latest 3D printable designs!
@@ -40,11 +40,11 @@ I can't get over how adorable the baby ducks are...and THEY FLOAT!
 [Download Baby Ducks from Thangs](https://than.gs/m/1121799?affiliateCode=kcd)
 
 <div class="kcd-gallery">
-  <img src="/assets/images/baby-ducks-bubbly-cauldrons-and-gummy-bears-oh-my/img-01.jpg" alt="Baby ducks, bubbly cauldrons and gummy bears -- oh my!" loading="lazy" />
-  <img src="/assets/images/baby-ducks-bubbly-cauldrons-and-gummy-bears-oh-my/img-02.jpg" alt="Baby ducks, bubbly cauldrons and gummy bears -- oh my!" loading="lazy" />
+  <img src="/assets/images/baby-ducks-bubbly-cauldrons-and-gummy-bears-oh-my/img-01.webp" alt="Baby ducks, bubbly cauldrons and gummy bears -- oh my!" width="1200" height="900" loading="lazy" decoding="async" />
+  <img src="/assets/images/baby-ducks-bubbly-cauldrons-and-gummy-bears-oh-my/img-02.webp" alt="Baby ducks, bubbly cauldrons and gummy bears -- oh my!" width="1000" height="1220" loading="lazy" decoding="async" />
 </div>
 
-![Baby ducks, bubbly cauldrons and gummy bears -- oh my!](/assets/images/baby-ducks-bubbly-cauldrons-and-gummy-bears-oh-my/img-03.jpg)
+![Baby ducks, bubbly cauldrons and gummy bears -- oh my!](/assets/images/baby-ducks-bubbly-cauldrons-and-gummy-bears-oh-my/img-03.webp){: loading="lazy" decoding="async" width="510" height="510"}
 
 ## Bubbly Cauldrons
 
@@ -56,7 +56,7 @@ Take a peek! [Watch YT short](https://youtube.com/shorts/-QlnNlLgwk4)
 
 I'm currently testing out a few prototypes for this bubbly cauldron design, but I plan to release the files for my [Printables club members](https://www.printables.com/@karenchaudesigns#join:1074) and [Thangs members](https://thangs.com/designer/karenchaudesigns/memberships?affiliateCode=kcd) as well as make them available for purchase on Cults3D, Thangs, and Printables.
 
-![Baby ducks, bubbly cauldrons and gummy bears -- oh my!](/assets/images/baby-ducks-bubbly-cauldrons-and-gummy-bears-oh-my/img-04.jpg)
+![Baby ducks, bubbly cauldrons and gummy bears -- oh my!](/assets/images/baby-ducks-bubbly-cauldrons-and-gummy-bears-oh-my/img-04.webp){: loading="lazy" decoding="async" width="1000" height="1220"}
 
 Last year, I designed some fun [articulated keychains and fidgets](https://than.gs/c/61575?affiliateCode=kcd) for Halloween, including ghosts, pumpkins, and candy corn.
 
