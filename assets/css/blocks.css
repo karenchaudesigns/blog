@@ -646,3 +646,143 @@ body.kcd-site {
 }
 .kcd-btn--primary { background: var(--btn-primary-bg); border-color: var(--btn-primary-bg); color: var(--btn-primary-fg); }
 .kcd-btn--primary:hover { background: var(--btn-primary-hover); border-color: var(--btn-primary-hover); color: var(--btn-primary-fg); }
+
+/* Twitch Overlays Page */
+.kcd-overlays-main {
+  padding-top: 2rem;
+  padding-bottom: 3rem;
+}
+.kcd-overlays-hero {
+  background: var(--bg-card);
+  border: 1px solid var(--border-default);
+  border-radius: 18px;
+  padding: 2rem;
+  margin-bottom: 2.25rem;
+}
+.kcd-overlays-hero h1 {
+  margin: 0.75rem 0 0.5rem;
+  color: var(--text-primary);
+  font-size: 2.1rem;
+  line-height: 1.2;
+}
+.kcd-overlays-lead {
+  margin: 0 0 1.35rem;
+  max-width: 68ch;
+  color: var(--text-body);
+}
+.kcd-overlays-lead a {
+  color: var(--link-pink);
+  font-weight: 600;
+}
+.kcd-overlays-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+.kcd-overlays-actions .kcd-btn,
+.kcd-overlay-card__foot .kcd-btn {
+  gap: 0.45rem;
+  padding: 0.55rem 1.05rem;
+  font-size: 0.88rem;
+}
+.kcd-icon {
+  width: 1em;
+  height: 1em;
+  display: inline-block;
+  flex-shrink: 0;
+}
+.kcd-overlays-section-head {
+  margin-bottom: 1.25rem;
+}
+.kcd-overlays-section-head h2 {
+  margin: 0 0 0.25rem;
+  color: var(--text-primary);
+  font-size: 1.45rem;
+}
+.kcd-overlays-section-head p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+.kcd-overlays-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+@media (max-width: 720px) {
+  .kcd-overlays-grid {
+    grid-template-columns: 1fr;
+  }
+  .kcd-overlays-hero {
+    padding: 1.4rem;
+  }
+}
+.kcd-overlay-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-default);
+  border-radius: 16px;
+  padding: 1.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+.kcd-overlay-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--border-strong);
+  box-shadow: 0 8px 24px rgba(27, 31, 46, 0.08);
+}
+.kcd-overlay-card__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+.kcd-overlay-card__head h3 {
+  margin: 0;
+  color: var(--text-primary);
+  font-size: 1.15rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+.kcd-overlay-card__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-default);
+  color: var(--text-primary);
+  font-size: 0.95rem;
+}
+.kcd-overlay-card__badge {
+  background: var(--teal-bg);
+  color: var(--teal-text);
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.kcd-overlay-card__desc {
+  margin: 0;
+  color: var(--text-body);
+  font-size: 0.94rem;
+  line-height: 1.6;
+}
+.kcd-overlay-card__repo {
+  margin: 0;
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+.kcd-overlay-card__foot {
+  margin-top: auto;
+  padding-top: 0.35rem;
+}
+

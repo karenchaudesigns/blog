@@ -66,7 +66,7 @@ Doing whatever gets my attention. I've done various things in this time slot. Re
 - Problem: Having scheduled streams 4 days in a row is draining and doesn't leave me with as much flexibility for catching up on things as I'd like -- I skipped last week's Wingin' it Wednesday stream to give myself a bit of a reset.
 - Solution: Removing this scheduled stream and really "wingin' it" by having impromptu streams on Wednesdays when I feel like it.
 - Thursday 1-5pm: "Tech Thursday" 
-Work on anything that's tech related, including vibe coding [overlays](https://www.karenchaudesigns.com/twitch/overlays) for my stream, updating my stream setup (OBS scenes, Stream Deck, Streamer.bot), and 3D printing/slicing.
+Work on anything that's tech related, including vibe coding [overlays](https://blog.karenchaudesigns.com/twitch/overlays/) for my stream, updating my stream setup (OBS scenes, Stream Deck, Streamer.bot), and 3D printing/slicing.
 - NOTE: This series has been pretty good -- probably the one least in need of changing.
 
 See below for more thoughts and plans to experiment with an updated stream schedule!
