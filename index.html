@@ -8,16 +8,48 @@ title: Blog — Karen Chau Designs
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>{{ page.title }}</title>
+  <meta name="description" content="{{ site.description | escape }}" />
+  <link rel="canonical" href="{{ page.url | absolute_url }}" />
+  <meta property="og:site_name" content="{{ site.title | escape }}" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="{{ page.title | escape }}" />
+  <meta property="og:description" content="{{ site.description | escape }}" />
+  <meta property="og:url" content="{{ page.url | absolute_url }}" />
+  <meta property="og:image" content="{{ '/assets/images/og-cover.png' | absolute_url }}" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="{{ page.title | escape }}" />
+  <meta name="twitter:description" content="{{ site.description | escape }}" />
+  <meta name="twitter:image" content="{{ '/assets/images/og-cover.png' | absolute_url }}" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="{{ '/assets/css/blocks.css' | relative_url }}" />
   {% include head-extras.html %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": {{ site.title | jsonify }},
+        "url": {{ '/' | absolute_url | jsonify }}
+      },
+      {
+        "@type": "Organization",
+        "name": "Karen Chau Designs",
+        "url": "https://www.karenchaudesigns.com/",
+        "logo": {{ '/assets/apple-touch-icon.png' | absolute_url | jsonify }},
+        "email": "karen@karenchaudesigns.com"
+      }
+    ]
+  }
+  </script>
 </head>
 <body class="kcd-site">
+  <a class="kcd-skip-link" href="#main-content">Skip to main content</a>
   {% include header.html %}
 
-  <main class="kcd-container kcd-main">
+  <main class="kcd-container kcd-main" id="main-content">
     <section class="kcd-hero">
       <h1>Blog &amp; Studio Notes</h1>
       <p>Monthly recaps, 3D printing ideas, behind-the-scenes design notes, and updates from a multi-passionate creative.</p>

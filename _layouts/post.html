@@ -4,19 +4,20 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>{{ page.title }} — Karen Chau Designs</title>
-  {% if page.description %}
-    <meta name="description" content="{{ page.description | escape }}" />
-    <meta property="og:description" content="{{ page.description | escape }}" />
-  {% endif %}
+  {% assign post_desc = page.description | default: site.description | strip_html | normalize_whitespace | truncate: 160 %}
+  <meta name="description" content="{{ post_desc | escape }}" />
+  <link rel="canonical" href="{{ page.url | absolute_url }}" />
+  <meta property="og:site_name" content="{{ site.title | escape }}" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="{{ page.title | escape }} — Karen Chau Designs" />
+  <meta property="og:description" content="{{ post_desc | escape }}" />
   <meta property="og:url" content="{{ page.url | absolute_url }}" />
-  {% if page.image %}
-    <meta property="og:image" content="{{ page.image | absolute_url }}" />
-    <meta name="twitter:card" content="summary_large_image" />
-  {% else %}
-    <meta name="twitter:card" content="summary" />
-  {% endif %}
+  {% assign post_og_image = page.image | default: '/assets/images/og-cover.png' %}
+  <meta property="og:image" content="{{ post_og_image | absolute_url }}" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="{{ page.title | escape }} — Karen Chau Designs" />
+  <meta name="twitter:description" content="{{ post_desc | escape }}" />
+  <meta name="twitter:image" content="{{ post_og_image | absolute_url }}" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -24,9 +25,10 @@
   {% include head-extras.html %}
 </head>
 <body class="kcd-site">
+  <a class="kcd-skip-link" href="#main-content">Skip to main content</a>
   {% include header.html %}
 
-  <main class="kcd-container kcd-article-wrap">
+  <main class="kcd-container kcd-article-wrap" id="main-content">
     <a class="kcd-back-link" href="{{ '/' | relative_url }}">&larr; All Posts</a>
     <article class="kcd-article">
       <header class="kcd-article__header">

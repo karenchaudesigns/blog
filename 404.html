@@ -3,6 +3,7 @@ layout: none
 title: Page Not Found — Karen Chau Designs Blog
 permalink: /404.html
 nav_active: false
+sitemap: false
 ---
 <!DOCTYPE html>
 <html lang="en">
@@ -18,9 +19,10 @@ nav_active: false
   {% include head-extras.html %}
 </head>
 <body class="kcd-site">
+  <a class="kcd-skip-link" href="#main-content">Skip to main content</a>
   {% include header.html %}
 
-  <main class="kcd-container kcd-404">
+  <main class="kcd-container kcd-404" id="main-content">
     <span class="kcd-pill">404</span>
     <h1>Oops — this page waddled away!</h1>
     <p>We couldn't find the blog post or page you were looking for.</p>
