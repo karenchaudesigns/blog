@@ -1,0 +1,23 @@
+- name: "ChatDucks"
+  repo: "karenchaudesigns/chatducks"
+  url: "https://github.com/karenchaudesigns/chatducks"
+  badge: "Chat Pond"
+  description: "Interactive Twitch chat overlay that spawns a swimming duck for each active chatter, with speech bubbles, custom viewer ducks, and commands like !lurk, !hug, !countdown, and !scatter."
+
+- name: "Hype Train Overlay"
+  repo: "karenchaudesigns/hype-train-overlay"
+  url: "https://github.com/karenchaudesigns/hype-train-overlay"
+  badge: "Hype Train"
+  description: "A dynamic, grid-based trailing overlay for Twitch Hype Trains. The train gets longer as the hype train levels up and wanders the screen as the hype builds!"
+
+- name: "Stream Guessing Game"
+  repo: "karenchaudesigns/stream-guessing-game"
+  url: "https://github.com/karenchaudesigns/stream-guessing-game"
+  badge: "Interactive Game"
+  description: "A complete backbone and OBS overlay for hosting interactive chat-based guessing games on Twitch."
+
+- name: "OBS Sticky Notes"
+  repo: "karenchaudesigns/obs-sticky-notes"
+  url: "https://github.com/karenchaudesigns/obs-sticky-notes"
+  badge: "OBS Dock"
+  description: "OBS Sticky Notes overlay and browser dock for stream reminders and on-screen notes."
