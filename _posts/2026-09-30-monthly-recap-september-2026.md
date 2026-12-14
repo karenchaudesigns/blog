@@ -156,7 +156,7 @@ I'm starting to set up an Amazon storefront to share products I use -- check it 
 
 ## Thank You
 
-Thank you for supporting my work — whether you're [licensing my designs](https://www.karenchaudesigns.com/3d/membership), cheering on [Twitch](https://www.twitch.tv/karenchaudesigns), made a purchase, left a comment, or just followed along. It really means a lot!
+Thank you for supporting my work -- whether you're [licensing my designs](https://www.karenchaudesigns.com/3d/membership), cheering on [Twitch](https://www.twitch.tv/karenchaudesigns), made a purchase, left a comment, or just followed along. It really means a lot!
 
 If you’d like updates as things release, you can:
 

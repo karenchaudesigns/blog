@@ -137,7 +137,7 @@ Pie with pi symbol crust and whipped cream topping
 
 ## Thank You
 
-Thank you for supporting my work — whether you made a purchase, left a comment, or just followed along. It really means a lot!
+Thank you for supporting my work -- whether you made a purchase, left a comment, or just followed along. It really means a lot!
 
 If you’d like updates as things release, you can:
 

@@ -71,7 +71,7 @@ Just add dice! 3D print & play this classic Vietnamese board game to race your h
 
 ## Thank You
 
-Thank you for supporting my work — whether you made a purchase, left a comment, or just followed along. It really means a lot!
+Thank you for supporting my work -- whether you made a purchase, left a comment, or just followed along. It really means a lot!
 
 If you’d like updates as things release, you can:
 
