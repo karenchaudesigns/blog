@@ -4,6 +4,10 @@ url: "https://blog.karenchaudesigns.com"
 baseurl: ""
 google_analytics: "G-8TLLF9DCXE"
 markdown: kramdown
+kramdown:
+  typographic_symbols:
+    ndash: "--"
+    mdash: "--"
 permalink: /:year/:month/:day/:title/
 
 plugins:

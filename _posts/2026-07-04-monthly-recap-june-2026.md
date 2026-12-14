@@ -101,7 +101,7 @@ In the month of July, I plan to have more of a focus on participating in design 
 
 ## Thank You
 
-Thank you for supporting my work — whether you're cheering on [Twitch](https://www.twitch.tv/karenchaudesigns), made a purchase, left a comment, or just followed along. It really means a lot!
+Thank you for supporting my work -- whether you're cheering on [Twitch](https://www.twitch.tv/karenchaudesigns), made a purchase, left a comment, or just followed along. It really means a lot!
 
 If you’d like updates as things release, you can:
 

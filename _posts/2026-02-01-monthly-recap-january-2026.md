@@ -114,7 +114,7 @@ Physical prints: This month, I made a few of my designs available for purchase v
 
 ## Thank You
 
-Thank you for supporting my work — whether you made a purchase, left a comment, or just followed along. It really means a lot!
+Thank you for supporting my work -- whether you made a purchase, left a comment, or just followed along. It really means a lot!
 
 If you’d like updates as things release, you can:
 

@@ -204,7 +204,7 @@ I designed a few ducks in August (and July) and didn't prioritize getting them p
 
 ## Thank You
 
-Thank you for supporting my work — whether you're [licensing my designs](https://www.karenchaudesigns.com/3d/membership), cheering on [Twitch](https://www.twitch.tv/karenchaudesigns), made a purchase, left a comment, or just followed along. It really means a lot!
+Thank you for supporting my work -- whether you're [licensing my designs](https://www.karenchaudesigns.com/3d/membership), cheering on [Twitch](https://www.twitch.tv/karenchaudesigns), made a purchase, left a comment, or just followed along. It really means a lot!
 
 If you’d like updates as things release, you can:
 
