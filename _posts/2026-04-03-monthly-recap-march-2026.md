@@ -19,7 +19,7 @@ Read on to see how March panned out and what's coming in April!
 
 - Interviewed by pezliz on Twitch as part of a Polymaker program
 - Tidied up the craft room (mostly to have a presentable background for the interview) and reorganized the kitchen and pantry -- spring cleaning! ✨
-- Bought a Snapmaker U1 3D printer (use promo code karen_chau for 5% off at [Snapmaker](https://snapmaker-us.myshopify.com?ref=karen_chau))
+- Bought a [Snapmaker U1 3D printer](https://snapmaker.sjv.io/shop)
 - Published 3 new ducks; gave Glizzy a makeover
 - Reached milestone: 1k followers on MakerWorld
 
@@ -52,7 +52,7 @@ Besides for the efficiency of it being a tool changer 3D printer, I love the win
 
 Expect more U1 POV shots & Glizzy variations!
 
-[Shop at Snapmaker](https://snapmaker-us.myshopify.com?ref=karen_chau) -- use promo code karen_chau for 5% off
+[Shop at Snapmaker](https://snapmaker.sjv.io/shop)
 
 ### Special shoutout to the newest [Print & Profit](https://www.karenchaudesigns.com/3d/membership) member, midnightwolf, for all the Glizzy love! 💚
 
@@ -95,8 +95,7 @@ Expect more U1 POV shots & Glizzy variations!
 ### Next month I’m planning to focus on:
 
 - [RMRRF 2026](http://rmrrf.com): Making pins and MakerChips to share at the event
-- [Snapmaker U1 3D printer](https://snapmaker-us.myshopify.com?ref=karen_chau): Testing and refining print settings for my models; try out Full Spectrum for extra colorful prints 
-(use promo code karen_chau for 5% off at Snapmaker)
+- [Snapmaker U1 3D printer](https://snapmaker.sjv.io/shop): Testing and refining print settings for my models; try out Full Spectrum for extra colorful prints
 - Designs for collabs
 
 ## Thank You
