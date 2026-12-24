@@ -6,6 +6,7 @@ categories: [recap]
 tags: [monthly-recap, 3d-printing, updates]
 image: /assets/images/monthly-recap-september-2026/cover.webp
 description: "A snapshot of September and a look into October"
+has_affiliate_links: true
 ---
 In the [Monthly Recap: August 2026](/2026/09/07/monthly-recap-august-2026/) post, these were my plans for September:
 

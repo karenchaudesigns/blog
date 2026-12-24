@@ -6,6 +6,7 @@ categories: [personal]
 tags: [halloween, video, 3d-printing]
 image: /assets/images/grwm-for-halloween/cover.webp
 description: "I created a GRWM style video!"
+has_affiliate_links: true
 ---
 [IG reel](https://www.instagram.com/reel/DBz1xeNNC4v/?igsh=cHNuYmt3end4bnIz) | [YT short](https://youtu.be/j9ssDQWrPOM?si=yX6AkWp88Tgc1M3-)
 

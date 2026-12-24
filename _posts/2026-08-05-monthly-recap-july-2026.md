@@ -6,6 +6,7 @@ categories: [recap]
 tags: [monthly-recap, 3d-printing, updates]
 image: /assets/images/monthly-recap-july-2026/cover.webp
 description: "A snapshot of July and a look into August."
+has_affiliate_links: true
 ---
 In the [Monthly Recap: June 2026](/2026/07/04/monthly-recap-june-2026/) post, these were my plans for July:
 

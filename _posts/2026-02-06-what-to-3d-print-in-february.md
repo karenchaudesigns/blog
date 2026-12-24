@@ -6,6 +6,7 @@ categories: [roundup]
 tags: [3d-printing, seasonal, ideas]
 image: /assets/images/what-to-3d-print-in-february/cover.webp
 description: "Need some inspiration and 3D models to 3D print for February?"
+has_affiliate_links: true
 ---
 Celebrate Valentine's Day and Lunar New Year with these 3D printable designs!
 

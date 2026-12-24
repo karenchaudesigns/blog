@@ -6,6 +6,7 @@ categories: [devlog]
 tags: [nomad-sculpt, ducks, 3d-modeling]
 image: /assets/images/baby-ducks-bubbly-cauldrons-and-gummy-bears-oh-my/cover.webp
 description: "I've been continuing to digitally sculpt 3D models on my iPad using the Nomad Sculpt app."
+has_affiliate_links: true
 ---
 Here are my latest 3D printable designs!
 

@@ -6,6 +6,7 @@ categories: [community]
 tags: [events, 3d-printing, community]
 image: /assets/images/going-to-rmrrf-mrrf-3d-printopia-or-smrrf/cover.webp
 description: "Participate in the Layer Connections community artwork project!"
+has_affiliate_links: true
 ---
 1. Print a flower tile in blue 💙
 1. Sign the back

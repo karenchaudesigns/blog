@@ -6,6 +6,7 @@ categories: [recap]
 tags: [monthly-recap, 3d-printing, updates]
 image: /assets/images/monthly-recap-january-2026/cover.webp
 description: "A quick look back at what I worked on, what I learned, and what’s coming next."
+has_affiliate_links: true
 ---
 ## Highlights of the Month
 

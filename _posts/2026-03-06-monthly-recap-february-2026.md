@@ -6,6 +6,7 @@ categories: [recap]
 tags: [monthly-recap, 3d-printing, updates]
 image: /assets/images/monthly-recap-february-2026/cover.webp
 description: "A quick look back at what I worked on, what I learned, and what’s coming next."
+has_affiliate_links: true
 ---
 In the [Monthly Recap: January 2026](/2026/02/01/monthly-recap-january-2026/) post, my plans for February were to release more themed ducks for upcoming holidays, strengthening new habits and processes, and resting (and slowing down to get more clarity for the upcoming months).
 
