@@ -62,6 +62,12 @@
         {% endif %}
       </header>
 
+      {% if page.has_affiliate_links %}
+        <aside class="kcd-affiliate-notice" aria-label="Affiliate disclosure">
+          <strong>Disclosure:</strong> This post contains affiliate links, which means I may earn a small commission at no extra cost to you. See my <a href="https://www.karenchaudesigns.com/legal/disclaimer/">Disclaimer</a> for details.
+        </aside>
+      {% endif %}
+
       <div class="kcd-prose">
         {{ content }}
       </div>

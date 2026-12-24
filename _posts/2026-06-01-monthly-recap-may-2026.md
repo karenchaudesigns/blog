@@ -6,6 +6,7 @@ categories: [recap]
 tags: [monthly-recap, 3d-printing, updates]
 image: /assets/images/monthly-recap-may-2026/cover.webp
 description: "A snapshot of May and a look into June."
+has_affiliate_links: true
 ---
 In the [Monthly Recap: April 2026](/2026/05/07/monthly-recap-april-2026/) post, these were my plans for May:
 

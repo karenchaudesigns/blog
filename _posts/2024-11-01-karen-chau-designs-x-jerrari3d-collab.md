@@ -6,6 +6,7 @@ categories: [devlog]
 tags: [collab, 3d-modeling, storage]
 image: /assets/images/karen-chau-designs-x-jerrari3d-collab/cover.webp
 description: "Karen Chau Designs x Jerrari3D collab! -- from the Karen Chau Designs blog."
+has_affiliate_links: true
 ---
 <div class="kcd-gallery">
   <img src="/assets/images/karen-chau-designs-x-jerrari3d-collab/img-01.webp" alt="Karen Chau Designs x Jerrari3D collab!" width="1200" height="900" loading="lazy" decoding="async" />

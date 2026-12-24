@@ -6,6 +6,7 @@ categories: [tutorial]
 tags: [tpu, ducks, squeaky-toy, 3d-printing]
 image: /assets/images/3d-printed-tpu-rubber-duck-squeaky-toy/cover.webp
 description: "3D print your own squeaky toy rubber duck at home!"
+has_affiliate_links: true
 ---
 ### I designed the first animal to be used with "The Squeaker!" by SpoolDesigns
 

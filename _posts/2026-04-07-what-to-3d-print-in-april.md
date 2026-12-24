@@ -6,6 +6,7 @@ categories: [roundup]
 tags: [3d-printing, seasonal, ideas]
 image: /assets/images/what-to-3d-print-in-april/cover.webp
 description: "Need some inspiration and 3D models to 3D print for April?"
+has_affiliate_links: true
 ---
 Celebrate spring and Easter with these 3D printable designs!
 

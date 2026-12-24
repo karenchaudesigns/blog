@@ -6,11 +6,12 @@ categories: [recap]
 tags: [monthly-recap, 3d-printing, updates]
 image: /assets/images/monthly-recap-april-2026/cover.webp
 description: "A snapshot of April and a look into May."
+has_affiliate_links: true
 ---
 In the [Monthly Recap: March 2026](/2026/04/03/monthly-recap-march-2026/) post, these were my plans for April:
 
 - RMRRF 2026: Making pins and MakerChips to share at the event
-- [Snapmaker U1 3D printer](https://snapmaker.sjv.io/shop): Testing and refining print settings for my models; try out Full Spectrum for extra colorful prints
+- [Snapmaker U1 3D printer](https://snapmaker.sjv.io/shop) (affiliate link): Testing and refining print settings for my models; try out Full Spectrum for extra colorful prints
 - Designs for collabs
 
 Read on to see how April panned out and what's coming in May!

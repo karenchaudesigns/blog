@@ -6,6 +6,7 @@ categories: [recap]
 tags: [monthly-recap, 3d-printing, updates]
 image: /assets/images/monthly-recap-march-2026/cover.webp
 description: "A snapshot of March and plans for April."
+has_affiliate_links: true
 ---
 In the [Monthly Recap: February 2026](/2026/03/06/monthly-recap-february-2026/) post, these were my plans for March:
 
@@ -19,7 +20,7 @@ Read on to see how March panned out and what's coming in April!
 
 - Interviewed by pezliz on Twitch as part of a Polymaker program
 - Tidied up the craft room (mostly to have a presentable background for the interview) and reorganized the kitchen and pantry -- spring cleaning! ✨
-- Bought a [Snapmaker U1 3D printer](https://snapmaker.sjv.io/shop)
+- Bought a [Snapmaker U1 3D printer](https://snapmaker.sjv.io/shop) (affiliate link)
 - Published 3 new ducks; gave Glizzy a makeover
 - Reached milestone: 1k followers on MakerWorld
 
@@ -52,7 +53,7 @@ Besides for the efficiency of it being a tool changer 3D printer, I love the win
 
 Expect more U1 POV shots & Glizzy variations!
 
-[Shop at Snapmaker](https://snapmaker.sjv.io/shop)
+[Shop at Snapmaker](https://snapmaker.sjv.io/shop) (affiliate link)
 
 ### Special shoutout to the newest [Print & Profit](https://www.karenchaudesigns.com/3d/membership) member, midnightwolf, for all the Glizzy love! 💚
 
@@ -95,7 +96,7 @@ Expect more U1 POV shots & Glizzy variations!
 ### Next month I’m planning to focus on:
 
 - [RMRRF 2026](http://rmrrf.com): Making pins and MakerChips to share at the event
-- [Snapmaker U1 3D printer](https://snapmaker.sjv.io/shop): Testing and refining print settings for my models; try out Full Spectrum for extra colorful prints
+- [Snapmaker U1 3D printer](https://snapmaker.sjv.io/shop) (affiliate link): Testing and refining print settings for my models; try out Full Spectrum for extra colorful prints
 - Designs for collabs
 
 ## Thank You
