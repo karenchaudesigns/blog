@@ -141,25 +141,19 @@ body.kcd-site {
   white-space: nowrap;
   flex-shrink: 0;
 }
-.brand-mark {
-  width: 1.85rem;
-  height: 1.85rem;
-  color: var(--accent);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
+.brand-logo-img {
+  display: block;
+  height: 46px;
+  width: auto;
   transition: transform 0.16s ease;
 }
-.kcd-brand:hover .brand-mark { transform: rotate(-4deg) scale(1.04); }
-.brand-mark svg { width: 100%; height: 100%; display: block; }
-.brand-mark-ring { stroke: #FFFFFF; opacity: 0.45; }
-.brand-mark-text { fill: #FFFFFF; font-family: inherit; }
-:root[data-theme="dark"] .brand-mark-ring { stroke: #2A0716; opacity: 0.35; }
-:root[data-theme="dark"] .brand-mark-text { fill: #2A0716; }
+.kcd-brand:hover .brand-logo-img { transform: scale(1.03); }
+.brand-logo-img--dark { display: none; }
+:root[data-theme="dark"] .brand-logo-img--light { display: none; }
+:root[data-theme="dark"] .brand-logo-img--dark { display: block; }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .brand-mark-ring { stroke: #2A0716; opacity: 0.35; }
-  :root:not([data-theme="light"]) .brand-mark-text { fill: #2A0716; }
+  :root:not([data-theme="light"]) .brand-logo-img--light { display: none; }
+  :root:not([data-theme="light"]) .brand-logo-img--dark { display: block; }
 }
 .kcd-nav__right {
   display: flex;
@@ -233,6 +227,7 @@ body.kcd-site {
 .kcd-menu-toggle.is-open .icon-close { display: block; }
 @media (max-width: 900px) {
   .kcd-nav__inner { min-height: 58px; }
+  .kcd-nav .brand-logo-img { height: 40px; }
   .kcd-menu-toggle { display: inline-flex; }
   .kcd-nav__links { display: none; }
   .kcd-nav__links.is-open {
@@ -259,7 +254,7 @@ body.kcd-site {
 @media (max-width: 420px) {
   .kcd-container { padding: 0 1rem; }
   .kcd-brand { font-size: 0.96rem; gap: 0.45rem; }
-  .brand-mark { width: 1.65rem; height: 1.65rem; }
+  .kcd-nav .brand-logo-img { height: 38px; }
 }
 .kcd-theme-toggle .icon-sun { display: none; }
 :root[data-theme="dark"] .kcd-theme-toggle .icon-moon { display: none; }
@@ -576,6 +571,7 @@ body.kcd-site {
   gap: 2rem;
 }
 .kcd-footer__brand { max-width: 340px; }
+.kcd-footer__brand .brand-logo-img { height: 60px; }
 .kcd-footer__brand p {
   margin: 0.65rem 0 0.9rem;
   font-size: 0.88rem;
